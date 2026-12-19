@@ -19,7 +19,7 @@ export const Why = ({ data, tone = "main" }: Props) => {
           <div className={`relative aspect-[4/3] w-full overflow-hidden rounded-[1.5rem] bg-[var(--color-bg-tint)] lg:rounded-[2rem]`}>
             <Image src={data.image} alt={data.imageAlt} fill sizes="(max-width: 1023px) 100vw, 40vw" className="object-cover" />
           </div>
-          <div aria-hidden="true" className="absolute -bottom-5 -right-3 -z-0 size-28 rounded-full bg-[var(--color-accent-soft)] lg:-bottom-[2rem] lg:-right-[2rem] lg:size-[10rem]" />
+          <div aria-hidden="true" className="absolute -bottom-5 -right-3 -z-0 hidden size-28 lg:block rounded-full bg-[var(--color-accent-soft)] lg:-bottom-[2rem] lg:-right-[2rem] lg:size-[10rem]" />
         </div>
 
         <div className="min-w-0">

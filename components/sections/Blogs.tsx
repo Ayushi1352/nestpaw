@@ -24,7 +24,7 @@ export const Blogs = ({ data, tone = "tint" }: Props) => {
           </Link>
         </div>
 
-        <div className="mt-10 grid gap-8 md:grid-cols-2 lg:mt-[2.6rem] lg:grid-cols-3 lg:gap-[1.8rem]">
+        <div className="mt-10 grid gap-8 md:grid-cols-3 md:gap-5 lg:mt-[2.6rem] lg:grid-cols-3 lg:gap-[1.8rem]">
           {data.items.map((article, idx) => (
             <Link key={article.id} href={article.url} data-reveal data-reveal-delay={idx * 80} className="group block">
               <div className="relative overflow-hidden bg-[var(--color-bg-card)] aspect-[16/10] rounded-[1.5rem] lg:rounded-[2rem]">

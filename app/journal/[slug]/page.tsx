@@ -5,9 +5,6 @@ import type { NestpawTemplateData } from "@/types/templates.types";
 import { slugsOf } from "@/components/ui/links";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { BlogDetail } from "@/components/sections/BlogDetail";
-import { ArticleSigns } from "@/components/sections/ArticleSigns";
-import { DosDonts } from "@/components/sections/DosDonts";
-import { RelatedBlogs } from "@/components/sections/RelatedBlogs";
 import { Newsletter } from "@/components/sections/Newsletter";
 
 // One common detail page for every article: every card links to /journal/journal-details, the only slug.
@@ -33,10 +30,7 @@ export default async function JournalDetailsPage({ params }: PageProps<"/journal
   return (
     <main className="flex-1">
       <Breadcrumb data={commonData.journalDetailBreadcrumb} globalUI={commonData.globalUI} />
-      <BlogDetail data={sectionData.BlogDetail?.variants?.PetBlogDetail1} />
-      <ArticleSigns data={sectionData.ArticleSigns?.variants?.PetArticleSigns1} />
-      <DosDonts data={sectionData.DosDonts?.variants?.PetDosDonts1} />
-      <RelatedBlogs data={sectionData.RelatedBlogs?.variants?.PetRelatedBlogs1} blogs={blogsData?.items} readMoreText={blogsData?.readMoreText ?? ""} />
+      <BlogDetail data={sectionData.BlogDetail?.variants?.PetBlogDetail1} blogs={blogsData?.items} readMoreText={blogsData?.readMoreText ?? ""} />
       <Newsletter data={sectionData.Newsletter?.variants?.PetNewsletter1} tone="main" />
     </main>
   );

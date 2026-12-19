@@ -5,9 +5,6 @@ import type { NestpawTemplateData } from "@/types/templates.types";
 import { slugsOf } from "@/components/ui/links";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { CaseDetail } from "@/components/sections/CaseDetail";
-import { CaseSummary } from "@/components/sections/CaseSummary";
-import { Faq } from "@/components/sections/Faq";
-import { RelatedCases } from "@/components/sections/RelatedCases";
 import { Cta } from "@/components/sections/Cta";
 
 // One common detail page for every case: every card links to /case-studies/case-details, the only slug.
@@ -33,10 +30,7 @@ export default async function CaseDetailsPage({ params }: PageProps<"/case-studi
   return (
     <main className="flex-1">
       <Breadcrumb data={commonData.caseDetailBreadcrumb} globalUI={commonData.globalUI} />
-      <CaseDetail data={sectionData.CaseDetail?.variants?.PetCaseDetail1} />
-      <CaseSummary data={sectionData.CaseSummary?.variants?.PetCaseSummary1} />
-      <Faq data={sectionData.Faq?.variants?.PetFaq2} tone="main" />
-      <RelatedCases data={sectionData.RelatedCases?.variants?.PetRelatedCases1} cases={casesData?.items} detailsText={casesData?.detailsText ?? ""} />
+      <CaseDetail data={sectionData.CaseDetail?.variants?.PetCaseDetail1} cases={casesData?.items} detailsText={casesData?.detailsText ?? ""} />
       <Cta data={sectionData.Cta?.variants?.PetCta1} tone="main" />
     </main>
   );

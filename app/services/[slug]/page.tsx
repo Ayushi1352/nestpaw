@@ -4,10 +4,7 @@ import rawData from "@/data/templates.json";
 import type { NestpawTemplateData } from "@/types/templates.types";
 import { slugsOf } from "@/components/ui/links";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
-import { ServiceOverview } from "@/components/sections/ServiceOverview";
-import { ServiceSteps } from "@/components/sections/ServiceSteps";
-import { ServiceIncludes } from "@/components/sections/ServiceIncludes";
-import { RelatedServices } from "@/components/sections/RelatedServices";
+import { ServiceDetail } from "@/components/sections/ServiceDetail";
 import { Cta } from "@/components/sections/Cta";
 
 // One common detail page for every service: every card links to /services/service-details, the only slug.
@@ -33,10 +30,7 @@ export default async function ServiceDetailsPage({ params }: PageProps<"/service
   return (
     <main className="flex-1">
       <Breadcrumb data={commonData.serviceDetailBreadcrumb} globalUI={commonData.globalUI} />
-      <ServiceOverview data={sectionData.ServiceOverview?.variants?.PetServiceOverview1} />
-      <ServiceSteps data={sectionData.ServiceSteps?.variants?.PetServiceSteps1} />
-      <ServiceIncludes data={sectionData.ServiceIncludes?.variants?.PetServiceIncludes1} />
-      <RelatedServices data={sectionData.RelatedServices?.variants?.PetRelatedServices1} services={servicesData?.items} detailsText={servicesData?.detailsText ?? ""} />
+      <ServiceDetail data={sectionData.ServiceDetail?.variants?.PetServiceDetail1} services={servicesData?.items} detailsText={servicesData?.detailsText ?? ""} />
       <Cta data={sectionData.Cta?.variants?.PetCta1} tone="main" />
     </main>
   );

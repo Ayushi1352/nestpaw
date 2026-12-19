@@ -21,7 +21,7 @@ export const Booking = ({ data, tone = "main" }: Props) => {
 
   return (
     <section className={`${sectionSpace} ${toneClass(tone)}`}>
-      <div className={`${container} grid items-start gap-8 lg:grid-cols-2 lg:items-stretch lg:gap-[2.4rem]`}>
+      <div className={`${container} grid grid-cols-[minmax(0,1fr)] items-start gap-8 lg:grid-cols-2 lg:items-stretch lg:gap-[2.4rem]`}>
         <div className={`${cardClass} p-6 sm:p-8 lg:p-[2.8rem]`}>
           <SectionHeading
             label={data.label}

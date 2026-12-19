@@ -31,8 +31,14 @@ export const Header = ({ data, company }: Props) => {
 
   const menuOpen = menuPath === pathname;
   const specialtyOpen = specialtyPath === pathname;
-  const setMenuOpen = (open: boolean) => setMenuPath(open ? pathname : null);
+  const setMenuOpen = (open: boolean) => {
+    setMenuPath(open ? pathname : null);
+    if (open) setMobileServicesPath(null);
+  };
   const setSpecialtyOpen = (open: boolean) => setSpecialtyPath(open ? pathname : null);
+  const [mobileServicesPath, setMobileServicesPath] = useState<string | null>(null);
+  const mobileServicesOpen = menuOpen && mobileServicesPath === pathname;
+  const setMobileServicesOpen = (open: boolean) => setMobileServicesPath(open ? pathname : null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 10);
@@ -179,35 +185,68 @@ export const Header = ({ data, company }: Props) => {
           <ul>
             {data.navLinks.map((link) => {
               const active = isCurrent(link.url, pathname);
+              const linkClass = `block flex-1 py-2.5 font-display text-[1.35rem] leading-tight sm:text-[1.5rem] ${
+                active ? "italic text-[var(--color-brand-light)]" : "text-[var(--color-chalk)]"
+              }`;
+
+              if (link.url === "/services") {
+                return (
+                  <li key={link.id} className="border-b border-[var(--color-ink-line)]">
+                    <div className="flex items-center justify-between gap-3">
+                      <Link href={link.url} onClick={() => setMenuOpen(false)} aria-current={active ? "page" : undefined} className={linkClass}>
+                        {link.label}
+                      </Link>
+                      <button
+                        type="button"
+                        onClick={() => setMobileServicesOpen(!mobileServicesOpen)}
+                        aria-expanded={mobileServicesOpen}
+                        aria-controls="mobile-services-menu"
+                        aria-label={link.label}
+                        className={`grid size-9 shrink-0 place-items-center rounded-full transition-colors ${
+                          mobileServicesOpen
+                            ? "bg-[var(--color-brand)] text-[var(--color-white)]"
+                            : "bg-[var(--color-chalk-6)] text-[var(--color-chalk)] hover:bg-[var(--color-chalk-14)]"
+                        }`}
+                      >
+                        <Icon name="LuChevronDown" className={`size-4 transition-transform duration-300 ${mobileServicesOpen ? "rotate-180" : ""}`} />
+                      </button>
+                    </div>
+                    <div
+                      id="mobile-services-menu"
+                      className={`grid transition-[grid-template-rows] duration-300 ease-out ${mobileServicesOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
+                    >
+                      <div className="overflow-hidden" inert={!mobileServicesOpen}>
+                        <ul className="mb-3 space-y-0.5 border-l border-[var(--color-ink-line)] pl-3">
+                            {data.specialtyLinks.map((item) => (
+                              <li key={item.id}>
+                                <Link
+                                  href={item.url}
+                                  onClick={() => setMenuOpen(false)}
+                                  className={`block rounded-lg px-2.5 py-2 font-sans text-[0.9rem] transition-colors ${
+                                    isCurrent(item.url, pathname) && pathname !== "/services"
+                                      ? "text-[var(--color-brand-light)]"
+                                      : "text-[var(--color-chalk-75)] hover:bg-[var(--color-chalk-6)] hover:text-[var(--color-white)]"
+                                  }`}
+                                >
+                                  {item.label}
+                                </Link>
+                              </li>
+                            ))}
+                        </ul>
+                      </div>
+                    </div>
+                  </li>
+                );
+              }
+
               return (
-                <li key={link.id}>
-                  <Link
-                    href={link.url}
-                    onClick={() => setMenuOpen(false)}
-                    aria-current={active ? "page" : undefined}
-                    className={`block py-1.5 font-display text-[1.7rem] leading-tight sm:py-2 sm:text-[2rem] ${
-                      active ? "italic text-[var(--color-brand-light)]" : "text-[var(--color-chalk)]"
-                    }`}
-                  >
+                <li key={link.id} className="border-b border-[var(--color-ink-line)]">
+                  <Link href={link.url} onClick={() => setMenuOpen(false)} aria-current={active ? "page" : undefined} className={linkClass}>
                     {link.label}
                   </Link>
                 </li>
               );
             })}
-          </ul>
-
-          <ul className="mt-5 flex flex-wrap gap-2 border-t border-[var(--color-ink-line)] pt-5 sm:mt-7 sm:pt-6">
-            {data.specialtyLinks.map((item) => (
-              <li key={item.id}>
-                <Link
-                  href={item.url}
-                  onClick={() => setMenuOpen(false)}
-                  className="block rounded-full border border-[var(--color-ink-line)] px-3 py-1.5 font-sans text-[0.8rem] sm:px-3.5 sm:text-[0.86rem] text-[var(--color-chalk-75)] hover:border-[var(--color-brand-light)] hover:text-[var(--color-white)]"
-                >
-                  {item.label}
-                </Link>
-              </li>
-            ))}
           </ul>
         </div>
 

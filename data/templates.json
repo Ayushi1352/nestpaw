@@ -566,24 +566,12 @@
                   "component": "PetServices1"
                 },
                 {
-                  "key": "Plans",
-                  "component": "PetPlans1"
-                },
-                {
                   "key": "Adoption",
                   "component": "PetAdoption1"
                 },
                 {
-                  "key": "BeforeAfter",
-                  "component": "PetBeforeAfter1"
-                },
-                {
                   "key": "Cases",
                   "component": "PetCases1"
-                },
-                {
-                  "key": "Stats",
-                  "component": "PetStats1"
                 },
                 {
                   "key": "Gallery",
@@ -610,10 +598,6 @@
                   "component": "PetAboutUs1"
                 },
                 {
-                  "key": "Stats",
-                  "component": "PetStats1"
-                },
-                {
                   "key": "Values",
                   "component": "PetValues1"
                 },
@@ -638,20 +622,8 @@
             "services/[slug]": {
               "components": [
                 {
-                  "key": "ServiceOverview",
-                  "component": "PetServiceOverview1"
-                },
-                {
-                  "key": "ServiceSteps",
-                  "component": "PetServiceSteps1"
-                },
-                {
-                  "key": "ServiceIncludes",
-                  "component": "PetServiceIncludes1"
-                },
-                {
-                  "key": "RelatedServices",
-                  "component": "PetRelatedServices1"
+                  "key": "ServiceDetail",
+                  "component": "PetServiceDetail1"
                 },
                 {
                   "key": "Cta",
@@ -664,14 +636,6 @@
                 {
                   "key": "Adoption",
                   "component": "PetAdoption2"
-                },
-                {
-                  "key": "Process",
-                  "component": "PetProcess1"
-                },
-                {
-                  "key": "AdoptionIncludes",
-                  "component": "PetAdoptionIncludes1"
                 },
                 {
                   "key": "Cta",
@@ -696,18 +660,6 @@
                 {
                   "key": "CaseDetail",
                   "component": "PetCaseDetail1"
-                },
-                {
-                  "key": "CaseSummary",
-                  "component": "PetCaseSummary1"
-                },
-                {
-                  "key": "Faq",
-                  "component": "PetFaq2"
-                },
-                {
-                  "key": "RelatedCases",
-                  "component": "PetRelatedCases1"
                 },
                 {
                   "key": "Cta",
@@ -746,18 +698,6 @@
                   "component": "PetBlogDetail1"
                 },
                 {
-                  "key": "ArticleSigns",
-                  "component": "PetArticleSigns1"
-                },
-                {
-                  "key": "DosDonts",
-                  "component": "PetDosDonts1"
-                },
-                {
-                  "key": "RelatedBlogs",
-                  "component": "PetRelatedBlogs1"
-                },
-                {
                   "key": "Newsletter",
                   "component": "PetNewsletter1"
                 }
@@ -768,10 +708,6 @@
                 {
                   "key": "Contact",
                   "component": "PetContact1"
-                },
-                {
-                  "key": "LocationMap",
-                  "component": "PetLocationMap1"
                 }
               ]
             },
@@ -814,10 +750,6 @@
                   "component": "PetProcess1"
                 },
                 {
-                  "key": "Why",
-                  "component": "PetWhy1"
-                },
-                {
                   "key": "Cta",
                   "component": "PetCta1"
                 }
@@ -852,10 +784,6 @@
                 {
                   "key": "Plans",
                   "component": "PetPlans1"
-                },
-                {
-                  "key": "Faq",
-                  "component": "PetFaq1"
                 },
                 {
                   "key": "Cta",
@@ -996,7 +924,7 @@
               "buttonUrl": "/book-a-visit",
               "urgent": {
                 "icon": "LuHeartPulse",
-                "text": "24/7 Triage: +1 0000000000",
+                "text": "+1 0000000000",
                 "url": "tel:+10000000000"
               }
             }
@@ -1273,9 +1201,9 @@
             }
           }
         },
-        "ServiceOverview": {
+        "ServiceDetail": {
           "variants": {
-            "PetServiceOverview1": {
+            "PetServiceDetail1": {
               "icon": "LuStethoscope",
               "label": "Medical",
               "title": "Preventive Medicine",
@@ -1299,112 +1227,100 @@
               "secondaryButton": {
                 "text": "Services",
                 "url": "/services"
+              },
+              "flow": {
+                "title": "How the",
+                "titleHighlight": "visit flows",
+                "steps": [
+                  {
+                    "id": "st1",
+                    "title": "Calm Intake",
+                    "text": "Pre-visit comfort profile."
+                  },
+                  {
+                    "id": "st2",
+                    "title": "Suite Exam",
+                    "text": "Direct rooming without wait."
+                  },
+                  {
+                    "id": "st3",
+                    "title": "Fast Labs",
+                    "text": "15-minute on-site blood panel."
+                  },
+                  {
+                    "id": "st4",
+                    "title": "Care Plan",
+                    "text": "Clear summary sent home."
+                  }
+                ]
+              },
+              "includes": {
+                "label": "What You Get",
+                "title": "What's Included",
+                "titleHighlight": "in Your Visit",
+                "text": "Everything covered in one Preventive Medicine appointment.",
+                "items": [
+                  {
+                    "id": "in1",
+                    "icon": "LuStethoscope",
+                    "title": "Full Body Exam",
+                    "text": "Eyes, ears, teeth, skin, heart, and joints."
+                  },
+                  {
+                    "id": "in2",
+                    "icon": "LuSyringe",
+                    "title": "Vaccine Review",
+                    "text": "We check what is due and discuss titer options."
+                  },
+                  {
+                    "id": "in3",
+                    "icon": "LuMicroscope",
+                    "title": "Same-Visit Labs",
+                    "text": "Blood panel results in about 15 minutes, if needed."
+                  },
+                  {
+                    "id": "in4",
+                    "icon": "LuUtensils",
+                    "title": "Diet Advice",
+                    "text": "Food and weight tips for your pet's age."
+                  },
+                  {
+                    "id": "in5",
+                    "icon": "LuHeart",
+                    "title": "Time for Questions",
+                    "text": "Talk through any worry with your doctor."
+                  },
+                  {
+                    "id": "in6",
+                    "icon": "LuFileText",
+                    "title": "Written Summary",
+                    "text": "Clear notes and next steps sent to you."
+                  }
+                ],
+                "facts": [
+                  {
+                    "id": "time",
+                    "label": "Visit Time",
+                    "value": "40 min"
+                  },
+                  {
+                    "id": "price",
+                    "label": "Price",
+                    "value": "From $85"
+                  }
+                ],
+                "buttonText": "Book a Visit",
+                "buttonUrl": "/book-a-visit"
+              },
+              "related": {
+                "title": "Pairs",
+                "titleHighlight": "well with",
+                "serviceIds": [
+                  "svc-dental",
+                  "svc-groom",
+                  "svc-boarding"
+                ]
               }
-            }
-          }
-        },
-        "ServiceSteps": {
-          "variants": {
-            "PetServiceSteps1": {
-              "title": "How the",
-              "titleHighlight": "visit flows",
-              "steps": [
-                {
-                  "id": "st1",
-                  "title": "Calm Intake",
-                  "text": "Pre-visit comfort profile."
-                },
-                {
-                  "id": "st2",
-                  "title": "Suite Exam",
-                  "text": "Direct rooming without wait."
-                },
-                {
-                  "id": "st3",
-                  "title": "Fast Labs",
-                  "text": "15-minute on-site blood panel."
-                },
-                {
-                  "id": "st4",
-                  "title": "Care Plan",
-                  "text": "Clear summary sent home."
-                }
-              ]
-            }
-          }
-        },
-        "ServiceIncludes": {
-          "variants": {
-            "PetServiceIncludes1": {
-              "label": "What You Get",
-              "title": "What's Included",
-              "titleHighlight": "in Your Visit",
-              "text": "Everything covered in one Preventive Medicine appointment.",
-              "items": [
-                {
-                  "id": "in1",
-                  "icon": "LuStethoscope",
-                  "title": "Full Body Exam",
-                  "text": "Eyes, ears, teeth, skin, heart, and joints."
-                },
-                {
-                  "id": "in2",
-                  "icon": "LuSyringe",
-                  "title": "Vaccine Review",
-                  "text": "We check what is due and discuss titer options."
-                },
-                {
-                  "id": "in3",
-                  "icon": "LuMicroscope",
-                  "title": "Same-Visit Labs",
-                  "text": "Blood panel results in about 15 minutes, if needed."
-                },
-                {
-                  "id": "in4",
-                  "icon": "LuUtensils",
-                  "title": "Diet Advice",
-                  "text": "Food and weight tips for your pet's age."
-                },
-                {
-                  "id": "in5",
-                  "icon": "LuHeart",
-                  "title": "Time for Questions",
-                  "text": "Talk through any worry with your doctor."
-                },
-                {
-                  "id": "in6",
-                  "icon": "LuFileText",
-                  "title": "Written Summary",
-                  "text": "Clear notes and next steps sent to you."
-                }
-              ],
-              "facts": [
-                {
-                  "id": "time",
-                  "label": "Visit Time",
-                  "value": "40 min"
-                },
-                {
-                  "id": "price",
-                  "label": "Price",
-                  "value": "From $85"
-                }
-              ],
-              "buttonText": "Book a Visit",
-              "buttonUrl": "/book-a-visit"
-            }
-          }
-        },
-        "RelatedServices": {
-          "variants": {
-            "PetRelatedServices1": {
-              "title": "Pairs",
-              "titleHighlight": "well with",
-              "serviceIds": [
-                "svc-dental",
-                "svc-groom",
-                "svc-boarding"
-              ]
             }
           }
         },
@@ -1503,53 +1419,6 @@
             }
           }
         },
-        "BeforeAfter": {
-          "variants": {
-            "PetBeforeAfter1": {
-              "label": "Botanical Spa",
-              "title": "Coat Spa",
-              "titleHighlight": "Results",
-              "text": "Drag the slider to compare a tangled coat before and after our 90-minute oat-milk spa.",
-              "beforeImage": "/images/compare/coat-before.jpg",
-              "beforeImageAlt": "Goldendoodle before botanical spa",
-              "afterImage": "/images/compare/coat-after.jpg",
-              "afterImageAlt": "Goldendoodle after botanical spa trim",
-              "beforeLabel": "Before",
-              "afterLabel": "After Spa",
-              "handleLabel": "Compare before and after coat grooming",
-              "checklist": {
-                "title": "Included Protocol",
-                "items": [
-                  "Colloidal oat & chamomile hydro-soak",
-                  "Conditioning mask & gentle hand-drying",
-                  "Quiet breed-proportioned scissoring",
-                  "Gentle ear cleaning & nail trim",
-                  "Botanical paw balm & coat finish",
-                  "Photo report sent to your phone"
-                ]
-              },
-              "stats": [
-                {
-                  "id": "ba1",
-                  "value": "90 min",
-                  "label": "Cage-free"
-                },
-                {
-                  "id": "ba2",
-                  "value": "0%",
-                  "label": "Sulfates"
-                },
-                {
-                  "id": "ba3",
-                  "value": "1 : 1",
-                  "label": "Stylist care"
-                }
-              ],
-              "buttonText": "Service Details",
-              "buttonUrl": "/services/service-details"
-            }
-          }
-        },
         "Cases": {
           "variants": {
             "PetCases1": {
@@ -1597,7 +1466,50 @@
                   "imageAlt": "Dog with healthy glossy coat",
                   "url": "/case-studies/case-details"
                 }
-              ]
+              ],
+              "beforeAfter": {
+                "label": "Botanical Spa",
+                "title": "Coat Spa",
+                "titleHighlight": "Results",
+                "text": "Drag the slider to compare a tangled coat before and after our 90-minute oat-milk spa.",
+                "beforeImage": "/images/compare/coat-before.jpg",
+                "beforeImageAlt": "Goldendoodle before botanical spa",
+                "afterImage": "/images/compare/coat-after.jpg",
+                "afterImageAlt": "Goldendoodle after botanical spa trim",
+                "beforeLabel": "Before",
+                "afterLabel": "After Spa",
+                "handleLabel": "Compare before and after coat grooming",
+                "checklist": {
+                  "title": "Included Protocol",
+                  "items": [
+                    "Colloidal oat & chamomile hydro-soak",
+                    "Conditioning mask & gentle hand-drying",
+                    "Quiet breed-proportioned scissoring",
+                    "Gentle ear cleaning & nail trim",
+                    "Botanical paw balm & coat finish",
+                    "Photo report sent to your phone"
+                  ]
+                },
+                "stats": [
+                  {
+                    "id": "ba1",
+                    "value": "90 min",
+                    "label": "Cage-free"
+                  },
+                  {
+                    "id": "ba2",
+                    "value": "0%",
+                    "label": "Sulfates"
+                  },
+                  {
+                    "id": "ba3",
+                    "value": "1 : 1",
+                    "label": "Stylist care"
+                  }
+                ],
+                "buttonText": "Service Details",
+                "buttonUrl": "/services/service-details"
+              }
             },
             "PetCases2": {
               "label": "Clinical Outcomes",
@@ -1736,50 +1648,72 @@
               "secondaryButton": {
                 "text": "Case Studies",
                 "url": "/case-studies"
+              },
+              "summary": {
+                "label": "Case Summary",
+                "title": "Problem, Treatment",
+                "titleHighlight": "& Result",
+                "text": "Atlas's full story in three simple steps.",
+                "items": [
+                  {
+                    "id": "cs1",
+                    "icon": "LuActivity",
+                    "title": "The Problem",
+                    "text": "A ligament tear left Atlas with stiff back legs and painful walks."
+                  },
+                  {
+                    "id": "cs2",
+                    "icon": "LuStethoscope",
+                    "title": "The Treatment",
+                    "text": "Surgery, then water treadmill sessions twice a week and a joint diet."
+                  },
+                  {
+                    "id": "cs3",
+                    "icon": "LuHeart",
+                    "title": "The Result",
+                    "text": "After 10 weeks, Atlas walks, runs, and hikes without pain."
+                  }
+                ]
+              },
+              "faq": {
+                "label": "FAQs",
+                "title": "Questions About",
+                "titleHighlight": "This Treatment",
+                "text": "What pet parents usually ask about leg injuries.",
+                "buttonText": "Contact",
+                "buttonUrl": "/contact",
+                "items": [
+                  {
+                    "id": "cf1",
+                    "question": "How do I know if my dog has a leg injury?",
+                    "answer": "Look for limping, stiffness after rest, or trouble with stairs and jumping. If you notice any of these, book an exam."
+                  },
+                  {
+                    "id": "cf2",
+                    "question": "How long does recovery take?",
+                    "answer": "Atlas recovered in 10 weeks. Every pet is different, so your doctor will give you a timeline after the exam."
+                  },
+                  {
+                    "id": "cf3",
+                    "question": "What is an underwater treadmill?",
+                    "answer": "Your dog walks in warm water that supports their weight. It builds muscle with less pressure on sore joints."
+                  },
+                  {
+                    "id": "cf4",
+                    "question": "Can my dog run and play again?",
+                    "answer": "Atlas returned to full trail hikes. Your doctor will tell you when it is safe to restart each activity."
+                  }
+                ]
+              },
+              "related": {
+                "title": "More",
+                "titleHighlight": "happy endings",
+                "caseIds": [
+                  "case-2",
+                  "case-3",
+                  "case-4"
+                ]
               }
-            }
-          }
-        },
-        "CaseSummary": {
-          "variants": {
-            "PetCaseSummary1": {
-              "label": "Case Summary",
-              "title": "Problem, Treatment",
-              "titleHighlight": "& Result",
-              "text": "Atlas's full story in three simple steps.",
-              "items": [
-                {
-                  "id": "cs1",
-                  "icon": "LuActivity",
-                  "title": "The Problem",
-                  "text": "A ligament tear left Atlas with stiff back legs and painful walks."
-                },
-                {
-                  "id": "cs2",
-                  "icon": "LuStethoscope",
-                  "title": "The Treatment",
-                  "text": "Surgery, then water treadmill sessions twice a week and a joint diet."
-                },
-                {
-                  "id": "cs3",
-                  "icon": "LuHeart",
-                  "title": "The Result",
-                  "text": "After 10 weeks, Atlas walks, runs, and hikes without pain."
-                }
-              ]
-            }
-          }
-        },
-        "RelatedCases": {
-          "variants": {
-            "PetRelatedCases1": {
-              "title": "More",
-              "titleHighlight": "happy endings",
-              "caseIds": [
-                "case-2",
-                "case-3",
-                "case-4"
-              ]
             }
           }
         },
@@ -1929,47 +1863,43 @@
                   "image": "/images/adoption/pet-rio.jpg",
                   "imageAlt": "Rio the green Amazon parrot"
                 }
-              ]
-            }
-          }
-        },
-        "AdoptionIncludes": {
-          "variants": {
-            "PetAdoptionIncludes1": {
-              "label": "Ready for Home",
-              "title": "Every Adoption",
-              "titleHighlight": "Includes",
-              "text": "Each companion leaves our sanctuary healthy, settled, and supported.",
-              "image": "/images/facilities/fac-1.jpg",
-              "imageAlt": "Golden spaniel puppy settled on a blanket at home",
-              "buttonText": "Book a Visit",
-              "buttonUrl": "/book-a-visit",
-              "items": [
-                {
-                  "id": "ai1",
-                  "icon": "LuSyringe",
-                  "title": "Vaccines & Microchip",
-                  "text": "Completed by our doctors before going home."
-                },
-                {
-                  "id": "ai2",
-                  "icon": "LuPawPrint",
-                  "title": "Behavior Assessment",
-                  "text": "Honest notes on temperament, habits, and needs."
-                },
-                {
-                  "id": "ai3",
-                  "icon": "LuHeartHandshake",
-                  "title": "Meet & Greet",
-                  "text": "Unhurried time together before you decide."
-                },
-                {
-                  "id": "ai4",
-                  "icon": "LuHouse",
-                  "title": "Transition Support",
-                  "text": "Behavior coaching to help your new pet settle in."
-                }
-              ]
+              ],
+              "includes": {
+                "label": "Ready for Home",
+                "title": "Every Adoption",
+                "titleHighlight": "Includes",
+                "text": "Each companion leaves our sanctuary healthy, settled, and supported.",
+                "image": "/images/facilities/fac-1.jpg",
+                "imageAlt": "Golden spaniel puppy settled on a blanket at home",
+                "buttonText": "Book a Visit",
+                "buttonUrl": "/book-a-visit",
+                "items": [
+                  {
+                    "id": "ai1",
+                    "icon": "LuSyringe",
+                    "title": "Vaccines & Microchip",
+                    "text": "Completed by our doctors before going home."
+                  },
+                  {
+                    "id": "ai2",
+                    "icon": "LuPawPrint",
+                    "title": "Behavior Assessment",
+                    "text": "Honest notes on temperament, habits, and needs."
+                  },
+                  {
+                    "id": "ai3",
+                    "icon": "LuHeartHandshake",
+                    "title": "Meet & Greet",
+                    "text": "Unhurried time together before you decide."
+                  },
+                  {
+                    "id": "ai4",
+                    "icon": "LuHouse",
+                    "title": "Transition Support",
+                    "text": "Behavior coaching to help your new pet settle in."
+                  }
+                ]
+              }
             }
           }
         },
@@ -2240,91 +2170,79 @@
                 ],
                 "buttonText": "Book a Visit",
                 "buttonUrl": "/book-a-visit"
-              }
-            }
-          }
-        },
-        "ArticleSigns": {
-          "variants": {
-            "PetArticleSigns1": {
-              "label": "What to Look For",
-              "title": "5 Signs of",
-              "titleHighlight": "Dental Pain",
-              "text": "Check for these once a week at home.",
-              "items": [
-                {
-                  "id": "s1",
-                  "title": "Chewing on One Side",
-                  "text": "Your pet tilts their head or uses only one side to eat."
-                },
-                {
-                  "id": "s2",
-                  "title": "Dropping Food",
-                  "text": "Kibble falls from the mouth, or your pet walks away mid-meal."
-                },
-                {
-                  "id": "s3",
-                  "title": "Red Gumline",
-                  "text": "A thin red line where the teeth meet the gums."
-                },
-                {
-                  "id": "s4",
-                  "title": "Bad Breath",
-                  "text": "A strong smell that does not go away after eating."
-                },
-                {
-                  "id": "s5",
-                  "title": "Pawing at the Mouth",
-                  "text": "Rubbing the face, drooling, or pulling away from touch."
-                }
-              ],
-              "help": {
-                "title": "Noticed Any of These?",
-                "text": "Book a dental exam so our doctors can take a closer look.",
-                "buttonText": "Book a Visit",
-                "buttonUrl": "/book-a-visit"
-              }
-            }
-          }
-        },
-        "DosDonts": {
-          "variants": {
-            "PetDosDonts1": {
-              "label": "Home Care",
-              "title": "Dental Care",
-              "titleHighlight": "Do's & Don'ts",
-              "text": "Simple habits that keep teeth and gums healthy.",
-              "dos": {
-                "title": "Do",
-                "items": [
-                  "Brush 3–4 nights a week",
-                  "Use toothpaste made for pets",
-                  "Lift the lip and check the gums weekly",
-                  "Book dental X-rays once a year"
-                ]
               },
-              "donts": {
-                "title": "Don't",
+              "signs": {
+                "label": "What to Look For",
+                "title": "5 Signs of",
+                "titleHighlight": "Dental Pain",
+                "text": "Check for these once a week at home.",
                 "items": [
-                  "Use human toothpaste, which can be toxic to pets",
-                  "Give hard bones that can crack teeth",
-                  "Ignore bad breath or bleeding gums",
-                  "Wait for your pet to stop eating"
+                  {
+                    "id": "s1",
+                    "title": "Chewing on One Side",
+                    "text": "Your pet tilts their head or uses only one side to eat."
+                  },
+                  {
+                    "id": "s2",
+                    "title": "Dropping Food",
+                    "text": "Kibble falls from the mouth, or your pet walks away mid-meal."
+                  },
+                  {
+                    "id": "s3",
+                    "title": "Red Gumline",
+                    "text": "A thin red line where the teeth meet the gums."
+                  },
+                  {
+                    "id": "s4",
+                    "title": "Bad Breath",
+                    "text": "A strong smell that does not go away after eating."
+                  },
+                  {
+                    "id": "s5",
+                    "title": "Pawing at the Mouth",
+                    "text": "Rubbing the face, drooling, or pulling away from touch."
+                  }
+                ],
+                "help": {
+                  "title": "Noticed Any of These?",
+                  "text": "Book a dental exam so our doctors can take a closer look.",
+                  "buttonText": "Book a Visit",
+                  "buttonUrl": "/book-a-visit"
+                }
+              },
+              "dosDonts": {
+                "label": "Home Care",
+                "title": "Dental Care",
+                "titleHighlight": "Do's & Don'ts",
+                "text": "Simple habits that keep teeth and gums healthy.",
+                "dos": {
+                  "title": "Do",
+                  "items": [
+                    "Brush 3–4 nights a week",
+                    "Use toothpaste made for pets",
+                    "Lift the lip and check the gums weekly",
+                    "Book dental X-rays once a year"
+                  ]
+                },
+                "donts": {
+                  "title": "Don't",
+                  "items": [
+                    "Use human toothpaste, which can be toxic to pets",
+                    "Give hard bones that can crack teeth",
+                    "Ignore bad breath or bleeding gums",
+                    "Wait for your pet to stop eating"
+                  ]
+                }
+              },
+              "related": {
+                "title": "Keep",
+                "titleHighlight": "reading",
+                "blogIds": [
+                  "blog-2",
+                  "blog-3",
+                  "blog-4"
                 ]
               }
-            }
-          }
-        },
-        "RelatedBlogs": {
-          "variants": {
-            "PetRelatedBlogs1": {
-              "title": "Keep",
-              "titleHighlight": "reading",
-              "blogIds": [
-                "blog-2",
-                "blog-3",
-                "blog-4"
-              ]
             }
           }
         },
@@ -2762,36 +2680,6 @@
                   "answer": "Yes, Dr. Priya Nair leads our separate predator-free exotic wing."
                 }
               ]
-            },
-            "PetFaq2": {
-              "label": "FAQs",
-              "title": "Questions About",
-              "titleHighlight": "This Treatment",
-              "text": "What pet parents usually ask about leg injuries.",
-              "buttonText": "Contact",
-              "buttonUrl": "/contact",
-              "items": [
-                {
-                  "id": "cf1",
-                  "question": "How do I know if my dog has a leg injury?",
-                  "answer": "Look for limping, stiffness after rest, or trouble with stairs and jumping. If you notice any of these, book an exam."
-                },
-                {
-                  "id": "cf2",
-                  "question": "How long does recovery take?",
-                  "answer": "Atlas recovered in 10 weeks. Every pet is different, so your doctor will give you a timeline after the exam."
-                },
-                {
-                  "id": "cf3",
-                  "question": "What is an underwater treadmill?",
-                  "answer": "Your dog walks in warm water that supports their weight. It builds muscle with less pressure on sore joints."
-                },
-                {
-                  "id": "cf4",
-                  "question": "Can my dog run and play again?",
-                  "answer": "Atlas returned to full trail hikes. Your doctor will tell you when it is safe to restart each activity."
-                }
-              ]
             }
           }
         },
@@ -2897,6 +2785,18 @@
                     "time": "Open 24 / 7"
                   }
                 ]
+              },
+              "location": {
+                "label": "Our Location",
+                "title": "Find Us",
+                "titleHighlight": "on the Map",
+                "text": "221 Willow Park Road, Portland, OR 97201",
+                "buttonText": "Get Directions",
+                "buttonUrl": "https://www.google.com/maps/dir/?api=1&destination=221%20Willow%20Park%20Road%2C%20Portland%2C%20OR%2097201",
+                "map": {
+                  "title": "Map showing the Nestpaw clinic location",
+                  "url": "https://www.google.com/maps?q=221%20Willow%20Park%20Road%2C%20Portland%2C%20OR%2097201&z=14&output=embed"
+                }
               }
             }
           }
@@ -2931,22 +2831,6 @@
               "successTitle": "Message Sent",
               "success": "Our care concierge replies within two hours.",
               "resetText": "New Message"
-            }
-          }
-        },
-        "LocationMap": {
-          "variants": {
-            "PetLocationMap1": {
-              "label": "Our Location",
-              "title": "Find Us",
-              "titleHighlight": "on the Map",
-              "text": "221 Willow Park Road, Portland, OR 97201",
-              "buttonText": "Get Directions",
-              "buttonUrl": "https://www.google.com/maps/dir/?api=1&destination=221%20Willow%20Park%20Road%2C%20Portland%2C%20OR%2097201",
-              "map": {
-                "title": "Map showing the Nestpaw clinic location",
-                "url": "https://www.google.com/maps?q=221%20Willow%20Park%20Road%2C%20Portland%2C%20OR%2097201&z=14&output=embed"
-              }
             }
           }
         },

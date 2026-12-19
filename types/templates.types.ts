@@ -233,7 +233,7 @@ export interface ServicesData extends HeadingData {
   items: ServiceItem[];
 }
 
-export interface ServiceOverviewData {
+export interface ServiceDetailData {
   icon: string;
   label: string;
   title: string;
@@ -247,6 +247,9 @@ export interface ServiceOverviewData {
   highlights: string[];
   primaryButton: ButtonData;
   secondaryButton: ButtonData;
+  flow: ServiceStepsData;
+  includes: ServiceIncludesData;
+  related: RelatedServicesData;
 }
 
 export interface ServiceStepsData {
@@ -327,6 +330,7 @@ export interface CasesData extends HeadingData {
   filters?: OptionItem[];
   pagination?: PaginationData;
   items: CaseItem[];
+  beforeAfter?: BeforeAfterData;
 }
 
 export interface CaseDetailData {
@@ -343,6 +347,9 @@ export interface CaseDetailData {
   };
   primaryButton: ButtonData;
   secondaryButton: ButtonData;
+  summary: CaseSummaryData;
+  faq: FaqData;
+  related: RelatedCasesData;
 }
 
 export interface RelatedCasesData {
@@ -372,6 +379,7 @@ export interface AdoptionData extends HeadingData {
   linkUrl: string;
   pagination?: PaginationData;
   items: AdoptionPet[];
+  includes?: AdoptionIncludesData;
 }
 
 export interface AdoptionIncludesData extends HeadingData {
@@ -466,6 +474,9 @@ export interface BlogDetailData {
     buttonText: string;
     buttonUrl: string;
   };
+  signs: ArticleSignsData;
+  dosDonts: DosDontsData;
+  related: RelatedBlogsData;
 }
 
 export interface RelatedBlogsData {
@@ -577,6 +588,7 @@ export interface ContactData extends HeadingData {
       time: string;
     }[];
   };
+  location: LocationMapData;
 }
 
 export interface EnquiryFormData {
@@ -688,26 +700,16 @@ export interface PetSections {
   Hero?: Variants<HeroData>;
   AboutUs?: Variants<AboutUsData>;
   Services?: Variants<ServicesData>;
-  ServiceOverview?: Variants<ServiceOverviewData>;
-  ServiceSteps?: Variants<ServiceStepsData>;
-  ServiceIncludes?: Variants<ServiceIncludesData>;
-  RelatedServices?: Variants<RelatedServicesData>;
+  ServiceDetail?: Variants<ServiceDetailData>;
   Process?: Variants<ProcessData>;
   Plans?: Variants<PlansData>;
-  BeforeAfter?: Variants<BeforeAfterData>;
   Cases?: Variants<CasesData>;
   CaseDetail?: Variants<CaseDetailData>;
-  CaseSummary?: Variants<CaseSummaryData>;
-  RelatedCases?: Variants<RelatedCasesData>;
   Adoption?: Variants<AdoptionData>;
-  AdoptionIncludes?: Variants<AdoptionIncludesData>;
   Testimonials?: Variants<TestimonialsData>;
   Blogs?: Variants<BlogsData>;
   BlogGrid?: Variants<BlogGridData>;
   BlogDetail?: Variants<BlogDetailData>;
-  ArticleSigns?: Variants<ArticleSignsData>;
-  DosDonts?: Variants<DosDontsData>;
-  RelatedBlogs?: Variants<RelatedBlogsData>;
   Stats?: Variants<StatsData>;
   Values?: Variants<ValuesData>;
   Why?: Variants<WhyData>;
@@ -718,7 +720,6 @@ export interface PetSections {
   Booking?: Variants<BookingData>;
   Contact?: Variants<ContactData>;
   EnquiryForm?: Variants<EnquiryFormData>;
-  LocationMap?: Variants<LocationMapData>;
   Cta?: Variants<CtaData>;
   Newsletter?: Variants<NewsletterData>;
   LegalContent?: Variants<LegalContentData>;

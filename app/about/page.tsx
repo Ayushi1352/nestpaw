@@ -3,7 +3,6 @@ import rawData from "@/data/templates.json";
 import type { NestpawTemplateData } from "@/types/templates.types";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { AboutUs } from "@/components/sections/AboutUs";
-import { Stats } from "@/components/sections/Stats";
 import { Values } from "@/components/sections/Values";
 import { Cta } from "@/components/sections/Cta";
 
@@ -18,8 +17,7 @@ export default function AboutPage() {
   return (
     <main className="flex-1">
       <Breadcrumb data={commonData.aboutBreadcrumb} globalUI={commonData.globalUI} />
-      <AboutUs data={sectionData.AboutUs?.variants?.PetAboutUs1} tone="main" showButton={false} />
-      <Stats data={sectionData.Stats?.variants?.PetStats1} />
+      <AboutUs data={sectionData.AboutUs?.variants?.PetAboutUs1} stats={sectionData.Stats?.variants?.PetStats1} tone="main" showButton={false} />
       <Values data={sectionData.Values?.variants?.PetValues1} tone="main" />
       <Cta data={sectionData.Cta?.variants?.PetCta1} />
     </main>
