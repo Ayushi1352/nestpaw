@@ -47,7 +47,7 @@ export const Faq = ({ data, tone = "main", limit, showButton = true }: Props) =>
                     <span className="font-display text-[1rem] text-[var(--color-accent)] lg:text-[1.3rem]">
                       0{idx + 1}
                     </span>
-                    <span className="font-display text-[1.25rem] leading-[1.3] text-[var(--color-ink)] transition-colors group-hover:text-[var(--color-brand)] lg:text-[1.85rem]">
+                    <span className="font-display text-[min(1.25rem,6vw)] leading-[1.3] text-[var(--color-ink)] transition-colors group-hover:text-[var(--color-brand)] lg:text-[1.85rem]">
                       {item.question}
                     </span>
                   </div>

@@ -10,6 +10,9 @@ import { Newsletter } from "@/components/sections/Newsletter";
 // One common detail page for every article: every card links to /journal/journal-details, the only slug.
 export const metadata: Metadata = { ...(rawData as NestpawTemplateData).common.journalDetailBreadcrumb?.seo };
 
+/** The page waits for the slug only to turn an unknown one into the 404 page; the known ones are prerendered, so no loading state is needed */
+export const instant = false;
+
 /** The slugs of the cards' links in templates.json; any other slug is a 404 */
 const slugs = slugsOf((rawData as NestpawTemplateData).categories.PetAnimalSanctuary.sections.BlogGrid?.variants?.PetBlogGrid1?.items);
 

@@ -25,7 +25,7 @@ export default function Home() {
       <PhotoMosaic data={sectionData.Gallery?.variants?.PetGallery1} tone="main" />
       <Testimonials data={sectionData.Testimonials?.variants?.PetTestimonials1} tone="tint" />
       <Blogs data={sectionData.Blogs?.variants?.PetBlogs1} tone="main" />
-      <Cta data={sectionData.Cta?.variants?.PetCta1} />
+      <Cta data={sectionData.Cta?.variants?.PetCta1} tone="tint" />
     </main>
   );
 }

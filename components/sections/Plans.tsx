@@ -21,7 +21,7 @@ export const Plans = ({ data, faq, tone = "main" }: Props) => {
         <div className={container}>
           <SectionHeading align="center" label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} />
 
-          <div className="mt-10 grid items-stretch gap-4 md:grid-cols-3 lg:mt-[2.6rem] lg:gap-[1.4rem]">
+          <div className="mt-10 grid items-stretch gap-4 md:grid-cols-2 lg:mt-[2.6rem] lg:grid-cols-3 lg:gap-[1.4rem]">
             {data.items.map((plan, idx) => {
               const featured = Boolean(plan.featured);
               return (
@@ -29,9 +29,9 @@ export const Plans = ({ data, faq, tone = "main" }: Props) => {
                   key={plan.id}
                   data-reveal
                   data-reveal-delay={idx * 80}
-                  className={`relative flex min-w-0 flex-col rounded-[1.75rem] p-6 md:p-5 lg:rounded-[2.2rem] lg:p-[2.4rem] ${
+                  className={`relative flex min-w-0 flex-col rounded-[1.75rem] p-6 md:last:odd:col-span-2 lg:rounded-[2.2rem] lg:last:odd:col-span-1 lg:p-[2.4rem] ${
                     featured
-                      ? "bg-[var(--color-ink)] text-[var(--color-chalk)] md:-my-4 lg:-my-[1.4rem]"
+                      ? "bg-[var(--color-ink)] text-[var(--color-chalk)] lg:-my-[1.4rem]"
                       : "bg-[var(--color-bg-tint)] text-[var(--color-text)]"
                   }`}
                 >
@@ -61,7 +61,7 @@ export const Plans = ({ data, faq, tone = "main" }: Props) => {
 
                   <ul className={`mt-6 flex-1 space-y-3 border-t pt-6 lg:mt-[2rem] lg:space-y-[0.9rem] lg:pt-[1.8rem] ${featured ? "border-[var(--color-ink-line)]" : "border-[var(--color-border-strong)]"}`}>
                     {plan.features.map((feat) => (
-                      <li key={feat} className="flex items-start gap-3 font-sans text-[0.96rem] md:gap-2.5 md:text-[0.88rem] lg:gap-3 lg:text-[1.14rem]">
+                      <li key={feat} className="flex items-start gap-3 font-sans text-[0.96rem] lg:text-[1.14rem]">
                         <span className={`mt-0.5 grid size-5 shrink-0 place-items-center rounded-full lg:size-[1.5rem] ${featured ? "bg-[var(--color-brand-light)] text-[var(--color-ink)]" : "bg-[var(--color-brand)] text-[var(--color-white)]"}`}>
                           <Icon name="LuCheck" className="size-3 lg:size-[0.9rem]" />
                         </span>

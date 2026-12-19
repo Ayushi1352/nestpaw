@@ -17,7 +17,7 @@ export default function HowItWorksPage() {
     <main className="flex-1">
       <Breadcrumb data={commonData.howItWorksBreadcrumb} globalUI={commonData.globalUI} />
       <Process data={sectionData.Process?.variants?.PetProcess1} why={sectionData.Why?.variants?.PetWhy1} tone="tint" showButton={false} />
-      <Cta data={sectionData.Cta?.variants?.PetCta1} />
+      <Cta data={sectionData.Cta?.variants?.PetCta1} tone="tint" />
     </main>
   );
 }

@@ -10,6 +10,11 @@ export const container = "mx-auto max-w-[124rem] px-4 sm:px-6 md:px-10 lg:px-[6r
 /** Uniform vertical spacing above and below every section */
 export const sectionSpace = "py-[var(--section-gap)]";
 
+/** Heading with its button beside it on desktop; on phones and tablets the button goes under the cards (container, heading row, button) */
+export const headStack = "max-lg:flex max-lg:flex-col";
+export const headRow = "max-lg:contents lg:flex lg:items-end lg:justify-between lg:gap-6";
+export const headButton = "max-lg:order-last max-lg:mt-8 max-lg:self-center";
+
 /** A section's background: white or the light tint */
 export const toneClass = (tone: "main" | "tint") => (tone === "tint" ? "bg-[var(--color-bg-tint)]" : "bg-[var(--color-bg-main)]");
 
@@ -19,9 +24,9 @@ export const radius = "rounded-[1.75rem] lg:rounded-[2.4rem]";
 /** Quiet surface card: no heavy borders, soft tint */
 export const cardClass = `bg-[var(--color-bg-card)] ring-1 ring-[var(--color-border)] ${radius}`;
 
-/** Serif display headline size used by section headings */
+/** Serif display headline size used by section headings; small phones get a smaller size so no heading passes two lines */
 export const displayTitle =
-  "font-display leading-[1.08] text-[clamp(2.3rem,7vw,3.2rem)] [text-wrap:balance] lg:text-[4.6rem]";
+  "font-display leading-[1.08] text-[max(min(13vw-0.7rem,2.3rem),min(7vw,3.2rem))] [text-wrap:balance] lg:text-[4.6rem]";
 
 /** Description paragraph size, shared with the hero description */
 export const leadText = "font-sans text-[1.04rem] leading-[1.6] lg:text-[1.3rem]";

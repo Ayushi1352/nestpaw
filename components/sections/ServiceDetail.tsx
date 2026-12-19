@@ -29,10 +29,10 @@ export const ServiceDetail = ({ data, services = [], detailsText }: Props) => {
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[1.5rem] bg-[var(--color-bg-tint)] lg:rounded-[2rem]">
               <Image src={data.image} alt={data.imageAlt} fill priority sizes="(max-width: 1023px) 100vw, 42vw" className="object-cover" />
             </div>
-            <div className="absolute -bottom-5 right-4 grid size-28 place-items-center rounded-full bg-[var(--color-accent)] text-center text-[var(--color-white)] lg:-bottom-[2rem] lg:right-[2rem] lg:size-[10rem]">
+            <div className="absolute -bottom-4 right-3 grid size-20 place-items-center sm:-bottom-5 sm:right-4 sm:size-28 rounded-full bg-[var(--color-accent)] text-center text-[var(--color-white)] lg:-bottom-[2rem] lg:right-[2rem] lg:size-[10rem]">
               <span>
-                <span className="block font-display text-[1.3rem] leading-none lg:text-[2rem]">{data.badge.value}</span>
-                <span className="mt-1 block font-sans text-[0.72rem] lg:text-[0.95rem]">{data.badge.label}</span>
+                <span className="block font-display text-[1rem] leading-none sm:text-[1.3rem] lg:text-[2rem]">{data.badge.value}</span>
+                <span className="mt-0.5 block font-sans text-[0.6rem] sm:mt-1 sm:text-[0.72rem] lg:text-[0.95rem]">{data.badge.label}</span>
               </span>
             </div>
           </div>

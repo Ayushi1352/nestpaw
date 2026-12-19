@@ -1,7 +1,7 @@
 import Image from "next/image";
 import type { StatsData } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
-import { container } from "@/components/ui/classes";
+import { container, sectionSpace } from "@/components/ui/classes";
 
 type Props = {
   data?: StatsData;
@@ -11,7 +11,7 @@ export const Stats = ({ data }: Props) => {
   if (!data) return null;
 
   return (
-    <section aria-label={data.label} className="relative isolate overflow-hidden bg-[var(--color-ink-deep)] py-16 lg:py-[6rem]">
+    <section aria-label={data.label} className={`relative isolate overflow-hidden bg-[var(--color-ink-deep)] ${sectionSpace}`}>
       <Image src={data.image} alt="" fill sizes="100vw" className="-z-10 object-cover opacity-35" />
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[var(--color-ink-92)]/80" />
       <div className={container}>

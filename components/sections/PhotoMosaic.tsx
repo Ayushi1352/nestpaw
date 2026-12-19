@@ -7,7 +7,7 @@ import type { GalleryData, SectionTone } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { Lightbox } from "@/components/ui/Lightbox";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { buttonArrow, buttonSize, container, lightOutlineButtonClass, sectionSpace, toneClass } from "@/components/ui/classes";
+import { buttonArrow, buttonSize, container, headButton, headRow, headStack, lightOutlineButtonClass, sectionSpace, toneClass } from "@/components/ui/classes";
 
 type Props = {
   data?: GalleryData;
@@ -20,11 +20,11 @@ export const PhotoMosaic = ({ data, tone = "main" }: Props) => {
 
   return (
     <section className={`${sectionSpace} ${toneClass(tone)}`}>
-      <div className={container}>
-        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+      <div className={`${container} ${headStack}`}>
+        <div className={headRow}>
           <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} />
           {data.buttonUrl && (
-            <Link href={data.buttonUrl} className={`${lightOutlineButtonClass} ${buttonSize} self-start lg:self-auto`}>
+            <Link href={data.buttonUrl} className={`${lightOutlineButtonClass} ${buttonSize} ${headButton}`}>
               {data.buttonText}
               <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
             </Link>

@@ -7,8 +7,11 @@ import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { CaseDetail } from "@/components/sections/CaseDetail";
 import { Cta } from "@/components/sections/Cta";
 
-// One common detail page for every case: every card links to /case-studies/case-details, the only slug.
+// One common detail page for every case: every card links to /case-studies/case-studies-details, the only slug.
 export const metadata: Metadata = { ...(rawData as NestpawTemplateData).common.caseDetailBreadcrumb?.seo };
+
+/** The page waits for the slug only to turn an unknown one into the 404 page; the known ones are prerendered, so no loading state is needed */
+export const instant = false;
 
 /** The slugs of the cards' links in templates.json; any other slug is a 404 */
 const slugs = slugsOf((rawData as NestpawTemplateData).categories.PetAnimalSanctuary.sections.Cases?.variants?.PetCases2?.items);

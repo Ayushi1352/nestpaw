@@ -64,6 +64,7 @@ export const Header = ({ data, company }: Props) => {
   if (!data) return null;
 
   return (
+    <>
     <header
       className={`sticky top-0 z-50 w-full transition-[background-color,box-shadow] duration-300 ${
         scrolled ? "bg-[var(--color-glass)] shadow-[0_1px_0_var(--color-border)] backdrop-blur-md" : "bg-[var(--color-bg-main)]"
@@ -155,7 +156,9 @@ export const Header = ({ data, company }: Props) => {
         </div>
       </div>
 
-      {/* Mobile / Tablet Drawer */}
+    </header>
+
+      {/* Mobile / Tablet Drawer: kept outside <header>, whose backdrop blur would otherwise trap these fixed panels inside it */}
       <div
         aria-hidden={!menuOpen}
         onClick={() => setMenuOpen(false)}
@@ -265,6 +268,6 @@ export const Header = ({ data, company }: Props) => {
           </Link>
         </div>
       </nav>
-    </header>
+    </>
   );
 };

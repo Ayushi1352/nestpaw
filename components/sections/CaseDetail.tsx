@@ -71,11 +71,11 @@ export const CaseDetail = ({ data, cases = [], detailsText }: Props) => {
         <div className={container}>
           <SectionHeading align="center" label={data.summary.label} title={data.summary.title} titleHighlight={data.summary.titleHighlight} text={data.summary.text} />
 
-          <ol className="mt-10 grid gap-10 md:grid-cols-3 md:gap-6 lg:mt-[3rem] lg:gap-[2.6rem]">
+          <ol className="mt-10 grid gap-5 md:grid-cols-2 md:gap-6 lg:mt-[3rem] lg:grid-cols-3 lg:gap-[2.6rem]">
             {data.summary.items.map((item, idx) => {
               const last = idx === data.summary.items.length - 1;
               return (
-                <li key={item.id} className="relative">
+                <li key={item.id}>
                   <div
                     data-reveal
                     data-reveal-delay={idx * 80}
@@ -97,16 +97,6 @@ export const CaseDetail = ({ data, cases = [], detailsText }: Props) => {
                       {item.text}
                     </p>
                   </div>
-
-                  {/* Arrow to the next card: down on mobile, right from tablet up */}
-                  {!last && (
-                    <span
-                      aria-hidden="true"
-                      className="absolute -bottom-5 left-1/2 z-10 grid size-10 -translate-x-1/2 translate-y-1/2 place-items-center rounded-full bg-[var(--color-accent)] text-[var(--color-white)] md:-right-3 md:bottom-auto md:left-auto md:top-1/2 md:-translate-y-1/2 md:translate-x-1/2 lg:-right-[1.3rem] lg:size-[3.6rem]"
-                    >
-                      <Icon name="LuArrowRight" className="size-5 rotate-90 md:rotate-0 lg:size-[1.4rem]" />
-                    </span>
-                  )}
                 </li>
               );
             })}

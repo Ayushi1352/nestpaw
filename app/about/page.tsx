@@ -19,7 +19,7 @@ export default function AboutPage() {
       <Breadcrumb data={commonData.aboutBreadcrumb} globalUI={commonData.globalUI} />
       <AboutUs data={sectionData.AboutUs?.variants?.PetAboutUs1} stats={sectionData.Stats?.variants?.PetStats1} tone="main" showButton={false} />
       <Values data={sectionData.Values?.variants?.PetValues1} tone="main" />
-      <Cta data={sectionData.Cta?.variants?.PetCta1} />
+      <Cta data={sectionData.Cta?.variants?.PetCta1} tone="tint" />
     </main>
   );
 }

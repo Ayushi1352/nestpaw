@@ -23,10 +23,10 @@ export const Breadcrumb = ({ data, globalUI }: Props) => {
           {words.join(" ")} {lastWord && <em className="hl">{lastWord}</em>}
         </h1>
 
-        <nav aria-label={globalUI.breadcrumbLabel} className="mt-8 inline-flex flex-wrap items-center gap-2 rounded-full border border-[var(--color-chalk-30)] px-4 py-2 font-sans text-[0.86rem] text-[var(--color-chalk-75)] backdrop-blur lg:mt-[2.4rem] lg:gap-[0.6rem] lg:px-[1.3rem] lg:py-[0.6rem] lg:text-[1rem]">
+        <nav aria-label={globalUI.breadcrumbLabel} className="mt-8 inline-flex max-w-full items-center gap-1.5 whitespace-nowrap rounded-full border border-[var(--color-chalk-30)] px-3.5 py-2 font-sans text-[min(0.86rem,3.5vw)] max-[340px]:text-[3.2vw] sm:gap-2 sm:px-4 text-[var(--color-chalk-75)] backdrop-blur lg:mt-[2.4rem] lg:gap-[0.6rem] lg:px-[1.3rem] lg:py-[0.6rem] lg:text-[1rem]">
           {data.paths.map((item, idx) => (
-            <span key={item.id} className="inline-flex items-center gap-2 lg:gap-[0.6rem]">
-              {idx > 0 && <Icon name="LuChevronRight" className="size-3.5 lg:size-[1rem]" />}
+            <span key={item.id} className="inline-flex items-center gap-1.5 sm:gap-2 lg:gap-[0.6rem]">
+              {idx > 0 && <Icon name="LuChevronRight" className="size-3 shrink-0 sm:size-3.5 lg:size-[1rem]" />}
               {item.url ? (
                 <Link href={item.url} className="transition-colors hover:text-[var(--color-white)]">
                   {item.label}

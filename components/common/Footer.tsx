@@ -19,9 +19,9 @@ export const Footer = ({ data, company, links }: Props) => {
 
   return (
     <footer className="bg-[var(--color-ink-deep)] text-[var(--color-chalk-75)]">
-      <div className={`${container} grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[1.5fr_repeat(2,minmax(0,0.9fr))_1.3fr] lg:gap-[2.6rem] lg:py-[4rem]`}>
+      <div className={`${container} grid grid-cols-2 gap-x-6 gap-y-10 py-12 sm:grid-cols-[1fr_1fr_1.6fr] lg:grid-cols-[1.5fr_repeat(2,minmax(0,0.9fr))_1.3fr] lg:gap-[2.6rem] lg:py-[4rem]`}>
         {/* Brand */}
-        <div className="min-w-0 sm:col-span-2 lg:col-span-1">
+        <div className="col-span-2 min-w-0 sm:col-span-3 lg:col-span-1">
           <Logo company={company} tone="light" />
           <p className={`mt-4 max-w-[24rem] text-[var(--color-chalk-75)] lg:mt-[1.2rem] ${leadText}`}>{data.description}</p>
           <div className="mt-5 flex flex-wrap items-center gap-2 lg:mt-[1.4rem] lg:gap-[0.6rem]">
@@ -61,7 +61,7 @@ export const Footer = ({ data, company, links }: Props) => {
         ))}
 
         {/* Contact */}
-        <div className="min-w-0">
+        <div className="col-span-2 min-w-0 sm:col-span-1">
           <p className={heading}>{data.contactTitle}</p>
           <ul className="mt-4 space-y-4 lg:mt-[1.2rem] lg:space-y-[1.1rem]">
             {contacts.map((item) => {

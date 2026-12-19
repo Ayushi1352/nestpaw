@@ -17,7 +17,7 @@ export default function ServicesPage() {
     <main className="flex-1">
       <Breadcrumb data={commonData.servicesBreadcrumb} globalUI={commonData.globalUI} />
       <ServicesGrid data={sectionData.Services?.variants?.PetServices2} tone="main" />
-      <Cta data={sectionData.Cta?.variants?.PetCta1} />
+      <Cta data={sectionData.Cta?.variants?.PetCta1} tone="tint" />
     </main>
   );
 }

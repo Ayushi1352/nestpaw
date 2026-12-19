@@ -17,7 +17,7 @@ export default function AdoptionPage() {
     <main className="flex-1">
       <Breadcrumb data={commonData.adoptionBreadcrumb} globalUI={commonData.globalUI} />
       <Adoption data={sectionData.Adoption?.variants?.PetAdoption2} process={sectionData.Process?.variants?.PetProcess1} tone="main" />
-      <Cta data={sectionData.Cta?.variants?.PetCta1} />
+      <Cta data={sectionData.Cta?.variants?.PetCta1} tone="tint" />
     </main>
   );
 }

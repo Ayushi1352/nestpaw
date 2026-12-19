@@ -8,7 +8,7 @@ import { FilterPills } from "@/components/ui/FilterPills";
 import { Icon } from "@/components/ui/Icon";
 import { Pagination } from "@/components/ui/Pagination";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { buttonArrow, buttonSize, container, lightOutlineButtonClass, sectionSpace, toneClass } from "@/components/ui/classes";
+import { buttonArrow, buttonSize, container, headButton, headRow, headStack, lightOutlineButtonClass, sectionSpace, toneClass } from "@/components/ui/classes";
 import { usePagedFilter } from "@/components/ui/usePagedFilter";
 
 type Props = {
@@ -37,12 +37,12 @@ export const Adoption = ({ data, process, tone = "main" }: Props) => {
   return (
     <>
       <section className={`${sectionSpace} ${toneClass(tone)}`}>
-        <div className={container}>
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <div className={`${container} ${headStack}`}>
+          <div className={data.buttonUrl ? headRow : "flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between"}>
             <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} />
             {data.filters && data.filterLabel && <FilterPills options={data.filters} selected={filter} onSelect={selectFilter} label={data.filterLabel} />}
             {data.buttonUrl && (
-              <Link href={data.buttonUrl} className={`${lightOutlineButtonClass} ${buttonSize} self-start lg:self-auto`}>
+              <Link href={data.buttonUrl} className={`${lightOutlineButtonClass} ${buttonSize} ${headButton}`}>
                 {data.buttonText}
                 <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
               </Link>
@@ -87,10 +87,10 @@ export const Adoption = ({ data, process, tone = "main" }: Props) => {
 
       {data.includes && (
         <section className={`${sectionSpace} bg-[var(--color-bg-main)]`}>
-          <div className={container}>
-            <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div className={`${container} ${headStack}`}>
+            <div className={headRow}>
               <SectionHeading label={data.includes.label} title={data.includes.title} titleHighlight={data.includes.titleHighlight} text={data.includes.text} />
-              <Link href={data.includes.buttonUrl} className={`${lightOutlineButtonClass} ${buttonSize} self-start lg:self-auto`}>
+              <Link href={data.includes.buttonUrl} className={`${lightOutlineButtonClass} ${buttonSize} ${headButton}`}>
                 {data.includes.buttonText}
                 <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
               </Link>

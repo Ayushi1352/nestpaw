@@ -17,7 +17,7 @@ export default function FacilitiesPage() {
     <main className="flex-1">
       <Breadcrumb data={commonData.facilitiesBreadcrumb} globalUI={commonData.globalUI} />
       <Facilities data={sectionData.Facilities?.variants?.PetFacilities1} tone="main" />
-      <Cta data={sectionData.Cta?.variants?.PetCta1} />
+      <Cta data={sectionData.Cta?.variants?.PetCta1} tone="tint" />
     </main>
   );
 }

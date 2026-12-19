@@ -2,7 +2,7 @@ import type { CompanyData, ContactData, EnquiryFormData, SectionTone } from "@/t
 import { EnquiryForm } from "@/components/sections/EnquiryForm";
 import { Icon } from "@/components/ui/Icon";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { buttonArrow, buttonClass, buttonSize, cardClass, container, sectionSpace, toneClass } from "@/components/ui/classes";
+import { buttonArrow, buttonClass, buttonSize, cardClass, container, headButton, headRow, headStack, sectionSpace, toneClass } from "@/components/ui/classes";
 import { external } from "@/components/ui/links";
 
 type Props = {
@@ -56,11 +56,11 @@ export const Contact = ({ data, form, company, tone = "main" }: Props) => {
               <h3 className="font-display text-[1.4rem] text-[var(--color-white)] lg:text-[1.8rem]">
                 {data.hours.title}
               </h3>
-              <dl className="mt-4 space-y-2.5 border-t border-[var(--color-ink-line)] pt-4">
+              <dl className="mt-4 border-t border-[var(--color-ink-line)] max-sm:divide-y max-sm:divide-[var(--color-ink-line)] sm:space-y-2.5 sm:pt-4">
                 {data.hours.items.map((row) => (
-                  <div key={row.id} className="flex items-center justify-between gap-3 font-sans text-[0.88rem] lg:text-[1.08rem]">
+                  <div key={row.id} className="font-sans text-[0.88rem] max-sm:py-3 max-sm:last:pb-0 sm:flex sm:items-center sm:justify-between sm:gap-3 lg:text-[1.08rem]">
                     <dt className="min-w-0 font-semibold text-[var(--color-white)]">{row.day}</dt>
-                    <dd className="shrink-0 whitespace-nowrap text-right text-[var(--color-chalk-75)]">{row.time}</dd>
+                    <dd className="shrink-0 whitespace-nowrap text-[var(--color-chalk-75)] max-sm:mt-0.5 sm:text-right">{row.time}</dd>
                   </div>
                 ))}
               </dl>
@@ -74,10 +74,10 @@ export const Contact = ({ data, form, company, tone = "main" }: Props) => {
       </section>
 
       <section className={`${sectionSpace} bg-[var(--color-bg-main)]`}>
-        <div className={container}>
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <div className={`${container} ${headStack}`}>
+          <div className={headRow}>
             <SectionHeading label={data.location.label} title={data.location.title} titleHighlight={data.location.titleHighlight} text={data.location.text} />
-            <a href={data.location.buttonUrl} {...external(data.location.buttonUrl)} className={`${buttonClass} ${buttonSize} self-start lg:self-auto`}>
+            <a href={data.location.buttonUrl} {...external(data.location.buttonUrl)} className={`${buttonClass} ${buttonSize} ${headButton}`}>
               {data.location.buttonText}
               <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
             </a>

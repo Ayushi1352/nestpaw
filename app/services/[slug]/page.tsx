@@ -10,6 +10,9 @@ import { Cta } from "@/components/sections/Cta";
 // One common detail page for every service: every card links to /services/service-details, the only slug.
 export const metadata: Metadata = { ...(rawData as NestpawTemplateData).common.serviceDetailBreadcrumb?.seo };
 
+/** The page waits for the slug only to turn an unknown one into the 404 page; the known ones are prerendered, so no loading state is needed */
+export const instant = false;
+
 /** The slugs of the cards' links in templates.json; any other slug is a 404 */
 const slugs = slugsOf((rawData as NestpawTemplateData).categories.PetAnimalSanctuary.sections.Services?.variants?.PetServices2?.items);
 
@@ -31,7 +34,7 @@ export default async function ServiceDetailsPage({ params }: PageProps<"/service
     <main className="flex-1">
       <Breadcrumb data={commonData.serviceDetailBreadcrumb} globalUI={commonData.globalUI} />
       <ServiceDetail data={sectionData.ServiceDetail?.variants?.PetServiceDetail1} services={servicesData?.items} detailsText={servicesData?.detailsText ?? ""} />
-      <Cta data={sectionData.Cta?.variants?.PetCta1} tone="main" />
+      <Cta data={sectionData.Cta?.variants?.PetCta1} tone="tint" />
     </main>
   );
 }

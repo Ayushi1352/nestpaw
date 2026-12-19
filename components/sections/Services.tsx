@@ -73,13 +73,13 @@ export const Services = ({ data, plans }: Props) => {
             {data.items.map((item) => (
               <Link key={item.id} href={item.url} className="relative block aspect-[4/3.6] w-[82%] shrink-0 snap-start overflow-hidden rounded-[1.5rem] sm:w-[44%]">
                 <Image src={item.image} alt={item.imageAlt} fill sizes="76vw" className="object-cover" />
-                <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(0deg,var(--color-ink-deep-95)_0%,transparent_60%)]" />
-                <div className="absolute inset-x-0 bottom-0 p-5">
-                  <span className="grid size-10 place-items-center rounded-full bg-[var(--color-accent)] text-[var(--color-white)]">
-                    <Icon name={item.icon} className="size-4" />
+                <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(0deg,var(--color-ink-deep-95)_0%,transparent_45%)] sm:bg-[linear-gradient(0deg,var(--color-ink-deep-95)_0%,transparent_60%)]" />
+                <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5">
+                  <span className="grid size-8 place-items-center rounded-full bg-[var(--color-accent)] text-[var(--color-white)] sm:size-10">
+                    <Icon name={item.icon} className="size-3.5 sm:size-4" />
                   </span>
-                  <h3 className="mt-3 font-display text-[1.8rem] leading-none text-[var(--color-white)]">{item.title}</h3>
-                  <p className="mt-1.5 font-sans text-[0.86rem] text-[var(--color-chalk-75)]">{item.duration} · {item.priceRange}</p>
+                  <h3 className="mt-2 font-display text-[1.3rem] leading-tight text-[var(--color-white)] sm:mt-3 sm:text-[1.8rem] sm:leading-none">{item.title}</h3>
+                  <p className="mt-1 font-sans text-[0.78rem] text-[var(--color-chalk-75)] sm:mt-1.5 sm:text-[0.86rem]">{item.duration} · {item.priceRange}</p>
                 </div>
               </Link>
             ))}

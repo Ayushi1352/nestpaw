@@ -17,7 +17,7 @@ export default function CaseStudiesPage() {
     <main className="flex-1">
       <Breadcrumb data={commonData.casesBreadcrumb} globalUI={commonData.globalUI} />
       <CasesFilter data={sectionData.Cases?.variants?.PetCases2} tone="main" />
-      <Cta data={sectionData.Cta?.variants?.PetCta1} />
+      <Cta data={sectionData.Cta?.variants?.PetCta1} tone="tint" />
     </main>
   );
 }

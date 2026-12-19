@@ -17,7 +17,7 @@ export default function TeamPage() {
     <main className="flex-1">
       <Breadcrumb data={commonData.teamBreadcrumb} globalUI={commonData.globalUI} />
       <Team data={sectionData.Team?.variants?.PetTeam1} tone="main" />
-      <Cta data={sectionData.Cta?.variants?.PetCta1} />
+      <Cta data={sectionData.Cta?.variants?.PetCta1} tone="tint" />
     </main>
   );
 }

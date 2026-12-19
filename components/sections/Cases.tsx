@@ -5,7 +5,7 @@ import { Stats } from "@/components/sections/Stats";
 import { CompareSlider } from "@/components/ui/CompareSlider";
 import { Icon } from "@/components/ui/Icon";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { buttonArrow, buttonSize, container, darkSurfaceButtonClass, lightOutlineButtonClass, sectionSpace, toneClass } from "@/components/ui/classes";
+import { buttonArrow, buttonSize, container, darkSurfaceButtonClass, headButton, headRow, headStack, lightOutlineButtonClass, sectionSpace, toneClass } from "@/components/ui/classes";
 
 type Props = {
   data?: CasesData;
@@ -22,10 +22,10 @@ export const Cases = ({ data, stats, tone = "tint" }: Props) => {
       {data.beforeAfter && (
         <section className={`${sectionSpace} relative overflow-hidden bg-[var(--color-ink)] text-[var(--color-chalk)]`}>
           <div aria-hidden="true" className="pointer-events-none absolute -right-40 -top-40 size-[30rem] rounded-full bg-[var(--color-brand)] opacity-25 blur-[120px]" />
-          <div className={`${container} relative`}>
-            <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end lg:gap-[4rem]">
+          <div className={`${container} ${headStack} relative`}>
+            <div className="max-lg:contents lg:grid lg:grid-cols-[1fr_auto] lg:items-end lg:gap-[4rem]">
               <SectionHeading tone="dark" label={data.beforeAfter.label} title={data.beforeAfter.title} titleHighlight={data.beforeAfter.titleHighlight} text={data.beforeAfter.text} />
-              <Link href={data.beforeAfter.buttonUrl} className={`${darkSurfaceButtonClass} ${buttonSize} self-start lg:self-auto`}>
+              <Link href={data.beforeAfter.buttonUrl} className={`${darkSurfaceButtonClass} ${buttonSize} ${headButton}`}>
                 {data.beforeAfter.buttonText}
                 <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
               </Link>
@@ -74,11 +74,11 @@ export const Cases = ({ data, stats, tone = "tint" }: Props) => {
       )}
 
       <section className={`${sectionSpace} ${toneClass(tone)}`}>
-        <div className={container}>
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <div className={`${container} ${headStack}`}>
+          <div className={headRow}>
             <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} />
             {data.buttonUrl && (
-              <Link href={data.buttonUrl} className={`${lightOutlineButtonClass} ${buttonSize} self-start lg:self-auto`}>
+              <Link href={data.buttonUrl} className={`${lightOutlineButtonClass} ${buttonSize} ${headButton}`}>
                 {data.buttonText}
                 <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
               </Link>
