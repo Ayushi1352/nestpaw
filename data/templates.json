@@ -1,0 +1,3234 @@
+{
+    "common": {
+        "theme": {
+            "fonts": {
+                "primary": "var(--font-body), Arial, sans-serif",
+                "display": "var(--font-serif), Georgia, serif"
+            }
+        },
+        "metadata": {
+            "title": "Nestpaw — Veterinary Clinic, Botanical Grooming & Sanctuary",
+            "description": "Fear-Free veterinary medicine, botanical grooming, quiet boarding, and sanctuary adoption.",
+            "lang": "en",
+            "siteName": "Nestpaw"
+        },
+        "globalUI": {
+            "breadcrumbLabel": "Breadcrumb navigation",
+            "breadcrumbImage": "/images/common/breadcrumb-bg.jpg",
+            "breadcrumbImageAlt": "Nestpaw architectural sanctuary garden",
+            "scrollToTopLabel": "Return to top"
+        },
+        "company": {
+            "logo": "/images/logo/linden-logo.svg",
+            "logoLight": "/images/logo/linden-logo-light.svg",
+            "logoAlt": "Nestpaw Veterinary & Sanctuary",
+            "logoWidth": 180,
+            "logoHeight": 40,
+            "contactItems": [
+                {
+                    "id": "phone",
+                    "icon": "LuPhone",
+                    "title": "24/7 Triage Line",
+                    "lines": [
+                        "+1 0000000000"
+                    ],
+                    "url": "tel:+10000000000"
+                },
+                {
+                    "id": "email",
+                    "icon": "LuMail",
+                    "title": "Care Concierge",
+                    "lines": [
+                        "info@xyz.com"
+                    ],
+                    "url": "mailto:info@xyz.com"
+                },
+                {
+                    "id": "address",
+                    "icon": "LuMapPin",
+                    "title": "Flagship Clinic",
+                    "lines": [
+                        "221 Willow Park Road, Portland, OR 97201"
+                    ],
+                    "url": "/contact"
+                }
+            ]
+        },
+        "breadcrumbs": {
+            "about": {
+                "title": "About",
+                "subtitle": "Quiet clinical suites and calm veterinary medicine.",
+                "seo": {
+                    "title": "About",
+                    "description": "Our Fear-Free veterinary hospital and sanctuary."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "about",
+                        "label": "About"
+                    }
+                ]
+            },
+            "services": {
+                "title": "Services",
+                "subtitle": "Veterinary medicine, botanical grooming, and quiet boarding.",
+                "seo": {
+                    "title": "Services",
+                    "description": "Complete clinical, grooming, and boarding services."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "services",
+                        "label": "Services"
+                    }
+                ]
+            },
+            "serviceDetail": {
+                "title": "Service Details",
+                "subtitle": "Care overview, standards, and appointment steps.",
+                "seo": {
+                    "title": "Service Details",
+                    "description": "Detailed care timeline and FAQs."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "services",
+                        "label": "Services",
+                        "url": "/services"
+                    },
+                    {
+                        "id": "detail",
+                        "label": "Service Details"
+                    }
+                ]
+            },
+            "adoption": {
+                "title": "Adoption",
+                "subtitle": "Vet-cleared companions ready for thoughtful homes.",
+                "seo": {
+                    "title": "Adoption",
+                    "description": "Meet adoptable dogs, cats, and small mammals."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "adoption",
+                        "label": "Adoption"
+                    }
+                ]
+            },
+            "plans": {
+                "title": "Wellness Plans",
+                "subtitle": "Predictable annual care for every life stage.",
+                "seo": {
+                    "title": "Wellness Plans",
+                    "description": "Annual preventive pet wellness memberships."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "plans",
+                        "label": "Wellness Plans"
+                    }
+                ]
+            },
+            "cases": {
+                "title": "Case Studies",
+                "subtitle": "Real clinical recoveries and care outcomes.",
+                "seo": {
+                    "title": "Case Studies",
+                    "description": "Documented veterinary and rehab outcomes."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "cases",
+                        "label": "Case Studies"
+                    }
+                ]
+            },
+            "caseDetail": {
+                "title": "Case Details",
+                "subtitle": "Treatment timeline and verified outcome.",
+                "seo": {
+                    "title": "Case Details",
+                    "description": "Patient recovery summary."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "cases",
+                        "label": "Case Studies",
+                        "url": "/case-studies"
+                    },
+                    {
+                        "id": "case",
+                        "label": "Case Details"
+                    }
+                ]
+            },
+            "team": {
+                "title": "Team",
+                "subtitle": "Fear-Free clinicians, surgeons, and master stylists.",
+                "seo": {
+                    "title": "Team",
+                    "description": "Meet the Nestpaw clinical and grooming team."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "team",
+                        "label": "Team"
+                    }
+                ]
+            },
+            "facilities": {
+                "title": "Facilities",
+                "subtitle": "Sound-insulated wings and botanical spa suites.",
+                "seo": {
+                    "title": "Facilities",
+                    "description": "Tour our exam rooms, OR, and boarding suites."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "facilities",
+                        "label": "Facilities"
+                    }
+                ]
+            },
+            "howItWorks": {
+                "title": "How It Works",
+                "subtitle": "Four calm steps from check-in to follow-up.",
+                "seo": {
+                    "title": "How It Works",
+                    "description": "Stress-free veterinary visit guide."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "how",
+                        "label": "How It Works"
+                    }
+                ]
+            },
+            "gallery": {
+                "title": "Gallery",
+                "subtitle": "Scenes across our suites, spa, and courtyard.",
+                "seo": {
+                    "title": "Gallery",
+                    "description": "Photos of Nestpaw facilities and patients."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "gallery",
+                        "label": "Gallery"
+                    }
+                ]
+            },
+            "reviews": {
+                "title": "Reviews",
+                "subtitle": "Stories from Portland pet families.",
+                "seo": {
+                    "title": "Reviews",
+                    "description": "Verified client testimonials."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "reviews",
+                        "label": "Reviews"
+                    }
+                ]
+            },
+            "journal": {
+                "title": "Journal",
+                "subtitle": "Concise guides written by our clinicians.",
+                "seo": {
+                    "title": "Journal",
+                    "description": "Evidence-based pet health articles."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "journal",
+                        "label": "Journal"
+                    }
+                ]
+            },
+            "journalDetail": {
+                "title": "Journal Details",
+                "subtitle": "Practical advice from our veterinary team.",
+                "seo": {
+                    "title": "Journal Details",
+                    "description": "Veterinary article."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "journal",
+                        "label": "Journal",
+                        "url": "/journal"
+                    },
+                    {
+                        "id": "article",
+                        "label": "Journal Details"
+                    }
+                ]
+            },
+            "faq": {
+                "title": "FAQs",
+                "subtitle": "Quick answers on visits, urgent care, and boarding.",
+                "seo": {
+                    "title": "FAQs",
+                    "description": "Common clinic and sanctuary questions."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "faq",
+                        "label": "FAQs"
+                    }
+                ]
+            },
+            "careers": {
+                "title": "Careers",
+                "subtitle": "Four-day weeks and clinician-led care.",
+                "seo": {
+                    "title": "Careers",
+                    "description": "Open veterinary and grooming roles."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "careers",
+                        "label": "Careers"
+                    }
+                ]
+            },
+            "serviceAreas": {
+                "title": "Service Areas",
+                "subtitle": "Clinic care plus local shuttle and home-visit zones.",
+                "seo": {
+                    "title": "Service Areas",
+                    "description": "Shuttle pickup and mobile vet coverage."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "areas",
+                        "label": "Service Areas"
+                    }
+                ]
+            },
+            "book": {
+                "title": "Book a Visit",
+                "subtitle": "Schedule an exam, spa bath, or boarding tour.",
+                "seo": {
+                    "title": "Book a Visit",
+                    "description": "Online appointment request."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "book",
+                        "label": "Book a Visit"
+                    }
+                ]
+            },
+            "contact": {
+                "title": "Contact",
+                "subtitle": "Reach our care desk or 24/7 triage line.",
+                "seo": {
+                    "title": "Contact",
+                    "description": "Clinic address, hours, and message form."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "contact",
+                        "label": "Contact"
+                    }
+                ]
+            },
+            "privacy": {
+                "title": "Privacy Policy",
+                "subtitle": "How we protect guardian and patient records.",
+                "seo": {
+                    "title": "Privacy Policy",
+                    "description": "Client privacy practices."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "privacy",
+                        "label": "Privacy Policy"
+                    }
+                ]
+            },
+            "terms": {
+                "title": "Terms & Conditions",
+                "subtitle": "Booking, immunization, and plan policies.",
+                "seo": {
+                    "title": "Terms & Conditions",
+                    "description": "Service terms."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "terms",
+                        "label": "Terms & Conditions"
+                    }
+                ]
+            },
+            "sitemap": {
+                "title": "Sitemap",
+                "subtitle": "All clinical, sanctuary, and guide pages.",
+                "seo": {
+                    "title": "Sitemap",
+                    "description": "Full Nestpaw site directory."
+                },
+                "paths": [
+                    {
+                        "id": "home",
+                        "label": "Home",
+                        "url": "/"
+                    },
+                    {
+                        "id": "sitemap",
+                        "label": "Sitemap"
+                    }
+                ]
+            }
+        },
+        "Footer": {
+            "description": "Fear-Free veterinary medicine, botanical grooming, and quiet overnight boarding.",
+            "socialLabel": "Follow Nestpaw",
+            "socialLinks": [
+                {
+                    "id": "instagram",
+                    "icon": "LuInstagram",
+                    "label": "Instagram",
+                    "url": "https://instagram.com"
+                },
+                {
+                    "id": "facebook",
+                    "icon": "LuFacebook",
+                    "label": "Facebook",
+                    "url": "https://facebook.com"
+                },
+                {
+                    "id": "youtube",
+                    "icon": "LuYoutube",
+                    "label": "YouTube",
+                    "url": "https://youtube.com"
+                },
+                {
+                    "id": "linkedin",
+                    "icon": "LuLinkedin",
+                    "label": "LinkedIn",
+                    "url": "https://linkedin.com"
+                }
+            ],
+            "extraLinks": [
+                {
+                    "id": "team",
+                    "label": "Team",
+                    "url": "/team"
+                },
+                {
+                    "id": "facilities",
+                    "label": "Facilities",
+                    "url": "/facilities"
+                },
+                {
+                    "id": "how",
+                    "label": "How It Works",
+                    "url": "/how-it-works"
+                },
+                {
+                    "id": "cases",
+                    "label": "Case Studies",
+                    "url": "/case-studies"
+                },
+                {
+                    "id": "gallery",
+                    "label": "Gallery",
+                    "url": "/gallery"
+                },
+                {
+                    "id": "reviews",
+                    "label": "Reviews",
+                    "url": "/reviews"
+                },
+                {
+                    "id": "faq",
+                    "label": "FAQs",
+                    "url": "/faqs"
+                },
+                {
+                    "id": "book",
+                    "label": "Book a Visit",
+                    "url": "/book-a-visit"
+                },
+                {
+                    "id": "privacy",
+                    "label": "Privacy Policy",
+                    "url": "/privacy-policy"
+                },
+                {
+                    "id": "terms",
+                    "label": "Terms & Conditions",
+                    "url": "/terms-and-conditions"
+                },
+                {
+                    "id": "sitemap",
+                    "label": "Sitemap",
+                    "url": "/sitemap"
+                }
+            ],
+            "linkGroups": [
+                {
+                    "id": "explore",
+                    "title": "Explore",
+                    "linkIds": [
+                        "team",
+                        "how",
+                        "faq",
+                        "reviews",
+                        "facilities",
+                        "gallery"
+                    ]
+                }
+            ],
+            "contactTitle": "Clinic & Triage",
+            "contactIds": [
+                "phone",
+                "email",
+                "address"
+            ],
+            "bottomLinks": [
+                {
+                    "id": "privacy",
+                    "label": "Privacy Policy",
+                    "url": "/privacy-policy"
+                },
+                {
+                    "id": "terms",
+                    "label": "Terms & Conditions",
+                    "url": "/terms-and-conditions"
+                },
+                {
+                    "id": "sitemap",
+                    "label": "Sitemap",
+                    "url": "/sitemap"
+                }
+            ],
+            "copyrightText": "© 2026 Nestpaw Veterinary & Sanctuary. All rights reserved.",
+            "poweredBy": {
+                "label": "Powered by",
+                "text": "Lestow",
+                "url": "https://lestow.com"
+            }
+        }
+    },
+    "categories": {
+        "PetAnimalSanctuary": {
+            "sections": {
+                "Header": {
+                    "logoUrl": "/",
+                    "homeLabel": "Nestpaw Home",
+                    "mainNavLabel": "Main navigation",
+                    "mobileNavLabel": "Mobile navigation",
+                    "openMenuLabel": "Open menu",
+                    "closeMenuLabel": "Close menu",
+                    "navLinks": [
+                        {
+                            "id": "home",
+                            "label": "Home",
+                            "url": "/"
+                        },
+                        {
+                            "id": "about",
+                            "label": "About",
+                            "url": "/about"
+                        },
+                        {
+                            "id": "services",
+                            "label": "Services",
+                            "url": "/services"
+                        },
+                        {
+                            "id": "adoption",
+                            "label": "Adoption",
+                            "url": "/adoption"
+                        },
+                        {
+                            "id": "nav-cases",
+                            "label": "Case Studies",
+                            "url": "/case-studies"
+                        },
+                        {
+                            "id": "nav-gallery",
+                            "label": "Gallery",
+                            "url": "/gallery"
+                        },
+                        {
+                            "id": "journal",
+                            "label": "Journal",
+                            "url": "/journal"
+                        },
+                        {
+                            "id": "contact",
+                            "label": "Contact",
+                            "url": "/contact"
+                        }
+                    ],
+                    "specialtyLinks": [
+                        {
+                            "id": "vet-med",
+                            "label": "Veterinary Medicine",
+                            "url": "/services/service-details"
+                        },
+                        {
+                            "id": "surgical",
+                            "label": "Dental & Surgery",
+                            "url": "/services/service-details"
+                        },
+                        {
+                            "id": "emergency",
+                            "label": "24/7 Urgent Care",
+                            "url": "/services/service-details"
+                        },
+                        {
+                            "id": "grooming",
+                            "label": "Botanical Grooming",
+                            "url": "/services/service-details"
+                        },
+                        {
+                            "id": "boarding",
+                            "label": "Quiet Boarding",
+                            "url": "/services/service-details"
+                        },
+                        {
+                            "id": "behavior",
+                            "label": "Behavior & Training",
+                            "url": "/services/service-details"
+                        },
+                        {
+                            "id": "nutrition",
+                            "label": "Nutrition & Apothecary",
+                            "url": "/services/service-details"
+                        },
+                        {
+                            "id": "exotic",
+                            "label": "Exotic & Avian Care",
+                            "url": "/services/service-details"
+                        }
+                    ],
+                    "buttonText": "Book a Visit",
+                    "buttonUrl": "/book-a-visit",
+                    "topBar": {
+                        "noticeText": "Fear-Free Certified",
+                        "hoursText": "7 AM – 9 PM · Triage 24/7",
+                        "urgentIcon": "LuHeartPulse",
+                        "urgentText": "24/7 Triage: +1 0000000000",
+                        "urgentUrl": "tel:+10000000000"
+                    }
+                },
+                "Hero": {
+                    "slides": [
+                        {
+                            "id": "slide-vet",
+                            "eyebrow": "Fear-Free Veterinary",
+                            "title": "Calm Care",
+                            "titleHighlight": "for Companions",
+                            "text": "40-minute exams and same-visit labs in quiet suites.",
+                            "primaryImage": "/images/hero/hero-vet-exam.jpg",
+                            "primaryImageAlt": "Calm veterinarian examining a Golden Retriever in a sunlit suite",
+                            "secondaryImage": "/images/hero/hero-inset-1.jpg",
+                            "secondaryImageAlt": "Veterinary stethoscope",
+                            "statusTag": "24/7 Triage",
+                            "statusDetail": "Same-day care"
+                        },
+                        {
+                            "id": "slide-spa",
+                            "eyebrow": "Botanical Grooming",
+                            "title": "Restorative",
+                            "titleHighlight": "Coat Atelier",
+                            "text": "Cage-free oat-milk baths and quiet hand scissoring.",
+                            "primaryImage": "/images/hero/hero-grooming-spa.jpg",
+                            "primaryImageAlt": "Apricot poodle in ceramic spa bath",
+                            "secondaryImage": "/images/hero/hero-inset-2.jpg",
+                            "secondaryImageAlt": "Groomed puppy",
+                            "statusTag": "1:1 Stylist",
+                            "statusDetail": "Zero cages"
+                        },
+                        {
+                            "id": "slide-sanctuary",
+                            "eyebrow": "Quiet Boarding",
+                            "title": "Timber Suites",
+                            "titleHighlight": "With Vet Care",
+                            "text": "Acoustic glass suites with 24-hour nursing oversight.",
+                            "primaryImage": "/images/hero/hero-cat-sanctuary.jpg",
+                            "primaryImageAlt": "Ragdoll cat resting inside timber sanctuary suite",
+                            "secondaryImage": "/images/hero/hero-inset-3.jpg",
+                            "secondaryImageAlt": "Calm indoor cat",
+                            "statusTag": "24/7 Nurses",
+                            "statusDetail": "Species wings"
+                        }
+                    ],
+                    "primaryButton": {
+                        "text": "Book a Visit",
+                        "url": "/book-a-visit"
+                    },
+                    "secondaryButton": {
+                        "text": "Services",
+                        "url": "/services"
+                    },
+                    "trustItems": [
+                        {
+                            "id": "t1",
+                            "value": "40 min",
+                            "label": "Exam window"
+                        },
+                        {
+                            "id": "t2",
+                            "value": "100%",
+                            "label": "Fear-Free staff"
+                        },
+                        {
+                            "id": "t3",
+                            "value": "24 / 7",
+                            "label": "Urgent triage"
+                        },
+                        {
+                            "id": "t4",
+                            "value": "4.9 ★",
+                            "label": "1,420+ reviews"
+                        }
+                    ],
+                    "previousLabel": "Previous",
+                    "nextLabel": "Next",
+                    "showLabel": "Slide"
+                },
+                "Stats": {
+                    "label": "Clinic benchmarks",
+                    "items": [
+                        {
+                            "id": "s1",
+                            "value": "18,400+",
+                            "label": "Pets Treated",
+                            "note": "Dogs, cats & exotics"
+                        },
+                        {
+                            "id": "s2",
+                            "value": "< 6 min",
+                            "label": "Lobby Wait",
+                            "note": "Direct SMS rooming"
+                        },
+                        {
+                            "id": "s3",
+                            "value": "15 min",
+                            "label": "Lab Results",
+                            "note": "On-site diagnostics"
+                        },
+                        {
+                            "id": "s4",
+                            "value": "98.6%",
+                            "label": "Calm Score",
+                            "note": "Tracked per visit"
+                        }
+                    ]
+                },
+                "AboutUs": {
+                    "label": "About Us",
+                    "title": "Medicine",
+                    "titleHighlight": "Built for Calm",
+                    "text": "Acoustic suites, natural light, and generous exam windows so pets walk in willingly.",
+                    "primaryImage": "/images/about/sanctuary-main.jpg",
+                    "primaryImageAlt": "Calm dog resting inside Nestpaw sanctuary",
+                    "secondaryImage": "/images/about/clinic-detail.jpg",
+                    "secondaryImageAlt": "Quiet feline consultation room",
+                    "badgeValue": "14 yrs",
+                    "badgeLabel": "Clinical Excellence",
+                    "pillars": [
+                        {
+                            "id": "p1",
+                            "icon": "LuShieldCheck",
+                            "title": "Species Separation",
+                            "text": "Separate dog, cat, and avian wings."
+                        },
+                        {
+                            "id": "p2",
+                            "icon": "LuMicroscope",
+                            "title": "Same-Visit Labs",
+                            "text": "Bloodwork and imaging in 15 minutes."
+                        },
+                        {
+                            "id": "p3",
+                            "icon": "LuLeaf",
+                            "title": "Botanical Pharmacy",
+                            "text": "Sulfate-free washes and gentle chews."
+                        }
+                    ],
+                    "points": [
+                        "Direct suite check-in",
+                        "Transparent upfront pricing"
+                    ],
+                    "button": {
+                        "text": "About",
+                        "url": "/about"
+                    },
+                    "director": {
+                        "name": "Dr. Elena Vance, DVM",
+                        "role": "Medical Director"
+                    }
+                },
+                "Services": {
+                    "label": "Departments",
+                    "title": "Integrated",
+                    "titleHighlight": "Care Services",
+                    "text": "One shared chart connecting doctors, surgeons, groomers, and boarding nurses.",
+                    "detailsText": "Service Details",
+                    "viewAllText": "Services",
+                    "viewAllUrl": "/services",
+                    "allLabel": "All",
+                    "filterLabel": "Filter services",
+                    "filters": [
+                        {
+                            "id": "medical",
+                            "label": "Medical"
+                        },
+                        {
+                            "id": "wellness",
+                            "label": "Spa & Diet"
+                        },
+                        {
+                            "id": "stay",
+                            "label": "Boarding"
+                        },
+                        {
+                            "id": "specialty",
+                            "label": "Urgent & Exotic"
+                        }
+                    ],
+                    "pagination": {
+                        "label": "Services pages",
+                        "previousLabel": "Prev",
+                        "nextLabel": "Next",
+                        "pageLabel": "Page {page}"
+                    },
+                    "items": [
+                        {
+                            "id": "svc-vet",
+                            "icon": "LuStethoscope",
+                            "category": "medical",
+                            "categoryLabel": "Medical",
+                            "title": "Preventive Medicine",
+                            "summary": "40-minute nose-to-tail exams, vaccine titers, and early diagnostics.",
+                            "duration": "40 min",
+                            "priceRange": "From $85",
+                            "image": "/images/services/vet-exam.jpg",
+                            "imageAlt": "Veterinarian examining a calm dog",
+                            "url": "/services/service-details",
+                            "highlights": [
+                                "40-minute exam slot",
+                                "Cat-only wings",
+                                "Titer options",
+                                "Written care summary"
+                            ],
+                            "overview": [
+                                "Unhurried nose-to-tail evaluations at floor level with same-visit bloodwork to catch shifts early."
+                            ],
+                            "protocol": [
+                                {
+                                    "id": "st1",
+                                    "step": "01",
+                                    "icon": "LuCalendarCheck",
+                                    "title": "Calm Intake",
+                                    "text": "Pre-visit comfort profile."
+                                },
+                                {
+                                    "id": "st2",
+                                    "step": "02",
+                                    "icon": "LuStethoscope",
+                                    "title": "Suite Exam",
+                                    "text": "Direct rooming without wait."
+                                },
+                                {
+                                    "id": "st3",
+                                    "step": "03",
+                                    "icon": "LuMicroscope",
+                                    "title": "Fast Labs",
+                                    "text": "15-minute on-site blood panel."
+                                },
+                                {
+                                    "id": "st4",
+                                    "step": "04",
+                                    "icon": "LuFileText",
+                                    "title": "Care Plan",
+                                    "text": "Clear summary sent home."
+                                }
+                            ],
+                            "includes": {
+                                "label": "What You Get",
+                                "title": "What's Included",
+                                "titleHighlight": "in Your Visit",
+                                "text": "Everything covered in one Preventive Medicine appointment.",
+                                "items": [
+                                    {
+                                        "id": "in1",
+                                        "icon": "LuStethoscope",
+                                        "title": "Full Body Exam",
+                                        "text": "Eyes, ears, teeth, skin, heart, and joints."
+                                    },
+                                    {
+                                        "id": "in2",
+                                        "icon": "LuSyringe",
+                                        "title": "Vaccine Review",
+                                        "text": "We check what is due and discuss titer options."
+                                    },
+                                    {
+                                        "id": "in3",
+                                        "icon": "LuMicroscope",
+                                        "title": "Same-Visit Labs",
+                                        "text": "Blood panel results in about 15 minutes, if needed."
+                                    },
+                                    {
+                                        "id": "in4",
+                                        "icon": "LuUtensils",
+                                        "title": "Diet Advice",
+                                        "text": "Food and weight tips for your pet's age."
+                                    },
+                                    {
+                                        "id": "in5",
+                                        "icon": "LuHeart",
+                                        "title": "Time for Questions",
+                                        "text": "Talk through any worry with your doctor."
+                                    },
+                                    {
+                                        "id": "in6",
+                                        "icon": "LuFileText",
+                                        "title": "Written Summary",
+                                        "text": "Clear notes and next steps sent to you."
+                                    }
+                                ],
+                                "durationLabel": "Visit Time",
+                                "priceLabel": "Price",
+                                "button": {
+                                    "text": "Book a Visit",
+                                    "url": "/book-a-visit"
+                                }
+                            },
+                            "faqs": [
+                                {
+                                    "id": "f1",
+                                    "question": "Do you have cat-only exam rooms?",
+                                    "answer": "Yes, cats use a separate entrance and pheromone-diffused suites."
+                                },
+                                {
+                                    "id": "f2",
+                                    "question": "Are titers accepted?",
+                                    "answer": "Yes, we run antibody titers alongside tailored vaccine schedules."
+                                }
+                            ]
+                        },
+                        {
+                            "id": "svc-dental",
+                            "icon": "LuShieldCheck",
+                            "category": "medical",
+                            "categoryLabel": "Surgical",
+                            "title": "Dental & Surgery",
+                            "summary": "Digital dental X-rays, ultrasonic scaling, and 1-on-1 anesthesia nursing.",
+                            "duration": "Half-Day",
+                            "priceRange": "From $420",
+                            "image": "/images/services/surgical-dental.jpg",
+                            "imageAlt": "Veterinary dental and surgical suite",
+                            "url": "/services/service-details",
+                            "highlights": [
+                                "1-on-1 anesthesia nurse",
+                                "Full-mouth dental X-rays",
+                                "Active body warming",
+                                "Regional nerve blocks"
+                            ],
+                            "overview": [
+                                "Precision periodontal therapy and soft-tissue procedures backed by continuous cardiac and thermal monitoring."
+                            ],
+                            "protocol": [
+                                {
+                                    "id": "st1",
+                                    "step": "01",
+                                    "icon": "LuActivity",
+                                    "title": "Pre-Op Labs",
+                                    "text": "Same-morning organ screening."
+                                },
+                                {
+                                    "id": "st2",
+                                    "step": "02",
+                                    "icon": "LuShieldCheck",
+                                    "title": "Monitoring",
+                                    "text": "Dedicated surgical nurse."
+                                },
+                                {
+                                    "id": "st3",
+                                    "step": "03",
+                                    "icon": "LuSparkles",
+                                    "title": "Procedure",
+                                    "text": "Digital films & gentle care."
+                                },
+                                {
+                                    "id": "st4",
+                                    "step": "04",
+                                    "icon": "LuPhone",
+                                    "title": "Recovery",
+                                    "text": "Live nurse update on wake-up."
+                                }
+                            ],
+                            "faqs": [
+                                {
+                                    "id": "f1",
+                                    "question": "Are dental X-rays standard?",
+                                    "answer": "Yes, every cleaning includes full-mouth digital radiography."
+                                },
+                                {
+                                    "id": "f2",
+                                    "question": "When can my pet go home?",
+                                    "answer": "Most dental and soft-tissue patients return home the same afternoon."
+                                }
+                            ]
+                        },
+                        {
+                            "id": "svc-groom",
+                            "icon": "LuScissors",
+                            "category": "wellness",
+                            "categoryLabel": "Grooming",
+                            "title": "Botanical Grooming",
+                            "summary": "Cage-free oat-milk hydro-baths and quiet one-on-one hand scissoring.",
+                            "duration": "90 min",
+                            "priceRange": "From $95",
+                            "image": "/images/services/botanical-grooming.jpg",
+                            "imageAlt": "Gentle warm bath for a calm dog",
+                            "url": "/services/service-details",
+                            "highlights": [
+                                "Zero cage dryers",
+                                "Oat & chamomile washes",
+                                "Hand scissoring",
+                                "Ear & pad check"
+                            ],
+                            "overview": [
+                                "One companion per stylist in quiet ceramic bath suites using fragrance-free dermatology formulas."
+                            ],
+                            "protocol": [
+                                {
+                                    "id": "st1",
+                                    "step": "01",
+                                    "icon": "LuEye",
+                                    "title": "Coat Check",
+                                    "text": "Skin and mat assessment."
+                                },
+                                {
+                                    "id": "st2",
+                                    "step": "02",
+                                    "icon": "LuDroplets",
+                                    "title": "Oat Soak",
+                                    "text": "Warm botanical cleanse."
+                                },
+                                {
+                                    "id": "st3",
+                                    "step": "03",
+                                    "icon": "LuScissors",
+                                    "title": "Hand Trim",
+                                    "text": "Quiet dry and styling."
+                                },
+                                {
+                                    "id": "st4",
+                                    "step": "04",
+                                    "icon": "LuCheck",
+                                    "title": "Pickup",
+                                    "text": "Instant text when ready."
+                                }
+                            ],
+                            "faqs": [
+                                {
+                                    "id": "f1",
+                                    "question": "How long does grooming take?",
+                                    "answer": "Sessions run straight through in 90 minutes without kenneling."
+                                },
+                                {
+                                    "id": "f2",
+                                    "question": "Do you groom cats?",
+                                    "answer": "Yes, during quiet feline-only morning blocks."
+                                }
+                            ]
+                        },
+                        {
+                            "id": "svc-boarding",
+                            "icon": "LuBedDouble",
+                            "category": "stay",
+                            "categoryLabel": "Boarding",
+                            "title": "Quiet-Suite Boarding",
+                            "summary": "Sound-insulated timber suites with custom meals and 24/7 vet nurses.",
+                            "duration": "Overnight",
+                            "priceRange": "From $78",
+                            "image": "/images/services/luxury-boarding.jpg",
+                            "imageAlt": "Dog resting in private boarding suite",
+                            "url": "/services/service-details",
+                            "highlights": [
+                                "Acoustic private suites",
+                                "24/7 nurse rounds",
+                                "Orthopedic bedding",
+                                "Daily photo updates"
+                            ],
+                            "overview": [
+                                "Private oak-and-glass suites supervised around the clock by licensed nurses for effortless medical and senior stays."
+                            ],
+                            "protocol": [
+                                {
+                                    "id": "st1",
+                                    "step": "01",
+                                    "icon": "LuFileText",
+                                    "title": "Routine Log",
+                                    "text": "Exact meal and med notes."
+                                },
+                                {
+                                    "id": "st2",
+                                    "step": "02",
+                                    "icon": "LuBedDouble",
+                                    "title": "Move-In",
+                                    "text": "Calm suite settling."
+                                },
+                                {
+                                    "id": "st3",
+                                    "step": "03",
+                                    "icon": "LuTrees",
+                                    "title": "Daily Walks",
+                                    "text": "Four courtyard outings."
+                                },
+                                {
+                                    "id": "st4",
+                                    "step": "04",
+                                    "icon": "LuHeartPulse",
+                                    "title": "Updates",
+                                    "text": "Evening photo & log."
+                                }
+                            ],
+                            "faqs": [
+                                {
+                                    "id": "f1",
+                                    "question": "Can nurses give insulin?",
+                                    "answer": "Yes, licensed technicians handle all oral and injectable doses."
+                                },
+                                {
+                                    "id": "f2",
+                                    "question": "Can siblings share?",
+                                    "answer": "Yes, bonded pets enjoy adjoining family suites."
+                                }
+                            ]
+                        },
+                        {
+                            "id": "svc-urgent",
+                            "icon": "LuHeartPulse",
+                            "category": "specialty",
+                            "categoryLabel": "Urgent",
+                            "title": "24/7 Urgent Care",
+                            "summary": "Immediate stabilization, oxygen ICU bays, and bedside ultrasound.",
+                            "duration": "Immediate",
+                            "priceRange": "Triage $110",
+                            "image": "/images/services/emergency-triage.jpg",
+                            "imageAlt": "Urgent care team supporting a dog",
+                            "url": "/services/service-details",
+                            "highlights": [
+                                "24/7 ICU telemetry",
+                                "Direct phone triage",
+                                "15-min blood gas",
+                                "Primary vet handoff"
+                            ],
+                            "overview": [
+                                "Call on your way so our triage nurses prep an oxygen or stabilization bay before you park."
+                            ],
+                            "protocol": [
+                                {
+                                    "id": "st1",
+                                    "step": "01",
+                                    "icon": "LuPhone",
+                                    "title": "Call Ahead",
+                                    "text": "Bay prepped en route."
+                                },
+                                {
+                                    "id": "st2",
+                                    "step": "02",
+                                    "icon": "LuActivity",
+                                    "title": "Stabilize",
+                                    "text": "Rapid vitals and relief."
+                                },
+                                {
+                                    "id": "st3",
+                                    "step": "03",
+                                    "icon": "LuMicroscope",
+                                    "title": "Scan",
+                                    "text": "FAST ultrasound & labs."
+                                },
+                                {
+                                    "id": "st4",
+                                    "step": "04",
+                                    "icon": "LuFileText",
+                                    "title": "Handoff",
+                                    "text": "Full report to primary vet."
+                                }
+                            ],
+                            "faqs": [
+                                {
+                                    "id": "f1",
+                                    "question": "Do I need an appointment?",
+                                    "answer": "No—call +1 0000000000 while driving in."
+                                },
+                                {
+                                    "id": "f2",
+                                    "question": "Are non-members welcome?",
+                                    "answer": "Yes, our urgent wing serves all pets 24/7."
+                                }
+                            ]
+                        },
+                        {
+                            "id": "svc-nutrition",
+                            "icon": "LuUtensils",
+                            "category": "wellness",
+                            "categoryLabel": "Nutrition",
+                            "title": "Nutrition & Apothecary",
+                            "summary": "Elimination diets, longevity meal plans, and flavored compounded chews.",
+                            "duration": "45 min",
+                            "priceRange": "From $115",
+                            "image": "/images/services/nutrition-apothecary.jpg",
+                            "imageAlt": "Healthy golden dog thriving on clinical diet",
+                            "url": "/services/service-details",
+                            "highlights": [
+                                "Balanced diet plans",
+                                "Allergy trials",
+                                "Flavored chews",
+                                "Local refill delivery"
+                            ],
+                            "overview": [
+                                "Science-backed meal plans paired with custom-compounded micro-doses in flavors pets enjoy."
+                            ],
+                            "protocol": [
+                                {
+                                    "id": "st1",
+                                    "step": "01",
+                                    "icon": "LuUtensils",
+                                    "title": "Diet Audit",
+                                    "text": "Review meals and treats."
+                                },
+                                {
+                                    "id": "st2",
+                                    "step": "02",
+                                    "icon": "LuMicroscope",
+                                    "title": "Labs",
+                                    "text": "Check mineral balance."
+                                },
+                                {
+                                    "id": "st3",
+                                    "step": "03",
+                                    "icon": "LuLeaf",
+                                    "title": "Formula",
+                                    "text": "Custom grams & meds."
+                                },
+                                {
+                                    "id": "st4",
+                                    "step": "04",
+                                    "icon": "LuCalendarCheck",
+                                    "title": "Recheck",
+                                    "text": "30-day weight tune-up."
+                                }
+                            ],
+                            "faqs": [
+                                {
+                                    "id": "f1",
+                                    "question": "Do you balance homemade diets?",
+                                    "answer": "Yes, with exact gram ratios and vitamin premixes."
+                                },
+                                {
+                                    "id": "f2",
+                                    "question": "Is delivery available?",
+                                    "answer": "Yes, local courier or clinic pickup lockers."
+                                }
+                            ]
+                        },
+                        {
+                            "id": "svc-behavior",
+                            "icon": "LuCompass",
+                            "category": "stay",
+                            "categoryLabel": "Behavior",
+                            "title": "Behavior & Training",
+                            "summary": "Force-free puppy confidence, leash reactivity, and cooperative care.",
+                            "duration": "50 min",
+                            "priceRange": "From $130",
+                            "image": "/images/services/behavior-training.jpg",
+                            "imageAlt": "Australian Shepherd in calm training session",
+                            "url": "/services/service-details",
+                            "highlights": [
+                                "100% force-free",
+                                "Paired pain screen",
+                                "Puppy socialization",
+                                "Home practice guide"
+                            ],
+                            "overview": [
+                                "Veterinarians rule out hidden discomfort first, then certified coaches build calm everyday habits."
+                            ],
+                            "protocol": [
+                                {
+                                    "id": "st1",
+                                    "step": "01",
+                                    "icon": "LuStethoscope",
+                                    "title": "Pain Screen",
+                                    "text": "Rule out physical triggers."
+                                },
+                                {
+                                    "id": "st2",
+                                    "step": "02",
+                                    "icon": "LuCompass",
+                                    "title": "Trigger Map",
+                                    "text": "Find calm thresholds."
+                                },
+                                {
+                                    "id": "st3",
+                                    "step": "03",
+                                    "icon": "LuHeartHandshake",
+                                    "title": "Coaching",
+                                    "text": "Guided studio practice."
+                                },
+                                {
+                                    "id": "st4",
+                                    "step": "04",
+                                    "icon": "LuFileText",
+                                    "title": "Playbook",
+                                    "text": "5-minute home games."
+                                }
+                            ],
+                            "faqs": [
+                                {
+                                    "id": "f1",
+                                    "question": "Are shock or prong collars used?",
+                                    "answer": "Never—only force-free positive reinforcement."
+                                },
+                                {
+                                    "id": "f2",
+                                    "question": "Do you help cats too?",
+                                    "answer": "Yes, including multi-cat tension and carrier ease."
+                                }
+                            ]
+                        },
+                        {
+                            "id": "svc-exotic",
+                            "icon": "LuBird",
+                            "category": "specialty",
+                            "categoryLabel": "Exotic",
+                            "title": "Exotic & Avian Care",
+                            "summary": "Predator-free suites for parrots, rabbits, guinea pigs, and reptiles.",
+                            "duration": "45 min",
+                            "priceRange": "From $95",
+                            "image": "/images/services/exotic-avian.jpg",
+                            "imageAlt": "Green Amazon parrot during wellness exam",
+                            "url": "/services/service-details",
+                            "highlights": [
+                                "Predator-free wing",
+                                "Rabbit molar care",
+                                "Avian diagnostics",
+                                "Habitat audits"
+                            ],
+                            "overview": [
+                                "Dedicated warm incubators, micro-blood panels, and gentle endoscopy away from dog and cat scents."
+                            ],
+                            "protocol": [
+                                {
+                                    "id": "st1",
+                                    "step": "01",
+                                    "icon": "LuHome",
+                                    "title": "Habitat Check",
+                                    "text": "Diet and UV review."
+                                },
+                                {
+                                    "id": "st2",
+                                    "step": "02",
+                                    "icon": "LuBird",
+                                    "title": "Quiet Exam",
+                                    "text": "Warm towel handling."
+                                },
+                                {
+                                    "id": "st3",
+                                    "step": "03",
+                                    "icon": "LuMicroscope",
+                                    "title": "Micro-Labs",
+                                    "text": "Fecal and avian panels."
+                                },
+                                {
+                                    "id": "st4",
+                                    "step": "04",
+                                    "icon": "LuLeaf",
+                                    "title": "Care Plan",
+                                    "text": "Species diet guide."
+                                }
+                            ],
+                            "faqs": [
+                                {
+                                    "id": "f1",
+                                    "question": "Do you stock RHDV2 vaccine?",
+                                    "answer": "Yes, year-round during quiet rabbit mornings."
+                                },
+                                {
+                                    "id": "f2",
+                                    "question": "Do you board rabbits and birds?",
+                                    "answer": "Yes, in our isolated exotic boarding wing."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "Process": {
+                    "label": "Visit Flow",
+                    "title": "Four Steps to",
+                    "titleHighlight": "Calm Care",
+                    "text": "Designed to keep heart rates low from arrival to follow-up.",
+                    "button": {
+                        "text": "How It Works",
+                        "url": "/how-it-works"
+                    },
+                    "steps": [
+                        {
+                            "id": "p1",
+                            "step": "01",
+                            "icon": "LuCalendarCheck",
+                            "title": "Pre-Visit Note",
+                            "text": "Share favorite treats and triggers ahead."
+                        },
+                        {
+                            "id": "p2",
+                            "step": "02",
+                            "icon": "LuHome",
+                            "title": "Direct Rooming",
+                            "text": "Walk straight from car to quiet suite."
+                        },
+                        {
+                            "id": "p3",
+                            "step": "03",
+                            "icon": "LuStethoscope",
+                            "title": "40-Min Exam",
+                            "text": "Unhurried care with same-visit labs."
+                        },
+                        {
+                            "id": "p4",
+                            "step": "04",
+                            "icon": "LuFileText",
+                            "title": "Clear Summary",
+                            "text": "Written notes emailed within two hours."
+                        }
+                    ]
+                },
+                "Plans": {
+                    "label": "Memberships",
+                    "title": "Annual",
+                    "titleHighlight": "Wellness Plans",
+                    "text": "Predictable monthly coverage for exams, labs, and preventive dentistry.",
+                    "note": "Zero cancellation fee after 12 months · 15% member spa & boarding savings.",
+                    "items": [
+                        {
+                            "id": "plan-essential",
+                            "name": "Essential",
+                            "audience": "Adults",
+                            "price": "$48",
+                            "cadence": "/ mo",
+                            "features": [
+                                "Unlimited daytime exams",
+                                "Annual vaccines or titers",
+                                "Parasite & heartworm screen"
+                            ],
+                            "button": {
+                                "text": "Book a Visit",
+                                "url": "/book-a-visit"
+                            }
+                        },
+                        {
+                            "id": "plan-complete",
+                            "name": "Complete",
+                            "audience": "Most Popular",
+                            "price": "$82",
+                            "cadence": "/ mo",
+                            "featured": true,
+                            "badge": "Popular",
+                            "features": [
+                                "Everything in Essential",
+                                "Annual dental & X-rays",
+                                "24/7 nurse video triage"
+                            ],
+                            "button": {
+                                "text": "Book a Visit",
+                                "url": "/book-a-visit"
+                            }
+                        },
+                        {
+                            "id": "plan-senior",
+                            "name": "Senior Care",
+                            "audience": "Ages 7+",
+                            "price": "$109",
+                            "cadence": "/ mo",
+                            "features": [
+                                "Bi-annual organ & thyroid panels",
+                                "Annual ultrasound or echo",
+                                "Quarterly laser mobility care"
+                            ],
+                            "button": {
+                                "text": "Book a Visit",
+                                "url": "/book-a-visit"
+                            }
+                        }
+                    ]
+                },
+                "BeforeAfter": {
+                    "label": "Botanical Spa",
+                    "title": "Coat Spa",
+                    "titleHighlight": "Results",
+                    "text": "Drag the slider to compare a tangled coat before and after our 90-minute oat-milk spa.",
+                    "beforeImage": "/images/compare/coat-before.jpg",
+                    "beforeImageAlt": "Goldendoodle before botanical spa",
+                    "afterImage": "/images/compare/coat-after.jpg",
+                    "afterImageAlt": "Goldendoodle after botanical spa trim",
+                    "beforeLabel": "Before",
+                    "afterLabel": "After Spa",
+                    "handleLabel": "Compare before and after coat grooming",
+                    "checklistTitle": "Included Protocol",
+                    "checklist": [
+                        "Colloidal oat & chamomile hydro-soak",
+                        "Conditioning mask & gentle hand-drying",
+                        "Quiet breed-proportioned scissoring",
+                        "Gentle ear cleaning & nail trim",
+                        "Botanical paw balm & coat finish",
+                        "Photo report sent to your phone"
+                    ],
+                    "stats": [
+                        {
+                            "id": "ba1",
+                            "value": "90 min",
+                            "label": "Cage-free"
+                        },
+                        {
+                            "id": "ba2",
+                            "value": "0%",
+                            "label": "Sulfates"
+                        },
+                        {
+                            "id": "ba3",
+                            "value": "1 : 1",
+                            "label": "Stylist care"
+                        }
+                    ],
+                    "button": {
+                        "text": "Service Details",
+                        "url": "/services/service-details"
+                    }
+                },
+                "Cases": {
+                    "label": "Clinical Outcomes",
+                    "title": "Patient",
+                    "titleHighlight": "Case Studies",
+                    "text": "Documented recoveries across mobility, dentistry, skin, and exotic care.",
+                    "detailsText": "Case Details",
+                    "viewAllText": "Case Studies",
+                    "viewAllUrl": "/case-studies",
+                    "allLabel": "All",
+                    "filterLabel": "Filter cases",
+                    "filters": [
+                        {
+                            "id": "orthopedic",
+                            "label": "Mobility"
+                        },
+                        {
+                            "id": "dermatology",
+                            "label": "Skin"
+                        },
+                        {
+                            "id": "dental",
+                            "label": "Dental"
+                        },
+                        {
+                            "id": "exotic",
+                            "label": "Exotic"
+                        }
+                    ],
+                    "pagination": {
+                        "label": "Cases pages",
+                        "previousLabel": "Prev",
+                        "nextLabel": "Next",
+                        "pageLabel": "Page {page}"
+                    },
+                    "items": [
+                        {
+                            "id": "case-1",
+                            "category": "orthopedic",
+                            "categoryLabel": "Mobility",
+                            "patientName": "Atlas",
+                            "speciesBreed": "Australian Shepherd",
+                            "title": "Full Trail Mobility Restored in 10 Weeks",
+                            "summary": "Underwater treadmill rehab and joint nutrition returned Atlas to pain-free hikes.",
+                            "outcome": "Full Gait",
+                            "duration": "10 Wks",
+                            "image": "/images/cases/case-1.jpg",
+                            "imageAlt": "Australian Shepherd post-rehabilitation",
+                            "url": "/case-studies/case-details",
+                            "challenge": "Atlas arrived with severe hind-limb stiffness after an agility ligament tear.",
+                            "carePlan": [
+                                "Minimally invasive stabilization",
+                                "Warm underwater treadmill twice weekly",
+                                "Targeted omega-3 joint plan"
+                            ],
+                            "resultNote": "Symmetric muscle recovery and full trail clearance at week ten.",
+                            "caseSummary": {
+                                "label": "Case Summary",
+                                "title": "Problem, Treatment",
+                                "titleHighlight": "& Result",
+                                "text": "Atlas's full story in three simple steps.",
+                                "items": [
+                                    {
+                                        "id": "cs1",
+                                        "icon": "LuActivity",
+                                        "title": "The Problem",
+                                        "text": "A ligament tear left Atlas with stiff back legs and painful walks."
+                                    },
+                                    {
+                                        "id": "cs2",
+                                        "icon": "LuStethoscope",
+                                        "title": "The Treatment",
+                                        "text": "Surgery, then water treadmill sessions twice a week and a joint diet."
+                                    },
+                                    {
+                                        "id": "cs3",
+                                        "icon": "LuHeart",
+                                        "title": "The Result",
+                                        "text": "After 10 weeks, Atlas walks, runs, and hikes without pain."
+                                    }
+                                ]
+                            },
+                            "faq": {
+                                "label": "FAQs",
+                                "title": "Questions About",
+                                "titleHighlight": "This Treatment",
+                                "text": "What pet parents usually ask about leg injuries.",
+                                "button": {
+                                    "text": "Contact",
+                                    "url": "/contact"
+                                },
+                                "items": [
+                                    {
+                                        "id": "cf1",
+                                        "question": "How do I know if my dog has a leg injury?",
+                                        "answer": "Look for limping, stiffness after rest, or trouble with stairs and jumping. If you notice any of these, book an exam."
+                                    },
+                                    {
+                                        "id": "cf2",
+                                        "question": "How long does recovery take?",
+                                        "answer": "Atlas recovered in 10 weeks. Every pet is different, so your doctor will give you a timeline after the exam."
+                                    },
+                                    {
+                                        "id": "cf3",
+                                        "question": "What is an underwater treadmill?",
+                                        "answer": "Your dog walks in warm water that supports their weight. It builds muscle with less pressure on sore joints."
+                                    },
+                                    {
+                                        "id": "cf4",
+                                        "question": "Can my dog run and play again?",
+                                        "answer": "Atlas returned to full trail hikes. Your doctor will tell you when it is safe to restart each activity."
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "id": "case-2",
+                            "category": "dental",
+                            "categoryLabel": "Dental",
+                            "patientName": "Cleo",
+                            "speciesBreed": "Domestic Shorthair",
+                            "title": "Resolving Chronic Feline Dental Pain",
+                            "summary": "Digital dental films revealed root resorption; targeted care restored comfortable eating.",
+                            "outcome": "Pain-Free",
+                            "duration": "14 Days",
+                            "image": "/images/cases/case-2.jpg",
+                            "imageAlt": "Calm domestic cat post-dental recovery",
+                            "url": "/case-studies/case-details",
+                            "challenge": "Cleo dropped kibble and stopped grooming from hidden tooth resorption.",
+                            "carePlan": [
+                                "Full-mouth digital X-rays",
+                                "Regional nerve blocks & scaling",
+                                "4-day soft recovery plan"
+                            ],
+                            "resultNote": "Resumed joyful eating and grooming within 72 hours."
+                        },
+                        {
+                            "id": "case-3",
+                            "category": "dermatology",
+                            "categoryLabel": "Skin",
+                            "patientName": "Teddy",
+                            "speciesBreed": "Golden Mix",
+                            "title": "Clearing Seasonal Skin Flares Naturally",
+                            "summary": "Elimination diet and oat-ceramide baths ended chronic paw chewing in six weeks.",
+                            "outcome": "85% Less Itch",
+                            "duration": "6 Wks",
+                            "image": "/images/cases/case-3.jpg",
+                            "imageAlt": "Dog with healthy glossy coat",
+                            "url": "/case-studies/case-details",
+                            "challenge": "Teddy had recurring ear yeast and patchy coat shedding despite oral steroids.",
+                            "carePlan": [
+                                "In-house ear cytology",
+                                "Novel duck elimination trial",
+                                "Bi-weekly oat-ceramide baths"
+                            ],
+                            "resultNote": "Full flank coat regrowth and infection-free ears by week six."
+                        },
+                        {
+                            "id": "case-4",
+                            "category": "exotic",
+                            "categoryLabel": "Exotic",
+                            "patientName": "Clover",
+                            "speciesBreed": "Holland Lop",
+                            "title": "Resolving Molar Spurs & GI Stasis",
+                            "summary": "Exotic ICU warming and gentle molar smoothing restored normal appetite fast.",
+                            "outcome": "Recovered",
+                            "duration": "5 Days",
+                            "image": "/images/cases/case-4.jpg",
+                            "imageAlt": "Healthy pet rabbit",
+                            "url": "/case-studies/case-details",
+                            "challenge": "Clover stopped eating hay overnight with mild cheek drooling.",
+                            "carePlan": [
+                                "Warm exotic incubator admission",
+                                "Endoscopic molar smoothing",
+                                "Orchard hay transition"
+                            ],
+                            "resultNote": "Eating fresh greens within four hours of recovery."
+                        },
+                        {
+                            "id": "case-5",
+                            "category": "orthopedic",
+                            "categoryLabel": "Behavior",
+                            "patientName": "Milo",
+                            "speciesBreed": "Terrier Mix",
+                            "title": "Calm Neighborhood Walks Without Lunging",
+                            "summary": "Hip-pain relief plus force-free threshold games transformed daily walks.",
+                            "outcome": "Calm Walks",
+                            "duration": "8 Wks",
+                            "image": "/images/cases/case-5.jpg",
+                            "imageAlt": "Relaxed terrier mix",
+                            "url": "/case-studies/case-details",
+                            "challenge": "Milo barked and lunged at passing dogs and bikes.",
+                            "carePlan": [
+                                "Orthopedic comfort screen",
+                                "6 private threshold sessions",
+                                "Cooperative vet visits"
+                            ],
+                            "resultNote": "Walks calmly past dogs and steps onto the clinic scale willingly."
+                        },
+                        {
+                            "id": "case-6",
+                            "category": "exotic",
+                            "categoryLabel": "Senior",
+                            "patientName": "Pearl",
+                            "speciesBreed": "British Shorthair",
+                            "title": "Two+ Years of Stable Senior Renal Health",
+                            "summary": "Early SDMA screening and hydration broths kept kidney values steady past age 16.",
+                            "outcome": "Stable Labs",
+                            "duration": "Ongoing",
+                            "image": "/images/cases/case-6.jpg",
+                            "imageAlt": "Senior cat resting comfortably",
+                            "url": "/case-studies/case-details",
+                            "challenge": "Routine senior screening caught early stage-2 kidney shifts.",
+                            "carePlan": [
+                                "Quarterly SDMA & BP checks",
+                                "Renal diet + bone broth",
+                                "Quiet-suite boarding"
+                            ],
+                            "resultNote": "Maintains glossy coat and crisp appetite at age 16."
+                        }
+                    ]
+                },
+                "Adoption": {
+                    "label": "Sanctuary Adoption",
+                    "title": "Companions Seeking",
+                    "titleHighlight": "Forever Homes",
+                    "text": "Every resident is microchipped, vaccinated, and behavior-assessed by our doctors.",
+                    "allLabel": "All",
+                    "filterLabel": "Filter by species",
+                    "filters": [
+                        {
+                            "id": "dog",
+                            "label": "Dogs"
+                        },
+                        {
+                            "id": "cat",
+                            "label": "Cats"
+                        },
+                        {
+                            "id": "small",
+                            "label": "Rabbits & Birds"
+                        }
+                    ],
+                    "adoptButtonText": "Book a Visit",
+                    "adoptButtonUrl": "/book-a-visit",
+                    "viewAllText": "Adoption",
+                    "viewAllUrl": "/adoption",
+                    "pagination": {
+                        "label": "Adoption pages",
+                        "previousLabel": "Prev",
+                        "nextLabel": "Next",
+                        "pageLabel": "Page {page}"
+                    },
+                    "items": [
+                        {
+                            "id": "pet-barnaby",
+                            "species": "dog",
+                            "speciesLabel": "Dog",
+                            "name": "Barnaby",
+                            "breed": "Golden Retriever",
+                            "age": "2 Yrs",
+                            "weight": "28 kg",
+                            "temperament": "Gentle, House-Trained",
+                            "image": "/images/adoption/pet-barnaby.jpg",
+                            "imageAlt": "Barnaby the Golden Retriever",
+                            "bio": "Affectionate, polite on leash, and adores sunny afternoon naps."
+                        },
+                        {
+                            "id": "pet-miso",
+                            "species": "cat",
+                            "speciesLabel": "Cat",
+                            "name": "Miso",
+                            "breed": "British Shorthair",
+                            "age": "3 Yrs",
+                            "weight": "4.6 kg",
+                            "temperament": "Calm, Indoor",
+                            "image": "/images/adoption/pet-miso.jpg",
+                            "imageAlt": "Miso the British Shorthair cat",
+                            "bio": "Observant indoor cat who loves sunny windowsills and quiet evenings."
+                        },
+                        {
+                            "id": "pet-oliver",
+                            "species": "small",
+                            "speciesLabel": "Rabbit",
+                            "name": "Oliver",
+                            "breed": "Holland Lop",
+                            "age": "1.5 Yrs",
+                            "weight": "1.8 kg",
+                            "temperament": "Curious, Litter-Trained",
+                            "image": "/images/adoption/pet-oliver.jpg",
+                            "imageAlt": "Oliver the Holland Lop rabbit",
+                            "bio": "Friendly house rabbit who hops over for fresh herbs and forehead rubs."
+                        },
+                        {
+                            "id": "pet-winston",
+                            "species": "dog",
+                            "speciesLabel": "Dog",
+                            "name": "Winston",
+                            "breed": "Bulldog Mix",
+                            "age": "1 Yr",
+                            "weight": "14 kg",
+                            "temperament": "Playful, Sweet",
+                            "image": "/images/adoption/pet-winston.jpg",
+                            "imageAlt": "Winston the bulldog mix",
+                            "bio": "Cheerful young companion who loves puzzle feeders and cozy sofa time."
+                        },
+                        {
+                            "id": "pet-clara",
+                            "species": "cat",
+                            "speciesLabel": "Cat",
+                            "name": "Clara",
+                            "breed": "Ginger Tabby",
+                            "age": "10 Mo",
+                            "weight": "3.4 kg",
+                            "temperament": "Social, Playful",
+                            "image": "/images/adoption/pet-clara.jpg",
+                            "imageAlt": "Clara the ginger tabby",
+                            "bio": "Nurse-raised tabby who loves wand toys, tall perches, and purring naps."
+                        },
+                        {
+                            "id": "pet-rio",
+                            "species": "small",
+                            "speciesLabel": "Avian",
+                            "name": "Rio",
+                            "breed": "Amazon Parrot",
+                            "age": "7 Yrs",
+                            "weight": "410 g",
+                            "temperament": "Smart, Vocal",
+                            "image": "/images/adoption/pet-rio.jpg",
+                            "imageAlt": "Rio the green Amazon parrot",
+                            "bio": "Musical parrot who steps up on cue and enjoys foraging puzzles."
+                        }
+                    ]
+                },
+                "AdoptionIncludes": {
+                    "label": "Ready for Home",
+                    "title": "Every Adoption",
+                    "titleHighlight": "Includes",
+                    "text": "Each companion leaves our sanctuary healthy, settled, and supported.",
+                    "image": "/images/facilities/fac-1.jpg",
+                    "imageAlt": "Golden spaniel puppy settled on a blanket at home",
+                    "items": [
+                        {
+                            "id": "ai1",
+                            "icon": "LuSyringe",
+                            "title": "Vaccines & Microchip",
+                            "text": "Completed by our doctors before going home."
+                        },
+                        {
+                            "id": "ai2",
+                            "icon": "LuPawPrint",
+                            "title": "Behavior Assessment",
+                            "text": "Honest notes on temperament, habits, and needs."
+                        },
+                        {
+                            "id": "ai3",
+                            "icon": "LuHeartHandshake",
+                            "title": "Meet & Greet",
+                            "text": "Unhurried time together before you decide."
+                        },
+                        {
+                            "id": "ai4",
+                            "icon": "LuHome",
+                            "title": "Transition Support",
+                            "text": "Behavior coaching to help your new pet settle in."
+                        }
+                    ]
+                },
+                "Testimonials": {
+                    "label": "Family Voices",
+                    "title": "Trusted by",
+                    "titleHighlight": "4,000+ Families",
+                    "text": "Verified feedback from Portland dog, cat, rabbit, and bird guardians.",
+                    "viewAllButton": {
+                        "text": "Reviews",
+                        "url": "/reviews"
+                    },
+                    "items": [
+                        {
+                            "id": "rev-1",
+                            "quote": "We walked straight from our car into a quiet cedar suite—our nervous shepherd literally fell asleep during his exam.",
+                            "author": "Hannah & Theo Mercer",
+                            "petInfo": "Bram · German Shepherd",
+                            "service": "Preventive Care",
+                            "rating": 5
+                        },
+                        {
+                            "id": "rev-2",
+                            "quote": "The cat-only entrance changed everything for our senior Ragdoll. Zero barking and unhurried lab explanations.",
+                            "author": "Devon Gallagher",
+                            "petInfo": "Pearl · 15-Yr Ragdoll",
+                            "service": "Senior Plan",
+                            "rating": 5
+                        },
+                        {
+                            "id": "rev-3",
+                            "quote": "Claire's botanical spa is the only place our allergic doodle leaves calm with soft, itch-free paws.",
+                            "author": "Nadia Al-Mansoor",
+                            "petInfo": "Otis · Goldendoodle",
+                            "service": "Botanical Spa",
+                            "rating": 5
+                        },
+                        {
+                            "id": "rev-4",
+                            "quote": "When our lop rabbit stopped eating Sunday night, the 24/7 triage nurses had a warm incubator ready before we parked.",
+                            "author": "Samir & Rachel Patel",
+                            "petInfo": "Clover · Holland Lop",
+                            "service": "Urgent Exotic",
+                            "rating": 5
+                        },
+                        {
+                            "id": "rev-5",
+                            "quote": "Boarding our diabetic cat here meant daily photo updates alongside exact insulin and meal logs.",
+                            "author": "Claire Lindqvist",
+                            "petInfo": "Figaro · Tabby Cat",
+                            "service": "Quiet Boarding",
+                            "rating": 5
+                        },
+                        {
+                            "id": "rev-6",
+                            "quote": "After adopting Barnaby, their behavior coach met us twice to make his home transition effortless.",
+                            "author": "Marcus & Jenna Cho",
+                            "petInfo": "Barnaby · Golden Retriever",
+                            "service": "Adoption",
+                            "rating": 5
+                        },
+                        {
+                            "id": "rev-7",
+                            "quote": "Our senior Labrador climbs the stairs again after six weeks of rehab. The team explained every step and never rushed him.",
+                            "author": "Olivia Bennett",
+                            "petInfo": "Cooper · Labrador",
+                            "service": "Rehab",
+                            "rating": 5
+                        }
+                    ]
+                },
+                "Blogs": {
+                    "label": "Journal",
+                    "title": "Veterinary",
+                    "titleHighlight": "Care Guides",
+                    "text": "Concise, practical guides written by Nestpaw doctors and coaches.",
+                    "readMoreText": "Journal Details",
+                    "viewAllText": "Journal",
+                    "viewAllUrl": "/journal",
+                    "allLabel": "All",
+                    "filterLabel": "Filter guides",
+                    "filters": [
+                        {
+                            "id": "preventive",
+                            "label": "Preventive"
+                        },
+                        {
+                            "id": "nutrition",
+                            "label": "Nutrition"
+                        },
+                        {
+                            "id": "behavior",
+                            "label": "Behavior"
+                        },
+                        {
+                            "id": "exotic",
+                            "label": "Exotic"
+                        }
+                    ],
+                    "pagination": {
+                        "label": "Journal pages",
+                        "previousLabel": "Prev",
+                        "nextLabel": "Next",
+                        "pageLabel": "Page {page}"
+                    },
+                    "items": [
+                        {
+                            "id": "blog-1",
+                            "category": "preventive",
+                            "categoryLabel": "Preventive",
+                            "title": "5 Quiet Signs of Dental Pain Pets Hide",
+                            "excerpt": "Why pets keep eating with sore molars—and what to check weekly at home.",
+                            "date": "Nov 18, 2026",
+                            "readTime": "4 min",
+                            "author": "Dr. Marcus Thorne",
+                            "authorRole": "Lead Surgeon",
+                            "image": "/images/blog/guide-1.jpg",
+                            "imageAlt": "Healthy dog resting peacefully",
+                            "url": "/journal/journal-details",
+                            "sections": [
+                                {
+                                    "heading": "Subtle Signs Along the Gumline",
+                                    "paragraphs": [
+                                        "Chewing on one side, dropping kibble, or a faint red gumline halo often appear months before appetite drops."
+                                    ]
+                                }
+                            ],
+                            "takeaways": [
+                                "One-sided chewing signals molar pain",
+                                "Brush 3–4 nights weekly",
+                                "Annual dental X-rays catch hidden root disease"
+                            ],
+                            "signs": {
+                                "label": "What to Look For",
+                                "title": "5 Signs of",
+                                "titleHighlight": "Dental Pain",
+                                "text": "Check for these once a week at home.",
+                                "items": [
+                                    {
+                                        "id": "s1",
+                                        "title": "Chewing on One Side",
+                                        "text": "Your pet tilts their head or uses only one side to eat."
+                                    },
+                                    {
+                                        "id": "s2",
+                                        "title": "Dropping Food",
+                                        "text": "Kibble falls from the mouth, or your pet walks away mid-meal."
+                                    },
+                                    {
+                                        "id": "s3",
+                                        "title": "Red Gumline",
+                                        "text": "A thin red line where the teeth meet the gums."
+                                    },
+                                    {
+                                        "id": "s4",
+                                        "title": "Bad Breath",
+                                        "text": "A strong smell that does not go away after eating."
+                                    },
+                                    {
+                                        "id": "s5",
+                                        "title": "Pawing at the Mouth",
+                                        "text": "Rubbing the face, drooling, or pulling away from touch."
+                                    }
+                                ],
+                                "cta": {
+                                    "title": "Noticed Any of These?",
+                                    "text": "Book a dental exam so our doctors can take a closer look.",
+                                    "button": {
+                                        "text": "Book a Visit",
+                                        "url": "/book-a-visit"
+                                    }
+                                }
+                            },
+                            "dosDonts": {
+                                "label": "Home Care",
+                                "title": "Dental Care",
+                                "titleHighlight": "Do's & Don'ts",
+                                "text": "Simple habits that keep teeth and gums healthy.",
+                                "doTitle": "Do",
+                                "dos": [
+                                    "Brush 3–4 nights a week",
+                                    "Use toothpaste made for pets",
+                                    "Lift the lip and check the gums weekly",
+                                    "Book dental X-rays once a year"
+                                ],
+                                "dontTitle": "Don't",
+                                "donts": [
+                                    "Use human toothpaste, which can be toxic to pets",
+                                    "Give hard bones that can crack teeth",
+                                    "Ignore bad breath or bleeding gums",
+                                    "Wait for your pet to stop eating"
+                                ]
+                            }
+                        },
+                        {
+                            "id": "blog-2",
+                            "category": "behavior",
+                            "categoryLabel": "Behavior",
+                            "title": "Vertical Territory for Calm Indoor Cats",
+                            "excerpt": "How wall shelves and spaced water stations cut multi-cat household stress.",
+                            "date": "Nov 04, 2026",
+                            "readTime": "3 min",
+                            "author": "Dr. Priya Nair",
+                            "authorRole": "Feline Clinician",
+                            "image": "/images/blog/guide-2.jpg",
+                            "imageAlt": "Cat resting in sunlit window",
+                            "url": "/journal/journal-details",
+                            "sections": [
+                                {
+                                    "heading": "Height Doubles Territory",
+                                    "paragraphs": [
+                                        "Staggered shelves and separate food/water zones eliminate silent doorway tension in multi-cat homes."
+                                    ]
+                                }
+                            ],
+                            "takeaways": [
+                                "Follow the N + 1 litter box rule",
+                                "Keep water away from food bowls",
+                                "Leave carriers open as cozy beds"
+                            ]
+                        },
+                        {
+                            "id": "blog-3",
+                            "category": "nutrition",
+                            "categoryLabel": "Nutrition",
+                            "title": "Omega-3s & Barrier Care for Itchy Skin",
+                            "excerpt": "Pairing marine EPA/DHA with oat rinses to calm seasonal paw licking.",
+                            "date": "Oct 22, 2026",
+                            "readTime": "5 min",
+                            "author": "Dr. Elena Vance",
+                            "authorRole": "Medical Director",
+                            "image": "/images/blog/guide-3.jpg",
+                            "imageAlt": "Dog with glossy coat",
+                            "url": "/journal/journal-details",
+                            "sections": [
+                                {
+                                    "heading": "Strengthening Skin Lipids",
+                                    "paragraphs": [
+                                        "Calibrated EPA/DHA ratios plus cool oat paw soaks rebuild the epidermal barrier in 4–6 weeks."
+                                    ]
+                                }
+                            ],
+                            "takeaways": [
+                                "Elimination trials need 8 strict weeks",
+                                "Rinse paws after pollen walks",
+                                "Dose by EPA/DHA milligrams"
+                            ]
+                        },
+                        {
+                            "id": "blog-4",
+                            "category": "behavior",
+                            "categoryLabel": "Behavior",
+                            "title": "5-Minute Cooperative Nail & Ear Games",
+                            "excerpt": "Teaching puppies willing chin-rests for calm trims and exams.",
+                            "date": "Oct 09, 2026",
+                            "readTime": "4 min",
+                            "author": "Maya Lin",
+                            "authorRole": "Behavior Coach",
+                            "image": "/images/blog/guide-4.jpg",
+                            "imageAlt": "Attentive puppy learning cues",
+                            "url": "/journal/journal-details",
+                            "sections": [
+                                {
+                                    "heading": "Consent Builds Trust",
+                                    "paragraphs": [
+                                        "A towel chin-rest cue lets your puppy opt into ear drops and paw checks without restraint."
+                                    ]
+                                }
+                            ],
+                            "takeaways": [
+                                "Pair paw touches with lick-mats",
+                                "Book 5-minute happy scale visits",
+                                "Trim 1–2 nails per calm session"
+                            ]
+                        },
+                        {
+                            "id": "blog-5",
+                            "category": "exotic",
+                            "categoryLabel": "Exotic",
+                            "title": "Grass Hay & Gut Health for House Rabbits",
+                            "excerpt": "Protecting molar wear and preventing GI stasis in small herbivores.",
+                            "date": "Sep 28, 2026",
+                            "readTime": "4 min",
+                            "author": "Dr. Priya Nair",
+                            "authorRole": "Exotic Clinician",
+                            "image": "/images/blog/guide-5.jpg",
+                            "imageAlt": "Healthy rabbit indoors",
+                            "url": "/journal/journal-details",
+                            "sections": [
+                                {
+                                    "heading": "80% Long-Strand Hay",
+                                    "paragraphs": [
+                                        "Daily orchard or timothy hay grinds ever-growing molars evenly and keeps digestion moving."
+                                    ]
+                                }
+                            ],
+                            "takeaways": [
+                                "Offer body-sized hay mounds daily",
+                                "Use heavy ceramic water bowls",
+                                "12h without eating is urgent"
+                            ]
+                        },
+                        {
+                            "id": "blog-6",
+                            "category": "preventive",
+                            "categoryLabel": "Preventive",
+                            "title": "Warm Hydrotherapy for Senior Joints",
+                            "excerpt": "Preserving muscle mass and traction safely for dogs and cats 7+.",
+                            "date": "Sep 14, 2026",
+                            "readTime": "4 min",
+                            "author": "Dr. Jonah Brooks",
+                            "authorRole": "Rehab Clinician",
+                            "image": "/images/blog/guide-6.jpg",
+                            "imageAlt": "Senior cat relaxing",
+                            "url": "/journal/journal-details",
+                            "sections": [
+                                {
+                                    "heading": "Buoyancy Protects Arthritis",
+                                    "paragraphs": [
+                                        "Warm water offloads 60% of body weight so aging pets rebuild supportive thigh muscle pain-free."
+                                    ]
+                                }
+                            ],
+                            "takeaways": [
+                                "Place non-slip rugs on wood floors",
+                                "Choose short daily sniff walks",
+                                "Screen BP & joints twice yearly"
+                            ]
+                        }
+                    ]
+                },
+                "Team": {
+                    "label": "Clinicians",
+                    "title": "Veterinary &",
+                    "titleHighlight": "Care Team",
+                    "text": "Every doctor, nurse, and stylist is Fear-Free certified.",
+                    "items": [
+                        {
+                            "id": "tm-1",
+                            "name": "Dr. Elena Vance",
+                            "role": "Medical Director",
+                            "credentials": "DVM, Fear-Free Elite",
+                            "specialty": "Internal Medicine",
+                            "bio": "14 years designing low-stress hospital workflows and longevity diagnostics.",
+                            "image": "/images/team/dr-elena.jpg",
+                            "imageAlt": "Dr. Elena Vance"
+                        },
+                        {
+                            "id": "tm-2",
+                            "name": "Dr. Marcus Thorne",
+                            "role": "Lead Surgeon",
+                            "credentials": "DVM, Surgical",
+                            "specialty": "Dental & Soft-Tissue",
+                            "bio": "Digital dental radiography, laparoscopic surgery, and regional pain relief.",
+                            "image": "/images/team/dr-marcus.jpg",
+                            "imagePosition": "20% 0%",
+                            "imageAlt": "Dr. Marcus Thorne"
+                        },
+                        {
+                            "id": "tm-3",
+                            "name": "Dr. Priya Nair",
+                            "role": "Feline & Exotic Vet",
+                            "credentials": "BVSc, Feline Friendly",
+                            "specialty": "Cats, Birds & Rabbits",
+                            "bio": "Restraint-free feline renal care, avian endoscopy, and herbivore medicine.",
+                            "image": "/images/team/dr-priya.jpg",
+                            "imageAlt": "Dr. Priya Nair"
+                        },
+                        {
+                            "id": "tm-4",
+                            "name": "Claire Beaumont",
+                            "role": "Master Stylist",
+                            "credentials": "Pet Aesthetician",
+                            "specialty": "Botanical Spa",
+                            "bio": "Cage-free oat-milk hydro-baths and quiet hand scissoring for sensitive coats.",
+                            "image": "/images/team/claire-grooming.jpg",
+                            "imagePosition": "0% 0%",
+                            "imageAlt": "Claire Beaumont"
+                        },
+                        {
+                            "id": "tm-5",
+                            "name": "Dr. Jonah Brooks",
+                            "role": "Rehab Clinician",
+                            "credentials": "DVM, CCRP",
+                            "specialty": "Hydrotherapy",
+                            "bio": "Underwater treadmill rehab, laser joint care, and senior mobility.",
+                            "image": "/images/team/dr-jonah.jpg",
+                            "imagePosition": "75% 0%",
+                            "imageAlt": "Dr. Jonah Brooks"
+                        },
+                        {
+                            "id": "tm-6",
+                            "name": "Maya Lin",
+                            "role": "Behavior Coach",
+                            "credentials": "CPDT-KA",
+                            "specialty": "Force-Free Training",
+                            "bio": "Cooperative vet visits, reactivity coaching, and adoption transitions.",
+                            "image": "/images/hero/hero-vet-exam.jpg",
+                            "imagePosition": "38% 50%",
+                            "imageAlt": "Maya Lin with a golden retriever"
+                        }
+                    ]
+                },
+                "Facilities": {
+                    "label": "Architecture",
+                    "title": "Inside",
+                    "titleHighlight": "Nestpaw",
+                    "text": "Acoustic wings, separate species airflow, and sunlit ceramic spas.",
+                    "items": [
+                        {
+                            "id": "fac-1",
+                            "zone": "Wing A · Canine",
+                            "title": "Heated Exam & Hydro Suites",
+                            "description": "Sound-buffered exam rooms with fleece floor mats and underwater treadmill.",
+                            "specs": [
+                                "Direct SMS rooming",
+                                "HEPA airflow",
+                                "Warm hydrotherapy"
+                            ],
+                            "image": "/images/facilities/fac-1.jpg",
+                            "imageAlt": "Canine exam suite"
+                        },
+                        {
+                            "id": "fac-2",
+                            "zone": "Wing B · Feline",
+                            "title": "Cat-Only Wing & Condos",
+                            "description": "Zero dog scents or barking, with sunny timber window suites.",
+                            "specs": [
+                                "Separate entrance",
+                                "Oak climbing shelves",
+                                "Feline dental ward"
+                            ],
+                            "image": "/images/facilities/fac-2.jpg",
+                            "imageAlt": "Feline sanctuary condo"
+                        },
+                        {
+                            "id": "fac-3",
+                            "zone": "Wing C · Diagnostics",
+                            "title": "15-Min Lab, OR & ICU",
+                            "description": "Immediate blood panels, digital dental films, and 24/7 oxygen bays.",
+                            "specs": [
+                                "15-min bloodwork",
+                                "Digital X-ray",
+                                "Continuous ICU telemetry"
+                            ],
+                            "image": "/images/facilities/fac-3.jpg",
+                            "imageAlt": "Diagnostic lab"
+                        },
+                        {
+                            "id": "fac-4",
+                            "zone": "Wing D · Spa",
+                            "title": "Botanical Atelier & Lounge",
+                            "description": "Cage-free ceramic bath tubs and calm foster meeting rooms.",
+                            "specs": [
+                                "Whisper hand dryers",
+                                "Sulfate-free washes",
+                                "Woodland courtyard"
+                            ],
+                            "image": "/images/facilities/fac-4.jpg",
+                            "imageAlt": "Grooming atelier"
+                        }
+                    ]
+                },
+                "Gallery": {
+                    "label": "Photo Tour",
+                    "title": "Sanctuary",
+                    "titleHighlight": "Gallery",
+                    "text": "Click any photo to view our exam suites, spa, and residents.",
+                    "allLabel": "All",
+                    "filterLabel": "Filter photos",
+                    "filters": [
+                        {
+                            "id": "clinic",
+                            "label": "Clinic"
+                        },
+                        {
+                            "id": "spa",
+                            "label": "Spa"
+                        },
+                        {
+                            "id": "sanctuary",
+                            "label": "Sanctuary"
+                        }
+                    ],
+                    "openLabel": "View photo",
+                    "closeLabel": "Close",
+                    "previousLabel": "Previous",
+                    "nextLabel": "Next",
+                    "pagination": {
+                        "label": "Gallery pages",
+                        "previousLabel": "Prev",
+                        "nextLabel": "Next",
+                        "pageLabel": "Page {page}"
+                    },
+                    "viewAllText": "Gallery",
+                    "viewAllUrl": "/gallery",
+                    "items": [
+                        {
+                            "id": "g1",
+                            "category": "clinic",
+                            "title": "Canine Exam Suite",
+                            "caption": "40-minute checkups in sunlit rooms",
+                            "image": "/images/hero/hero-vet-exam.jpg",
+                            "imageAlt": "Veterinarian with golden retriever"
+                        },
+                        {
+                            "id": "g2",
+                            "category": "spa",
+                            "title": "Ceramic Spa Bath",
+                            "caption": "Calm oat-milk soak without cages",
+                            "image": "/images/hero/hero-grooming-spa.jpg",
+                            "imageAlt": "Poodle in ceramic bath"
+                        },
+                        {
+                            "id": "g3",
+                            "category": "sanctuary",
+                            "title": "Feline Window Loft",
+                            "caption": "Quiet sunlit cat boarding suite",
+                            "image": "/images/hero/hero-cat-sanctuary.jpg",
+                            "imageAlt": "Ragdoll cat in loft"
+                        },
+                        {
+                            "id": "g4",
+                            "category": "spa",
+                            "title": "Hand-Scissored Finish",
+                            "caption": "Gentle Goldendoodle styling",
+                            "image": "/images/compare/coat-after.jpg",
+                            "imageAlt": "Freshly groomed Goldendoodle"
+                        },
+                        {
+                            "id": "g5",
+                            "category": "clinic",
+                            "title": "Avian & Exotic Suite",
+                            "caption": "Predator-free care for parrots",
+                            "image": "/images/services/exotic-avian.jpg",
+                            "imageAlt": "Green Amazon parrot"
+                        },
+                        {
+                            "id": "g6",
+                            "category": "sanctuary",
+                            "title": "Foster Lounge",
+                            "caption": "Barnaby relaxing between visits",
+                            "image": "/images/adoption/pet-barnaby.jpg",
+                            "imageAlt": "Golden retriever Barnaby"
+                        }
+                    ]
+                },
+                "Faq": {
+                    "label": "FAQs",
+                    "title": "Common",
+                    "titleHighlight": "Questions",
+                    "text": "Quick answers before your visit or boarding stay.",
+                    "button": {
+                        "text": "Contact",
+                        "url": "/contact"
+                    },
+                    "items": [
+                        {
+                            "id": "fq-1",
+                            "question": "How are exams Fear-Free?",
+                            "answer": "We book 40-minute slots, room pets directly from your car, and examine at floor level with warm mats and treats."
+                        },
+                        {
+                            "id": "fq-2",
+                            "question": "How does 24/7 emergency triage work?",
+                            "answer": "Call +1 0000000000 while driving in so a licensed nurse preps an oxygen or stabilization bay before you arrive."
+                        },
+                        {
+                            "id": "fq-3",
+                            "question": "Do you accept vaccine titer tests?",
+                            "answer": "Yes, we perform antibody titers and accept valid veterinary titer certificates for boarding and grooming."
+                        },
+                        {
+                            "id": "fq-4",
+                            "question": "Can boarding guests receive daily medications?",
+                            "answer": "Yes, licensed technicians give oral, topical, and insulin doses on schedule with daily photo updates."
+                        },
+                        {
+                            "id": "fq-5",
+                            "question": "Do you treat rabbits, birds, and reptiles?",
+                            "answer": "Yes, Dr. Priya Nair leads our separate predator-free exotic wing."
+                        }
+                    ]
+                },
+                "Careers": {
+                    "label": "Careers",
+                    "title": "Clinician-Led",
+                    "titleHighlight": "Work Culture",
+                    "text": "40-minute appointments, 4-day weeks, and zero double-booking.",
+                    "applyText": "Apply Now",
+                    "perks": [
+                        {
+                            "id": "pk1",
+                            "icon": "LuClock",
+                            "title": "4-Day Weeks",
+                            "text": "Predictable schedules with protected lunch hours."
+                        },
+                        {
+                            "id": "pk2",
+                            "icon": "LuAward",
+                            "title": "$2,500 CE Budget",
+                            "text": "Paid Fear-Free Elite and annual CE travel."
+                        },
+                        {
+                            "id": "pk3",
+                            "icon": "LuHeartHandshake",
+                            "title": "Staff Pet Plan",
+                            "text": "Complimentary wellness plan for your pets."
+                        },
+                        {
+                            "id": "pk4",
+                            "icon": "LuUsers",
+                            "title": "2:1 Nurse Ratio",
+                            "text": "Two credentialed techs per practicing doctor."
+                        }
+                    ],
+                    "openings": [
+                        {
+                            "id": "job-1",
+                            "department": "Medicine",
+                            "title": "Associate Veterinarian (DVM)",
+                            "type": "Full-Time · 4 Days",
+                            "location": "Portland",
+                            "summary": "Lead 40-minute wellness and internal medicine visits.",
+                            "applyUrl": "/contact"
+                        },
+                        {
+                            "id": "job-2",
+                            "department": "Nursing",
+                            "title": "Certified Veterinary Tech (CVT)",
+                            "type": "Full-Time / Night",
+                            "location": "Portland",
+                            "summary": "Anesthesia monitoring, dental films, and calm ICU care.",
+                            "applyUrl": "/contact"
+                        },
+                        {
+                            "id": "job-3",
+                            "department": "Spa",
+                            "title": "Master Botanical Groomer",
+                            "type": "Full-Time",
+                            "location": "Portland",
+                            "summary": "One-on-one hand scissoring with zero cage drying.",
+                            "applyUrl": "/contact"
+                        }
+                    ]
+                },
+                "ServiceAreas": {
+                    "label": "Coverage",
+                    "title": "Shuttle &",
+                    "titleHighlight": "Home-Visit Zones",
+                    "text": "Flagship hospital care plus climate-controlled pet shuttle routes.",
+                    "shuttleNote": "Complimentary pickup included for Complete & Senior members in Zones 1–2.",
+                    "button": {
+                        "text": "Book a Visit",
+                        "url": "/book-a-visit"
+                    },
+                    "zones": [
+                        {
+                            "id": "z1",
+                            "zoneName": "Zone 1 · Central",
+                            "responseTime": "20 min",
+                            "neighborhoods": [
+                                "Nob Hill",
+                                "Pearl District",
+                                "Laurelhurst",
+                                "Sellwood"
+                            ],
+                            "mobileVetAvailable": true
+                        },
+                        {
+                            "id": "z2",
+                            "zoneName": "Zone 2 · West Hills",
+                            "responseTime": "35 min",
+                            "neighborhoods": [
+                                "Lake Oswego",
+                                "Beaverton",
+                                "West Linn",
+                                "Cedar Mill"
+                            ],
+                            "mobileVetAvailable": true
+                        },
+                        {
+                            "id": "z3",
+                            "zoneName": "Zone 3 · East & Metro",
+                            "responseTime": "Same-Day",
+                            "neighborhoods": [
+                                "Milwaukie",
+                                "Tigard",
+                                "Happy Valley",
+                                "Oregon City"
+                            ],
+                            "mobileVetAvailable": false
+                        }
+                    ]
+                },
+                "Booking": {
+                    "label": "Scheduling",
+                    "title": "Reserve",
+                    "titleHighlight": "Your Visit",
+                    "text": "Concierge confirms your quiet-suite slot within two business hours.",
+                    "serviceOptions": [
+                        "Preventive Exam",
+                        "Dental & Surgery",
+                        "Botanical Grooming",
+                        "Quiet Boarding Tour",
+                        "Behavior Consult",
+                        "Nutrition Consult",
+                        "Adoption Meet"
+                    ],
+                    "fields": {
+                        "ownerName": {
+                            "label": "Your Name",
+                            "placeholder": "Hannah Mercer"
+                        },
+                        "phone": {
+                            "label": "Phone",
+                            "placeholder": "(503) 555-0148"
+                        },
+                        "petName": {
+                            "label": "Pet Name & Age",
+                            "placeholder": "Barnaby, 3 yrs"
+                        },
+                        "service": {
+                            "label": "Department",
+                            "placeholder": "Select service"
+                        },
+                        "preferredDate": {
+                            "label": "Preferred Date",
+                            "placeholder": "Select date"
+                        }
+                    },
+                    "submitLabel": "Request Appointment",
+                    "sendingLabel": "Confirming...",
+                    "successTitle": "Request Received",
+                    "successMessage": "Our concierge will confirm your exact suite time within two hours.",
+                    "resetLabel": "Book Another",
+                    "sideTitle": "Arrival Guide",
+                    "sideItems": [
+                        {
+                            "id": "si1",
+                            "icon": "LuClock",
+                            "title": "Direct SMS Rooming",
+                            "text": "Text on arrival for straight-to-suite escort."
+                        },
+                        {
+                            "id": "si2",
+                            "icon": "LuLeaf",
+                            "title": "Treats Welcome",
+                            "text": "Bring any favorite snacks from home."
+                        },
+                        {
+                            "id": "si3",
+                            "icon": "LuHeartPulse",
+                            "title": "Urgent Care?",
+                            "text": "Call +1 0000000000 immediately for emergencies."
+                        }
+                    ],
+                    "sideNote": "We transfer prior veterinary records for you before arrival."
+                },
+                "LocationMap": {
+                    "label": "Our Location",
+                    "title": "Find Us",
+                    "titleHighlight": "on the Map",
+                    "text": "221 Willow Park Road, Portland, OR 97201",
+                    "address": "221 Willow Park Road, Portland, OR 97201",
+                    "mapTitle": "Map showing the Nestpaw clinic location",
+                    "directionsText": "Get Directions"
+                },
+                "Contact": {
+                    "label": "Contact Desk",
+                    "title": "Speak With",
+                    "titleHighlight": "Our Team",
+                    "text": "Questions on titers, boarding, or adoptions? Write to us anytime.",
+                    "fields": {
+                        "name": {
+                            "label": "Name",
+                            "placeholder": "Full name"
+                        },
+                        "email": {
+                            "label": "Email",
+                            "placeholder": "you@example.com"
+                        },
+                        "phone": {
+                            "label": "Phone",
+                            "placeholder": "(503) 555-0148"
+                        },
+                        "subject": {
+                            "label": "Topic",
+                            "placeholder": "Feline boarding"
+                        },
+                        "message": {
+                            "label": "Message",
+                            "placeholder": "How can we help?"
+                        }
+                    },
+                    "submitLabel": "Send Message",
+                    "sendingLabel": "Sending...",
+                    "successTitle": "Message Sent",
+                    "successMessage": "Our care concierge replies within two hours.",
+                    "resetLabel": "New Message",
+                    "hoursTitle": "Clinic Hours",
+                    "hoursList": [
+                        {
+                            "day": "Primary Vet & Labs",
+                            "time": "Daily · 7 AM – 9 PM"
+                        },
+                        {
+                            "day": "Botanical Spa",
+                            "time": "Tue–Sun · 8 AM – 6 PM"
+                        },
+                        {
+                            "day": "Boarding Check-In",
+                            "time": "Daily · 7:30 AM – 7:30 PM"
+                        },
+                        {
+                            "day": "Urgent Triage",
+                            "time": "Open 24 / 7"
+                        }
+                    ]
+                },
+                "Why": {
+                    "label": "Why Nestpaw",
+                    "title": "Clinical Rigor,",
+                    "titleHighlight": "Sensory Calm",
+                    "text": "Every room and protocol is built to earn your pet's trust.",
+                    "image": "/images/common/why-care.jpg",
+                    "imageAlt": "Veterinary nurse comforting a Shiba Inu",
+                    "items": [
+                        {
+                            "id": "w1",
+                            "icon": "LuShieldCheck",
+                            "title": "Acoustic Suites",
+                            "text": "Double-glazed rooms and separate cat airflow."
+                        },
+                        {
+                            "id": "w2",
+                            "icon": "LuMicroscope",
+                            "title": "15-Min Labs",
+                            "text": "On-site bloodwork and ultrasound results."
+                        },
+                        {
+                            "id": "w3",
+                            "icon": "LuLeaf",
+                            "title": "Botanical Care",
+                            "text": "Sulfate-free baths and custom-flavored meds."
+                        },
+                        {
+                            "id": "w4",
+                            "icon": "LuHeartHandshake",
+                            "title": "Unified Chart",
+                            "text": "Doctors, groomers, and nurses share one record."
+                        }
+                    ]
+                },
+                "Values": {
+                    "label": "Core Ethos",
+                    "title": "Four",
+                    "titleHighlight": "Commitments",
+                    "text": "The standards behind every exam and stay.",
+                    "items": [
+                        {
+                            "id": "v1",
+                            "icon": "LuHeart",
+                            "title": "Low-Stress First",
+                            "text": "Consent-based handling with zero rush."
+                        },
+                        {
+                            "id": "v2",
+                            "icon": "LuMicroscope",
+                            "title": "Diagnostics-Led",
+                            "text": "Clear evidence before treatment."
+                        },
+                        {
+                            "id": "v3",
+                            "icon": "LuFileText",
+                            "title": "Price Clarity",
+                            "text": "Written estimates reviewed upfront."
+                        },
+                        {
+                            "id": "v4",
+                            "icon": "LuTrees",
+                            "title": "Calm Spaces",
+                            "text": "Natural light and quiet airflow."
+                        }
+                    ]
+                },
+                "Timeline": {
+                    "label": "Heritage",
+                    "title": "14 Years of",
+                    "titleHighlight": "Quiet Care",
+                    "text": "Growing thoughtfully around patient comfort.",
+                    "items": [
+                        {
+                            "id": "tl1",
+                            "year": "2012",
+                            "title": "Clinic Opens",
+                            "text": "Launched with separate cat wings and 30-min slots."
+                        },
+                        {
+                            "id": "tl2",
+                            "year": "2016",
+                            "title": "Spa & Hydro Rehab",
+                            "text": "Added cage-free baths and underwater treadmill."
+                        },
+                        {
+                            "id": "tl3",
+                            "year": "2020",
+                            "title": "24/7 Urgent & Exotic",
+                            "text": "Opened round-the-clock ICU and exotic suites."
+                        },
+                        {
+                            "id": "tl4",
+                            "year": "2025",
+                            "title": "Adoption Residency",
+                            "text": "Started medical foster-to-adopt matching."
+                        }
+                    ]
+                },
+                "Cta": {
+                    "label": "Book Today",
+                    "title": "A Calmer Standard",
+                    "titleHighlight": "of Veterinary Care",
+                    "text": "Schedule a 40-minute exam, spa bath, or boarding tour.",
+                    "image": "/images/common/cta-sanctuary.jpg",
+                    "imageAlt": "Cat and dog resting together",
+                    "primaryButton": {
+                        "text": "Book a Visit",
+                        "url": "/book-a-visit"
+                    },
+                    "secondaryButton": {
+                        "text": "Contact",
+                        "url": "/contact"
+                    }
+                },
+                "Newsletter": {
+                    "label": "Monthly Notes",
+                    "title": "Seasonal Vet",
+                    "titleHighlight": "Dispatches",
+                    "text": "One short monthly note on parasite trends, diet tips, and adoptables.",
+                    "placeholder": "Enter your email",
+                    "buttonLabel": "Subscribe",
+                    "successMessage": "Subscribed to monthly Nestpaw vet notes."
+                },
+                "PrivacyPolicy": {
+                    "updated": "Effective: January 1, 2026",
+                    "items": [
+                        {
+                            "id": "pp1",
+                            "title": "1. Information Collected",
+                            "paragraphs": [
+                                "We collect guardian contact details and pet medical histories solely to deliver clinical, boarding, and grooming care."
+                            ]
+                        },
+                        {
+                            "id": "pp2",
+                            "title": "2. Confidentiality",
+                            "paragraphs": [
+                                "We never sell client data. Charts are shared only with referral specialists or insurers at your request."
+                            ]
+                        },
+                        {
+                            "id": "pp3",
+                            "title": "3. Record Requests",
+                            "paragraphs": [
+                                "Request copies of labs, X-rays, or vaccine records anytime via info@xyz.com."
+                            ]
+                        },
+                        {
+                            "id": "pp4",
+                            "title": "4. How We Use Your Information",
+                            "paragraphs": [
+                                "We use your details only to care for your pet and stay in touch with you."
+                            ],
+                            "points": [
+                                "Confirm and manage appointments",
+                                "Keep your pet's medical records up to date",
+                                "Send reminders and care instructions"
+                            ]
+                        },
+                        {
+                            "id": "pp5",
+                            "title": "5. Data Security",
+                            "paragraphs": [
+                                "We store records on protected systems, and only staff who need them for your pet's care can open them."
+                            ]
+                        },
+                        {
+                            "id": "pp6",
+                            "title": "6. Maps and External Links",
+                            "paragraphs": [
+                                "Our Contact page shows a Google map, and some links lead to other websites. Those services follow their own privacy policies."
+                            ]
+                        },
+                        {
+                            "id": "pp7",
+                            "title": "7. Emails and Reminders",
+                            "paragraphs": [
+                                "You can stop newsletters at any time by writing to info@xyz.com. We may still contact you about a booked visit."
+                            ]
+                        },
+                        {
+                            "id": "pp8",
+                            "title": "8. Your Choices",
+                            "paragraphs": [
+                                "You can ask us to correct or delete your contact details. We may need to keep some medical records where the law requires it."
+                            ]
+                        }
+                    ]
+                },
+                "Terms": {
+                    "updated": "Updated: January 1, 2026",
+                    "items": [
+                        {
+                            "id": "tc1",
+                            "title": "1. Rescheduling",
+                            "paragraphs": [
+                                "Please give 24 hours notice to reschedule 40-minute exam or grooming slots."
+                            ]
+                        },
+                        {
+                            "id": "tc2",
+                            "title": "2. Immunizations",
+                            "paragraphs": [
+                                "Current core vaccines or valid antibody titers are required for boarding and grooming guests."
+                            ]
+                        },
+                        {
+                            "id": "tc3",
+                            "title": "3. Memberships",
+                            "paragraphs": [
+                                "Wellness plans run on 12-month terms, then continue month-to-month with zero exit fee."
+                            ]
+                        },
+                        {
+                            "id": "tc4",
+                            "title": "4. Payments",
+                            "paragraphs": [
+                                "Payment is due at the end of each visit. We share a written estimate before any major treatment begins."
+                            ]
+                        },
+                        {
+                            "id": "tc5",
+                            "title": "5. Emergency Care",
+                            "paragraphs": [
+                                "Urgent cases are seen first, so booked visits may sometimes start late. In an emergency, call +1 0000000000 right away."
+                            ]
+                        },
+                        {
+                            "id": "tc6",
+                            "title": "6. Boarding and Grooming",
+                            "paragraphs": [
+                                "To keep every guest safe, please tell us about the following before drop-off."
+                            ],
+                            "points": [
+                                "Allergies and current medicines",
+                                "Fear, biting, or other behavior concerns",
+                                "An emergency contact we can reach"
+                            ]
+                        },
+                        {
+                            "id": "tc7",
+                            "title": "7. Adoption",
+                            "paragraphs": [
+                                "Every adoption starts with a meet and greet. Our team may decline a match if it is not right for the pet."
+                            ]
+                        },
+                        {
+                            "id": "tc8",
+                            "title": "8. Changes to These Terms",
+                            "paragraphs": [
+                                "We may update these terms from time to time. The date at the top of this page shows the latest version."
+                            ]
+                        }
+                    ]
+                },
+                "Sitemap": {
+                    "label": "Directory",
+                    "title": "All",
+                    "titleHighlight": "Nestpaw Pages",
+                    "text": "Quick links across every department and guide.",
+                    "groups": [
+                        {
+                            "id": "sg-1",
+                            "title": "Core",
+                            "icon": "LuHome",
+                            "links": [
+                                {
+                                    "id": "sm-home",
+                                    "label": "Home",
+                                    "url": "/"
+                                },
+                                {
+                                    "id": "sm-about",
+                                    "label": "About",
+                                    "url": "/about"
+                                },
+                                {
+                                    "id": "sm-services",
+                                    "label": "Services",
+                                    "url": "/services"
+                                },
+                                {
+                                    "id": "sm-book",
+                                    "label": "Book a Visit",
+                                    "url": "/book-a-visit"
+                                },
+                                {
+                                    "id": "sm-contact",
+                                    "label": "Contact",
+                                    "url": "/contact"
+                                }
+                            ]
+                        },
+                        {
+                            "id": "sg-2",
+                            "title": "Departments",
+                            "icon": "LuStethoscope",
+                            "links": [
+                                {
+                                    "id": "sm-vm",
+                                    "label": "Veterinary Medicine",
+                                    "url": "/services/service-details"
+                                },
+                                {
+                                    "id": "sm-sd",
+                                    "label": "Dental & Surgery",
+                                    "url": "/services/service-details"
+                                },
+                                {
+                                    "id": "sm-em",
+                                    "label": "24/7 Urgent Care",
+                                    "url": "/services/service-details"
+                                },
+                                {
+                                    "id": "sm-gr",
+                                    "label": "Botanical Grooming",
+                                    "url": "/services/service-details"
+                                },
+                                {
+                                    "id": "sm-bd",
+                                    "label": "Quiet Boarding",
+                                    "url": "/services/service-details"
+                                },
+                                {
+                                    "id": "sm-bh",
+                                    "label": "Behavior & Training",
+                                    "url": "/services/service-details"
+                                },
+                                {
+                                    "id": "sm-nu",
+                                    "label": "Nutrition & Apothecary",
+                                    "url": "/services/service-details"
+                                },
+                                {
+                                    "id": "sm-ex",
+                                    "label": "Exotic & Avian",
+                                    "url": "/services/service-details"
+                                }
+                            ]
+                        },
+                        {
+                            "id": "sg-3",
+                            "title": "Sanctuary",
+                            "icon": "LuHeart",
+                            "links": [
+                                {
+                                    "id": "sm-ad",
+                                    "label": "Adoption",
+                                    "url": "/adoption"
+                                },
+                                {
+                                    "id": "sm-cs",
+                                    "label": "Case Studies",
+                                    "url": "/case-studies"
+                                },
+                                {
+                                    "id": "sm-tm",
+                                    "label": "Team",
+                                    "url": "/team"
+                                },
+                                {
+                                    "id": "sm-fc",
+                                    "label": "Facilities",
+                                    "url": "/facilities"
+                                },
+                                {
+                                    "id": "sm-gl",
+                                    "label": "Gallery",
+                                    "url": "/gallery"
+                                },
+                                {
+                                    "id": "sm-rv",
+                                    "label": "Reviews",
+                                    "url": "/reviews"
+                                }
+                            ]
+                        },
+                        {
+                            "id": "sg-4",
+                            "title": "Resources",
+                            "icon": "LuFileText",
+                            "links": [
+                                {
+                                    "id": "sm-hw",
+                                    "label": "How It Works",
+                                    "url": "/how-it-works"
+                                },
+                                {
+                                    "id": "sm-jr",
+                                    "label": "Journal",
+                                    "url": "/journal"
+                                },
+                                {
+                                    "id": "sm-fq",
+                                    "label": "FAQs",
+                                    "url": "/faqs"
+                                },
+                                {
+                                    "id": "sm-pp",
+                                    "label": "Privacy Policy",
+                                    "url": "/privacy-policy"
+                                },
+                                {
+                                    "id": "sm-tc",
+                                    "label": "Terms & Conditions",
+                                    "url": "/terms-and-conditions"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "NotFound": {
+                    "code": "404",
+                    "label": "Not Found",
+                    "title": "Page",
+                    "titleHighlight": "Not Found",
+                    "text": "Return home or explore our care departments below.",
+                    "primaryButton": {
+                        "text": "Home",
+                        "url": "/"
+                    },
+                    "secondaryButton": {
+                        "text": "Services",
+                        "url": "/services"
+                    },
+                    "seo": {
+                        "title": "404",
+                        "description": "Page not found."
+                    }
+                }
+            }
+        }
+    }
+}

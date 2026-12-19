@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" fill="none">
+  <rect width="38" height="38" y="1" rx="9" fill="#182924"/>
+  <ellipse cx="19" cy="24.5" rx="6" ry="5" fill="#C98A4B"/>
+  <ellipse cx="11.2" cy="17.6" rx="2.5" ry="3.2" fill="#8FCBB9"/>
+  <ellipse cx="26.8" cy="17.6" rx="2.5" ry="3.2" fill="#8FCBB9"/>
+  <ellipse cx="15.3" cy="11.8" rx="2.3" ry="3" fill="#8FCBB9"/>
+  <ellipse cx="22.7" cy="11.8" rx="2.3" ry="3" fill="#8FCBB9"/>
+  <text x="48" y="26" fill="#182924" font-family="Georgia, serif" font-size="22" font-weight="600" letter-spacing="-0.4">Nest<tspan fill="#2D6A5B">paw</tspan></text>
+</svg>

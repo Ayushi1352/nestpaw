@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: "Poppins", Arial, sans-serif;
+  --font-display: "Poppins", Arial, sans-serif;
+
+  /* Nestpaw theme: Nordic Botanical Pine-Slate, Mineral Sage-Mist, Crisp White, Verdigris Jade & Oat-Brass */
+  --color-ink: #182924;
+  --color-ink-deep: #101c18;
+  --color-ink-card: #20362f;
+  --color-ink-line: #314d44;
+
+  /* Botanical Verdigris Jade (primary clinical trust & action) */
+  --color-brand: #2d6a5b;
+  --color-brand-deep: #1e4d41;
+  --color-brand-light: #8fcbb9;
+  --color-brand-soft: #e6f2ee;
+
+  /* Warm Oat-Brass (editorial accent for badges, star ratings & highlights) */
+  --color-accent: #c98a4b;
+  --color-accent-deep: #96612c;
+  --color-accent-soft: #faf2e8;
+
+  /* Status accents */
+  --color-ok: #1f8a5b;
+  --color-ok-soft: #e3f4ec;
+  --color-alert: #c24b3e;
+
+  /* Text */
+  --color-text: #1b2823;
+  --color-text-soft: #52635d;
+  --color-text-muted: #74847e;
+  --color-white: #ffffff;
+
+  /* Light text on deep pine-slate */
+  --color-chalk: #f4f7f4;
+  --color-chalk-75: rgba(244, 247, 244, 0.78);
+  --color-chalk-55: rgba(244, 247, 244, 0.58);
+  --color-chalk-30: rgba(244, 247, 244, 0.28);
+  --color-chalk-14: rgba(244, 247, 244, 0.14);
+  --color-chalk-6: rgba(244, 247, 244, 0.06);
+
+  /* Backgrounds & borders */
+  --color-bg-main: #ffffff;
+  --color-bg-tint: #f2f5f2;
+  --color-bg-card: #ffffff;
+  --color-bg-backdrop: #e4eae4;
+  --color-border: #dce3de;
+  --color-border-strong: #bfcbc3;
+
+  /* Shadows & overlays */
+  --color-shadow-soft: rgba(24, 41, 36, 0.05);
+  --color-shadow: rgba(24, 41, 36, 0.12);
+  --color-overlay: rgba(16, 28, 24, 0.68);
+  --color-brand-12: rgba(45, 106, 91, 0.12);
+  --color-glass: rgba(255, 255, 255, 0.94);
+  --color-ink-92: rgba(24, 41, 36, 0.92);
+  --color-ink-deep-95: rgba(16, 28, 24, 0.95);
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.font-display {
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+em.hl {
+  font-style: italic;
+  color: var(--color-accent) !important;
+}
+
+.blob {
+  border-radius: 58% 42% 52% 48% / 46% 54% 46% 54%;
+}
+
+.blob-2 {
+  border-radius: 42% 58% 46% 54% / 55% 44% 56% 45%;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee {
+  animation: marquee 40s linear infinite;
+}
+
+.marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes float-soft {
+  50% {
+    transform: translateY(-8px) rotate(var(--r, -4deg));
+  }
+}
+
+.float-soft {
+  transform: rotate(var(--r, -4deg));
+  animation: float-soft 5s ease-in-out infinite;
+}
+
+@keyframes wiggle {
+  25% { transform: rotate(-8deg); }
+  75% { transform: rotate(8deg); }
+}
+
+.group:hover .wiggle {
+  animation: wiggle 0.5s ease-in-out;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(1.2rem);
+  }
+}
