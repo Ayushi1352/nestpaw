@@ -79,7 +79,7 @@ export const Header = ({ data, company }: Props) => {
           {data.navLinks.map((link) => {
             const active = isCurrent(link.url, pathname);
 
-            if (link.url === "/services") {
+            if (link.links) {
               return (
                 <div
                   key={link.id}
@@ -98,7 +98,7 @@ export const Header = ({ data, company }: Props) => {
                   {specialtyOpen && (
                     <div className="absolute left-1/2 top-full -translate-x-1/2 pt-[0.9rem]">
                       <div className="grid w-[40rem] grid-cols-2 gap-x-[1.2rem] rounded-[1.6rem] bg-[var(--color-bg-card)] p-[1.2rem] shadow-[0_30px_60px_-20px_var(--color-shadow)] ring-1 ring-[var(--color-border)]">
-                        {data.specialtyLinks.map((item, idx) => (
+                        {link.links.map((item, idx) => (
                           <Link
                             key={item.id}
                             href={item.url}
@@ -192,7 +192,7 @@ export const Header = ({ data, company }: Props) => {
                 active ? "italic text-[var(--color-brand-light)]" : "text-[var(--color-chalk)]"
               }`;
 
-              if (link.url === "/services") {
+              if (link.links) {
                 return (
                   <li key={link.id} className="border-b border-[var(--color-ink-line)]">
                     <div className="flex items-center justify-between gap-3">
@@ -220,13 +220,13 @@ export const Header = ({ data, company }: Props) => {
                     >
                       <div className="overflow-hidden" inert={!mobileServicesOpen}>
                         <ul className="mb-3 space-y-0.5 border-l border-[var(--color-ink-line)] pl-3">
-                            {data.specialtyLinks.map((item) => (
+                            {link.links.map((item) => (
                               <li key={item.id}>
                                 <Link
                                   href={item.url}
                                   onClick={() => setMenuOpen(false)}
                                   className={`block rounded-lg px-2.5 py-2 font-sans text-[0.9rem] transition-colors ${
-                                    isCurrent(item.url, pathname) && pathname !== "/services"
+                                    isCurrent(item.url, pathname)
                                       ? "text-[var(--color-brand-light)]"
                                       : "text-[var(--color-chalk-75)] hover:bg-[var(--color-chalk-6)] hover:text-[var(--color-white)]"
                                   }`}

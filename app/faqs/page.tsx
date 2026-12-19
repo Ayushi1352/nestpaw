@@ -16,7 +16,7 @@ export default function FaqsPage() {
   return (
     <main className="flex-1">
       <Breadcrumb data={commonData.faqBreadcrumb} globalUI={commonData.globalUI} />
-      <Faq data={sectionData.Faq?.variants?.PetFaq1} tone="main" showButton={false} />
+      <Faq data={sectionData.Faq?.variants?.PetFaq1} tone="main" />
       <Cta data={sectionData.Cta?.variants?.PetCta1} tone="tint" />
     </main>
   );

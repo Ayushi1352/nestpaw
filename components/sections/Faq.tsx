@@ -10,13 +10,10 @@ import { buttonArrow, buttonSize, container, darkButtonClass, sectionSpace, tone
 type Props = {
   data?: FaqData;
   tone?: SectionTone;
-  limit?: number;
-  showButton?: boolean;
 };
 
-export const Faq = ({ data, tone = "main", limit, showButton = true }: Props) => {
-  const visible = data?.items.slice(0, limit) ?? [];
-  const [openId, setOpenId] = useState<string>(visible[0]?.id ?? "");
+export const Faq = ({ data, tone = "main" }: Props) => {
+  const [openId, setOpenId] = useState<string>(data?.items[0]?.id ?? "");
   if (!data) return null;
 
   return (
@@ -33,7 +30,7 @@ export const Faq = ({ data, tone = "main", limit, showButton = true }: Props) =>
         </div>
 
         <div className="mt-10 border-t border-[var(--color-ink)] lg:mt-[2.6rem]">
-          {visible.map((item, idx) => {
+          {data.items.map((item, idx) => {
             const open = openId === item.id;
             return (
               <div key={item.id} className="border-b border-[var(--color-border-strong)]">
@@ -45,7 +42,7 @@ export const Faq = ({ data, tone = "main", limit, showButton = true }: Props) =>
                 >
                   <div className="flex items-center gap-3.5 min-w-0">
                     <span className="font-display text-[1rem] text-[var(--color-accent)] lg:text-[1.3rem]">
-                      0{idx + 1}
+                      {String(idx + 1).padStart(2, "0")}
                     </span>
                     <span className="font-display text-[min(1.25rem,6vw)] leading-[1.3] text-[var(--color-ink)] transition-colors group-hover:text-[var(--color-brand)] lg:text-[1.85rem]">
                       {item.question}
@@ -73,7 +70,7 @@ export const Faq = ({ data, tone = "main", limit, showButton = true }: Props) =>
           })}
         </div>
 
-        {showButton && (
+        {data.buttonUrl && (
           <div className="mt-10 flex justify-center lg:mt-[3rem]">
             <Link href={data.buttonUrl} className={`${darkButtonClass} ${buttonSize}`}>
               {data.buttonText}

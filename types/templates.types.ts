@@ -91,6 +91,10 @@ export interface CompanyData {
   contactItems: ContactItem[];
 }
 
+export interface NavLinkItem extends LinkItem {
+  links?: LinkItem[];
+}
+
 export interface HeaderData {
   logoUrl: string;
   homeLabel: string;
@@ -98,8 +102,7 @@ export interface HeaderData {
   mobileNavLabel: string;
   openMenuLabel: string;
   closeMenuLabel: string;
-  navLinks: LinkItem[];
-  specialtyLinks: LinkItem[];
+  navLinks: NavLinkItem[];
   buttonText: string;
   buttonUrl: string;
   urgent: {
@@ -538,8 +541,8 @@ export interface GalleryData extends HeadingData {
 }
 
 export interface FaqData extends HeadingData {
-  buttonText: string;
-  buttonUrl: string;
+  buttonText?: string;
+  buttonUrl?: string;
   items: FaqItem[];
 }
 
@@ -677,7 +680,6 @@ export interface CommonData {
   servicesBreadcrumb: BreadcrumbData;
   serviceDetailBreadcrumb: BreadcrumbData;
   adoptionBreadcrumb: BreadcrumbData;
-  plansBreadcrumb: BreadcrumbData;
   casesBreadcrumb: BreadcrumbData;
   caseDetailBreadcrumb: BreadcrumbData;
   teamBreadcrumb: BreadcrumbData;

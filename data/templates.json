@@ -2,8 +2,8 @@
   "common": {
     "theme": {
       "fonts": {
-        "primary": "var(--font-body), Arial, sans-serif",
-        "display": "var(--font-serif), Georgia, serif"
+        "primary": "var(--font-body)",
+        "display": "var(--font-serif)"
       }
     },
     "metadata": {
@@ -240,24 +240,6 @@
         {
           "id": "adoption",
           "label": "Adoption"
-        }
-      ]
-    },
-    "plansBreadcrumb": {
-      "title": "Wellness Plans",
-      "seo": {
-        "title": "Wellness Plans",
-        "description": "Annual preventive pet wellness memberships."
-      },
-      "paths": [
-        {
-          "id": "home",
-          "label": "Home",
-          "url": "/"
-        },
-        {
-          "id": "plans",
-          "label": "Wellness Plans"
         }
       ]
     },
@@ -779,18 +761,6 @@
                 }
               ]
             },
-            "wellness-plans": {
-              "components": [
-                {
-                  "key": "Plans",
-                  "component": "PetPlans1"
-                },
-                {
-                  "key": "Cta",
-                  "component": "PetCta1"
-                }
-              ]
-            },
             "privacy-policy": {
               "components": [
                 {
@@ -850,7 +820,49 @@
                 {
                   "id": "services",
                   "label": "Services",
-                  "url": "/services"
+                  "url": "/services",
+                  "links": [
+                    {
+                      "id": "vet-med",
+                      "label": "Preventive Medicine",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "surgical",
+                      "label": "Dental & Surgery",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "emergency",
+                      "label": "24/7 Urgent Care",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "grooming",
+                      "label": "Botanical Grooming",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "boarding",
+                      "label": "Quiet-Suite Boarding",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "behavior",
+                      "label": "Behavior & Training",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "nutrition",
+                      "label": "Nutrition & Apothecary",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "exotic",
+                      "label": "Exotic & Avian Care",
+                      "url": "/services/service-details"
+                    }
+                  ]
                 },
                 {
                   "id": "adoption",
@@ -876,48 +888,6 @@
                   "id": "contact",
                   "label": "Contact",
                   "url": "/contact"
-                }
-              ],
-              "specialtyLinks": [
-                {
-                  "id": "vet-med",
-                  "label": "Veterinary Medicine",
-                  "url": "/services/service-details"
-                },
-                {
-                  "id": "surgical",
-                  "label": "Dental & Surgery",
-                  "url": "/services/service-details"
-                },
-                {
-                  "id": "emergency",
-                  "label": "24/7 Urgent Care",
-                  "url": "/services/service-details"
-                },
-                {
-                  "id": "grooming",
-                  "label": "Botanical Grooming",
-                  "url": "/services/service-details"
-                },
-                {
-                  "id": "boarding",
-                  "label": "Quiet Boarding",
-                  "url": "/services/service-details"
-                },
-                {
-                  "id": "behavior",
-                  "label": "Behavior & Training",
-                  "url": "/services/service-details"
-                },
-                {
-                  "id": "nutrition",
-                  "label": "Nutrition & Apothecary",
-                  "url": "/services/service-details"
-                },
-                {
-                  "id": "exotic",
-                  "label": "Exotic & Avian Care",
-                  "url": "/services/service-details"
                 }
               ],
               "buttonText": "Book a Visit",
@@ -958,7 +928,7 @@
                 },
                 {
                   "id": "slide-sanctuary",
-                  "label": "Quiet Boarding",
+                  "label": "Quiet-Suite Boarding",
                   "title": "Timber Suites",
                   "titleHighlight": "With Vet Care",
                   "text": "Acoustic glass suites with 24-hour nursing oversight.",
@@ -1090,8 +1060,8 @@
                   "text": "Elimination diets, longevity meal plans, and flavored compounded chews.",
                   "duration": "45 min",
                   "priceRange": "From $115",
-                  "image": "/images/services/nutrition-apothecary.jpg",
-                  "imageAlt": "Healthy golden dog thriving on clinical diet",
+                  "image": "/images/services/nutrition-meal.jpg",
+                  "imageAlt": "Dog eating a healthy meal from a white bowl",
                   "url": "/services/service-details"
                 }
               ]
@@ -1171,8 +1141,8 @@
                   "text": "Elimination diets, longevity meal plans, and flavored compounded chews.",
                   "duration": "45 min",
                   "priceRange": "From $115",
-                  "image": "/images/services/nutrition-apothecary.jpg",
-                  "imageAlt": "Healthy golden dog thriving on clinical diet",
+                  "image": "/images/services/nutrition-meal.jpg",
+                  "imageAlt": "Dog eating a healthy meal from a white bowl",
                   "url": "/services/service-details"
                 },
                 {
@@ -1977,7 +1947,7 @@
                   "name": "Claire Lindqvist",
                   "text": "Boarding our diabetic cat here meant daily photo updates alongside exact insulin and meal logs.",
                   "stars": 5,
-                  "service": "Quiet Boarding"
+                  "service": "Quiet-Suite Boarding"
                 },
                 {
                   "id": "rev-6",
@@ -2651,8 +2621,6 @@
               "title": "Common",
               "titleHighlight": "Questions",
               "text": "Quick answers before your visit or boarding stay.",
-              "buttonText": "Contact",
-              "buttonUrl": "/contact",
               "items": [
                 {
                   "id": "fq-1",
@@ -3050,7 +3018,7 @@
                   "links": [
                     {
                       "id": "sm-vm",
-                      "label": "Veterinary Medicine",
+                      "label": "Preventive Medicine",
                       "url": "/services/service-details"
                     },
                     {
@@ -3070,7 +3038,7 @@
                     },
                     {
                       "id": "sm-bd",
-                      "label": "Quiet Boarding",
+                      "label": "Quiet-Suite Boarding",
                       "url": "/services/service-details"
                     },
                     {
@@ -3085,7 +3053,7 @@
                     },
                     {
                       "id": "sm-ex",
-                      "label": "Exotic & Avian",
+                      "label": "Exotic & Avian Care",
                       "url": "/services/service-details"
                     }
                   ]

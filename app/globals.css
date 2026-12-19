@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 :root {
-  --font-primary: "Poppins", Arial, sans-serif;
-  --font-display: "Poppins", Arial, sans-serif;
+  --font-primary: Arial, sans-serif;
+  --font-display: Georgia, serif;
 
   /* Nestpaw theme: Nordic Botanical Pine-Slate, Mineral Sage-Mist, Crisp White, Verdigris Jade & Oat-Brass */
   --color-ink: #182924;

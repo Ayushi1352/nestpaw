@@ -39,7 +39,7 @@ export const Testimonials = ({ data, tone = "main" }: Props) => {
         </div>
 
         {/* Lead quote */}
-        <figure data-reveal className="mt-10 rounded-[2rem] bg-[var(--color-ink)] p-6 sm:p-10 lg:rounded-[3rem] lg:mt-[2.6rem] lg:rounded-[2.4rem] lg:p-[4rem]">
+        <figure data-reveal className="mt-10 rounded-[2rem] bg-[var(--color-ink)] p-6 sm:p-10 lg:rounded-[3rem] lg:mt-[2.6rem] lg:p-[4rem]">
           <svg aria-hidden="true" viewBox="0 0 48 36" className="h-8 w-auto text-[var(--color-accent)] lg:h-[3.4rem]" fill="currentColor">
             <path d="M0 36V22C0 9.6 6.4 2.2 19.2 0l2 4.4C14 6.4 10.4 10.6 10.4 17H20v19H0Zm27 0V22C27 9.6 33.4 2.2 46.2 0l1.8 4.4C41 6.4 37.4 10.6 37.4 17H47v19H27Z" />
           </svg>
