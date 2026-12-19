@@ -1,26 +1,23 @@
 "use client";
 
-import type { BlogsData } from "@/types/templates.types";
+import type { BlogGridData, SectionTone } from "@/types/templates.types";
 import { BlogCard } from "@/components/ui/BlogCard";
 import { Pagination } from "@/components/ui/Pagination";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { container, sectionSpace } from "@/components/ui/classes";
+import { container, sectionSpace, toneClass } from "@/components/ui/classes";
 import { usePagedFilter } from "@/components/ui/usePagedFilter";
 
 type Props = {
-  data: BlogsData;
-  tone?: "main" | "tint";
+  data?: BlogGridData;
+  tone?: SectionTone;
 };
 
 export const BlogGrid = ({ data, tone = "main" }: Props) => {
-  const { page, setPage, totalPages, visible } = usePagedFilter(
-    data.items,
-    (item, active) => item.category === active,
-    6,
-  );
+  const { page, setPage, totalPages, visible } = usePagedFilter(data?.items ?? [], 6);
+  if (!data) return null;
 
   return (
-    <section className={`${sectionSpace} ${tone === "tint" ? "bg-[var(--color-bg-tint)]" : "bg-[var(--color-bg-main)]"}`}>
+    <section className={`${sectionSpace} ${toneClass(tone)}`}>
       <div className={container}>
         <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} />
 

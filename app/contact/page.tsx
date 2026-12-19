@@ -1,19 +1,23 @@
+import type { Metadata } from "next";
+import rawData from "@/data/templates.json";
+import type { NestpawTemplateData } from "@/types/templates.types";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { Contact } from "@/components/sections/Contact";
 import { LocationMap } from "@/components/sections/LocationMap";
-import { getCommon, getSections, seoFromBreadcrumb } from "@/lib/data";
 
-const common = getCommon();
-const bc = common.breadcrumbs.contact;
-export const metadata = seoFromBreadcrumb(bc);
+export const metadata: Metadata = { ...(rawData as NestpawTemplateData).common.contactBreadcrumb?.seo };
 
 export default function ContactPage() {
-  const s = getSections();
+  const templateData: NestpawTemplateData = rawData;
+  const sectionData = templateData?.categories?.PetAnimalSanctuary?.sections;
+  const commonData = templateData?.common;
+  if (!sectionData || !commonData) return null;
+
   return (
     <main className="flex-1">
-      <Breadcrumb data={bc} globalUI={common.globalUI} />
-      <Contact data={s.Contact} company={common.company} tone="tint" />
-      <LocationMap data={s.LocationMap} tone="main" />
+      <Breadcrumb data={commonData.contactBreadcrumb} globalUI={commonData.globalUI} />
+      <Contact data={sectionData.Contact?.variants?.PetContact1} form={sectionData.EnquiryForm?.variants?.PetEnquiryForm1} company={commonData.company} tone="tint" />
+      <LocationMap data={sectionData.LocationMap?.variants?.PetLocationMap1} tone="main" />
     </main>
   );
 }

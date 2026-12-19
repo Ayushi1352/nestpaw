@@ -1,8 +1,8 @@
-import type { CSSProperties, ReactNode } from "react";
+import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import { Cormorant_Garamond, DM_Sans } from "next/font/google";
 import rawData from "@/data/templates.json";
-import type { LindenTemplateData, LinkItem } from "@/types/templates.types";
+import type { LinkItem, NestpawTemplateData } from "@/types/templates.types";
 import { Header } from "@/components/common/Header";
 import { Footer } from "@/components/common/Footer";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
@@ -24,15 +24,12 @@ const serif = Cormorant_Garamond({
   variable: "--font-serif",
 });
 
-const templateData = rawData as LindenTemplateData;
+const templateData: NestpawTemplateData = rawData;
 const sectionData = templateData.categories.PetAnimalSanctuary.sections;
 const commonData = templateData.common;
-const headerData = sectionData.Header;
-const footerLinks: LinkItem[] = [
-  ...headerData.navLinks,
-  ...headerData.specialtyLinks,
-  ...commonData.Footer.extraLinks,
-];
+const headerData = sectionData.Header?.variants?.PetHeader1;
+// Every page the header links to and the footer's extra pages, so the footer's lists can pick theirs by id
+const footerLinks: LinkItem[] = [...(headerData?.navLinks ?? []), ...commonData.Footer.extraLinks];
 
 const fontVariables = {
   "--font-primary": commonData.theme.fonts.primary,
@@ -47,7 +44,7 @@ export const metadata: Metadata = {
   description: commonData.metadata.description,
 };
 
-export default function RootLayout({ children }: { children: ReactNode }) {
+export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang={commonData.metadata.lang}
@@ -62,7 +59,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             {children}
             <ScrollReveal />
           </ScrollToTop>
-          <Footer data={commonData.Footer} company={commonData.company} links={footerLinks} navLinks={headerData.navLinks} />
+          <Footer data={commonData.Footer} company={commonData.company} links={footerLinks} />
         </div>
       </body>
     </html>

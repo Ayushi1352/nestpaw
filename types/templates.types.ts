@@ -41,7 +41,6 @@ export interface StatItem {
   id: string;
   value: string;
   label: string;
-  note?: string;
 }
 
 export interface IconCardItem {
@@ -49,13 +48,10 @@ export interface IconCardItem {
   icon: string;
   title: string;
   text: string;
-  tag?: string;
 }
 
-export interface StepItem {
+export interface TextCardItem {
   id: string;
-  step: string;
-  icon: string;
   title: string;
   text: string;
 }
@@ -64,7 +60,6 @@ export interface FaqItem {
   id: string;
   question: string;
   answer: string;
-  category?: string;
 }
 
 export interface OptionItem {
@@ -107,12 +102,10 @@ export interface HeaderData {
   specialtyLinks: LinkItem[];
   buttonText: string;
   buttonUrl: string;
-  topBar: {
-    noticeText: string;
-    hoursText: string;
-    urgentIcon: string;
-    urgentText: string;
-    urgentUrl: string;
+  urgent: {
+    icon: string;
+    text: string;
+    url: string;
   };
 }
 
@@ -132,7 +125,11 @@ export interface FooterData {
   contactIds: string[];
   bottomLinks: LinkItem[];
   copyrightText: string;
-  poweredBy?: { label: string; text: string; url: string };
+  poweredBy: {
+    label: string;
+    text: string;
+    url: string;
+  };
 }
 
 export interface BreadcrumbPath {
@@ -143,7 +140,6 @@ export interface BreadcrumbPath {
 
 export interface BreadcrumbData {
   title: string;
-  subtitle?: string;
   seo: SeoData;
   paths: BreadcrumbPath[];
 }
@@ -157,25 +153,20 @@ export interface GlobalUIData {
 
 export interface HeroSlide {
   id: string;
-  eyebrow: string;
+  label: string;
   title: string;
   titleHighlight: string;
   text: string;
   primaryImage: string;
   primaryImageAlt: string;
   secondaryImage: string;
-  secondaryImageAlt: string;
-  statusTag: string;
-  statusDetail: string;
+  detail: string;
 }
 
 export interface HeroData {
   slides: HeroSlide[];
   primaryButton: ButtonData;
   secondaryButton: ButtonData;
-  trustItems: StatItem[];
-  previousLabel: string;
-  nextLabel: string;
   showLabel: string;
 }
 
@@ -184,20 +175,28 @@ export interface AboutUsData extends HeadingData {
   primaryImageAlt: string;
   secondaryImage: string;
   secondaryImageAlt: string;
-  badgeValue: string;
-  badgeLabel: string;
-  pillars: IconCardItem[];
-  points: string[];
-  button: ButtonData;
-  director: {
-    name: string;
-    role: string;
+  badge: {
+    value: string;
+    label: string;
   };
+  features: {
+    id: string;
+    icon: string;
+    title: string;
+  }[];
+  buttonText: string;
+  buttonUrl: string;
 }
 
 export interface StatsData {
   label: string;
-  items: StatItem[];
+  image: string;
+  items: {
+    id: string;
+    icon: string;
+    value: string;
+    label: string;
+  }[];
 }
 
 export interface PaginationData {
@@ -209,44 +208,63 @@ export interface PaginationData {
 
 export interface ServiceIncludesData extends HeadingData {
   items: IconCardItem[];
-  durationLabel: string;
-  priceLabel: string;
-  button: ButtonData;
+  facts: StatItem[];
+  buttonText: string;
+  buttonUrl: string;
 }
 
 export interface ServiceItem {
   id: string;
   icon: string;
-  category: string;
-  categoryLabel: string;
   title: string;
-  summary: string;
+  text: string;
   duration: string;
   priceRange: string;
   image: string;
   imageAlt: string;
   url: string;
-  highlights: string[];
-  overview: string[];
-  protocol: StepItem[];
-  faqs: FaqItem[];
-  includes?: ServiceIncludesData;
 }
 
 export interface ServicesData extends HeadingData {
   detailsText: string;
-  viewAllText: string;
-  viewAllUrl: string;
-  allLabel: string;
-  filterLabel: string;
-  filters: OptionItem[];
-  pagination: PaginationData;
+  buttonText?: string;
+  buttonUrl?: string;
+  pagination?: PaginationData;
   items: ServiceItem[];
 }
 
+export interface ServiceOverviewData {
+  icon: string;
+  label: string;
+  title: string;
+  text: string;
+  image: string;
+  imageAlt: string;
+  badge: {
+    value: string;
+    label: string;
+  };
+  highlights: string[];
+  primaryButton: ButtonData;
+  secondaryButton: ButtonData;
+}
+
+export interface ServiceStepsData {
+  title: string;
+  titleHighlight: string;
+  steps: TextCardItem[];
+}
+
+export interface RelatedServicesData {
+  title: string;
+  titleHighlight: string;
+  serviceIds: string[];
+}
+
 export interface ProcessData extends HeadingData {
-  steps: StepItem[];
-  button?: ButtonData;
+  buttonText: string;
+  buttonUrl: string;
+  steps: IconCardItem[];
 }
 
 export interface PlanItem {
@@ -258,12 +276,13 @@ export interface PlanItem {
   featured?: boolean;
   badge?: string;
   features: string[];
-  button: ButtonData;
+  buttonText: string;
+  buttonUrl: string;
 }
 
 export interface PlansData extends HeadingData {
-  items: PlanItem[];
   note: string;
+  items: PlanItem[];
 }
 
 export interface BeforeAfterData extends HeadingData {
@@ -274,10 +293,13 @@ export interface BeforeAfterData extends HeadingData {
   beforeLabel: string;
   afterLabel: string;
   handleLabel: string;
-  checklistTitle: string;
-  checklist: string[];
+  checklist: {
+    title: string;
+    items: string[];
+  };
   stats: StatItem[];
-  button: ButtonData;
+  buttonText: string;
+  buttonUrl: string;
 }
 
 export interface CaseSummaryData extends HeadingData {
@@ -291,110 +313,165 @@ export interface CaseItem {
   patientName: string;
   speciesBreed: string;
   title: string;
-  summary: string;
-  outcome: string;
   duration: string;
   image: string;
   imageAlt: string;
   url: string;
-  challenge: string;
-  carePlan: string[];
-  resultNote: string;
-  caseSummary?: CaseSummaryData;
-  faq?: FaqData;
 }
 
 export interface CasesData extends HeadingData {
   detailsText: string;
-  viewAllText: string;
-  viewAllUrl: string;
-  allLabel: string;
-  filterLabel: string;
-  filters: OptionItem[];
-  pagination: PaginationData;
+  buttonText?: string;
+  buttonUrl?: string;
+  filterLabel?: string;
+  filters?: OptionItem[];
+  pagination?: PaginationData;
   items: CaseItem[];
+}
+
+export interface CaseDetailData {
+  image: string;
+  imageAlt: string;
+  patientName: string;
+  speciesBreed: string;
+  title: string;
+  text: string;
+  quote: string;
+  plan: {
+    title: string;
+    steps: string[];
+  };
+  primaryButton: ButtonData;
+  secondaryButton: ButtonData;
+}
+
+export interface RelatedCasesData {
+  title: string;
+  titleHighlight: string;
+  caseIds: string[];
 }
 
 export interface AdoptionPet {
   id: string;
   species: string;
-  speciesLabel: string;
   name: string;
   breed: string;
   age: string;
   weight: string;
-  temperament: string;
+  bio: string;
   image: string;
   imageAlt: string;
-  bio: string;
 }
 
 export interface AdoptionData extends HeadingData {
-  allLabel: string;
-  filterLabel: string;
-  filters: OptionItem[];
-  adoptButtonText: string;
-  adoptButtonUrl: string;
-  viewAllText: string;
-  viewAllUrl: string;
-  pagination: PaginationData;
+  buttonText?: string;
+  buttonUrl?: string;
+  filterLabel?: string;
+  filters?: OptionItem[];
+  linkText: string;
+  linkUrl: string;
+  pagination?: PaginationData;
   items: AdoptionPet[];
+}
+
+export interface AdoptionIncludesData extends HeadingData {
+  image: string;
+  imageAlt: string;
+  buttonText: string;
+  buttonUrl: string;
+  items: IconCardItem[];
 }
 
 export interface TestimonialItem {
   id: string;
-  quote: string;
-  author: string;
-  petInfo: string;
+  name: string;
+  text: string;
+  stars: number;
   service: string;
-  rating: number;
 }
 
 export interface TestimonialsData extends HeadingData {
+  starsLabel: string;
+  buttonText?: string;
+  buttonUrl?: string;
   items: TestimonialItem[];
-  viewAllButton?: ButtonData;
 }
 
 export interface ArticleSignsData extends HeadingData {
-  items: { id: string; title: string; text: string }[];
-  cta: { title: string; text: string; button: ButtonData };
+  items: TextCardItem[];
+  help: {
+    title: string;
+    text: string;
+    buttonText: string;
+    buttonUrl: string;
+  };
 }
 
 export interface DosDontsData extends HeadingData {
-  doTitle: string;
-  dos: string[];
-  dontTitle: string;
-  donts: string[];
+  dos: {
+    title: string;
+    items: string[];
+  };
+  donts: {
+    title: string;
+    items: string[];
+  };
 }
 
-export interface BlogArticle {
+export interface BlogItem {
   id: string;
   category: string;
-  categoryLabel: string;
   title: string;
   excerpt: string;
   date: string;
   readTime: string;
   author: string;
-  authorRole: string;
   image: string;
   imageAlt: string;
   url: string;
-  sections: { heading: string; paragraphs: string[] }[];
-  takeaways: string[];
-  signs?: ArticleSignsData;
-  dosDonts?: DosDontsData;
 }
 
 export interface BlogsData extends HeadingData {
   readMoreText: string;
-  viewAllText: string;
-  viewAllUrl: string;
-  allLabel: string;
-  filterLabel: string;
-  filters: OptionItem[];
+  buttonText: string;
+  buttonUrl: string;
+  items: BlogItem[];
+}
+
+export interface BlogGridData extends HeadingData {
+  readMoreText: string;
   pagination: PaginationData;
-  items: BlogArticle[];
+  items: BlogItem[];
+}
+
+export interface BlogDetailData {
+  category: string;
+  author: {
+    name: string;
+    role: string;
+  };
+  date: string;
+  readTime: string;
+  title: string;
+  image: string;
+  imageAlt: string;
+  sections: {
+    id: string;
+    title: string;
+    paragraphs: string[];
+  }[];
+  summary: {
+    title: string;
+    items: string[];
+    buttonText: string;
+    buttonUrl: string;
+  };
+}
+
+export interface RelatedBlogsData {
+  title: string;
+  titleHighlight: string;
+  blogIds: string[];
 }
 
 export interface TeamMember {
@@ -404,9 +481,7 @@ export interface TeamMember {
   credentials: string;
   specialty: string;
   bio: string;
-  /** Leave empty to show the initials instead */
   image: string;
-  /** CSS object-position that keeps the face in frame */
   imagePosition?: string;
   imageAlt: string;
 }
@@ -417,9 +492,9 @@ export interface TeamData extends HeadingData {
 
 export interface FacilityItem {
   id: string;
-  title: string;
   zone: string;
-  description: string;
+  title: string;
+  text: string;
   specs: string[];
   image: string;
   imageAlt: string;
@@ -439,99 +514,84 @@ export interface GalleryItem {
 }
 
 export interface GalleryData extends HeadingData {
-  viewAllText: string;
-  viewAllUrl: string;
-  allLabel: string;
-  filterLabel: string;
-  filters: OptionItem[];
+  filterLabel?: string;
+  filters?: OptionItem[];
   openLabel: string;
   closeLabel: string;
   previousLabel: string;
   nextLabel: string;
-  pagination: PaginationData;
+  buttonText?: string;
+  buttonUrl?: string;
+  pagination?: PaginationData;
   items: GalleryItem[];
 }
 
 export interface FaqData extends HeadingData {
+  buttonText: string;
+  buttonUrl: string;
   items: FaqItem[];
-  button?: ButtonData;
 }
 
-export interface CareerOpening {
-  id: string;
-  department: string;
-  title: string;
-  type: string;
-  location: string;
-  summary: string;
-  applyUrl: string;
-}
-
-export interface CareersData extends HeadingData {
-  perks: IconCardItem[];
-  openings: CareerOpening[];
-  applyText: string;
-}
-
-export interface ServiceAreaZone {
-  id: string;
-  zoneName: string;
-  responseTime: string;
-  neighborhoods: string[];
-  mobileVetAvailable: boolean;
-}
-
-export interface ServiceAreasData extends HeadingData {
-  zones: ServiceAreaZone[];
-  shuttleNote: string;
-  button: ButtonData;
-}
-
-export interface FormField {
+export interface FieldData {
   label: string;
   placeholder: string;
 }
 
 export interface BookingData extends HeadingData {
-  serviceOptions: string[];
   fields: {
-    ownerName: FormField;
-    phone: FormField;
-    petName: FormField;
-    service: FormField;
-    preferredDate: FormField;
+    ownerName: FieldData;
+    phone: FieldData;
+    petName: FieldData;
+    service: FieldData;
+    preferredDate: FieldData;
   };
-  submitLabel: string;
-  sendingLabel: string;
+  serviceOptions: string[];
+  button: string;
+  sending: string;
   successTitle: string;
-  successMessage: string;
-  resetLabel: string;
-  sideTitle: string;
-  sideItems: IconCardItem[];
-  sideNote: string;
+  success: string;
+  resetText: string;
+  guide: {
+    title: string;
+    image: string;
+    items: IconCardItem[];
+    note: string;
+  };
 }
 
 export interface LocationMapData extends HeadingData {
-  address: string;
-  mapTitle: string;
-  directionsText: string;
+  buttonText: string;
+  buttonUrl: string;
+  map: {
+    title: string;
+    url: string;
+  };
 }
 
 export interface ContactData extends HeadingData {
-  fields: {
-    name: FormField;
-    email: FormField;
-    phone: FormField;
-    subject: FormField;
-    message: FormField;
+  hours: {
+    title: string;
+    items: {
+      id: string;
+      day: string;
+      time: string;
+    }[];
   };
-  submitLabel: string;
-  sendingLabel: string;
+}
+
+export interface EnquiryFormData {
+  fields: {
+    name: FieldData;
+    email: FieldData;
+    phone: FieldData;
+    subject: FieldData;
+    message: FieldData;
+  };
+  button: string;
+  sending: string;
   successTitle: string;
-  successMessage: string;
-  resetLabel: string;
-  hoursTitle: string;
-  hoursList: { day: string; time: string }[];
+  success: string;
+  resetText: string;
 }
 
 export interface WhyData extends HeadingData {
@@ -544,27 +604,16 @@ export interface ValuesData extends HeadingData {
   items: IconCardItem[];
 }
 
-export interface TimelineItem {
-  id: string;
-  year: string;
-  title: string;
-  text: string;
-}
-
-export interface TimelineData extends HeadingData {
-  items: TimelineItem[];
-}
-
-export interface LegalSection {
+export interface LegalItem {
   id: string;
   title: string;
   paragraphs: string[];
   points?: string[];
 }
 
-export interface LegalData {
+export interface LegalContentData {
   updated: string;
-  items: LegalSection[];
+  items: LegalItem[];
 }
 
 export interface SitemapGroup {
@@ -587,8 +636,8 @@ export interface CtaData extends HeadingData {
 
 export interface NewsletterData extends HeadingData {
   placeholder: string;
-  buttonLabel: string;
-  successMessage: string;
+  buttonText: string;
+  success: string;
 }
 
 export interface NotFoundData {
@@ -602,38 +651,8 @@ export interface NotFoundData {
   seo: SeoData;
 }
 
-export interface LindenSections {
-  Header: HeaderData;
-  Hero: HeroData;
-  Stats: StatsData;
-  AboutUs: AboutUsData;
-  Services: ServicesData;
-  Process: ProcessData;
-  Plans: PlansData;
-  BeforeAfter: BeforeAfterData;
-  Cases: CasesData;
-  Adoption: AdoptionData;
-  AdoptionIncludes: WhyData;
-  Testimonials: TestimonialsData;
-  Blogs: BlogsData;
-  Team: TeamData;
-  Facilities: FacilitiesData;
-  Gallery: GalleryData;
-  Faq: FaqData;
-  Careers: CareersData;
-  ServiceAreas: ServiceAreasData;
-  Booking: BookingData;
-  Contact: ContactData;
-  LocationMap: LocationMapData;
-  Why: WhyData;
-  Values: ValuesData;
-  Timeline: TimelineData;
-  Cta: CtaData;
-  Newsletter: NewsletterData;
-  PrivacyPolicy: LegalData;
-  Terms: LegalData;
-  Sitemap: SitemapData;
-  NotFound: NotFoundData;
+export interface Variants<T> {
+  variants?: Record<string, T | undefined>;
 }
 
 export interface CommonData {
@@ -641,15 +660,90 @@ export interface CommonData {
   metadata: SiteMetadataData;
   globalUI: GlobalUIData;
   company: CompanyData;
-  breadcrumbs: Record<string, BreadcrumbData>;
   Footer: FooterData;
+  aboutBreadcrumb: BreadcrumbData;
+  servicesBreadcrumb: BreadcrumbData;
+  serviceDetailBreadcrumb: BreadcrumbData;
+  adoptionBreadcrumb: BreadcrumbData;
+  plansBreadcrumb: BreadcrumbData;
+  casesBreadcrumb: BreadcrumbData;
+  caseDetailBreadcrumb: BreadcrumbData;
+  teamBreadcrumb: BreadcrumbData;
+  facilitiesBreadcrumb: BreadcrumbData;
+  howItWorksBreadcrumb: BreadcrumbData;
+  galleryBreadcrumb: BreadcrumbData;
+  reviewsBreadcrumb: BreadcrumbData;
+  journalBreadcrumb: BreadcrumbData;
+  journalDetailBreadcrumb: BreadcrumbData;
+  faqBreadcrumb: BreadcrumbData;
+  bookBreadcrumb: BreadcrumbData;
+  contactBreadcrumb: BreadcrumbData;
+  privacyBreadcrumb: BreadcrumbData;
+  termsBreadcrumb: BreadcrumbData;
+  sitemapBreadcrumb: BreadcrumbData;
 }
 
-export interface LindenTemplateData {
+export interface PetSections {
+  Header?: Variants<HeaderData>;
+  Hero?: Variants<HeroData>;
+  AboutUs?: Variants<AboutUsData>;
+  Services?: Variants<ServicesData>;
+  ServiceOverview?: Variants<ServiceOverviewData>;
+  ServiceSteps?: Variants<ServiceStepsData>;
+  ServiceIncludes?: Variants<ServiceIncludesData>;
+  RelatedServices?: Variants<RelatedServicesData>;
+  Process?: Variants<ProcessData>;
+  Plans?: Variants<PlansData>;
+  BeforeAfter?: Variants<BeforeAfterData>;
+  Cases?: Variants<CasesData>;
+  CaseDetail?: Variants<CaseDetailData>;
+  CaseSummary?: Variants<CaseSummaryData>;
+  RelatedCases?: Variants<RelatedCasesData>;
+  Adoption?: Variants<AdoptionData>;
+  AdoptionIncludes?: Variants<AdoptionIncludesData>;
+  Testimonials?: Variants<TestimonialsData>;
+  Blogs?: Variants<BlogsData>;
+  BlogGrid?: Variants<BlogGridData>;
+  BlogDetail?: Variants<BlogDetailData>;
+  ArticleSigns?: Variants<ArticleSignsData>;
+  DosDonts?: Variants<DosDontsData>;
+  RelatedBlogs?: Variants<RelatedBlogsData>;
+  Stats?: Variants<StatsData>;
+  Values?: Variants<ValuesData>;
+  Why?: Variants<WhyData>;
+  Team?: Variants<TeamData>;
+  Facilities?: Variants<FacilitiesData>;
+  Gallery?: Variants<GalleryData>;
+  Faq?: Variants<FaqData>;
+  Booking?: Variants<BookingData>;
+  Contact?: Variants<ContactData>;
+  EnquiryForm?: Variants<EnquiryFormData>;
+  LocationMap?: Variants<LocationMapData>;
+  Cta?: Variants<CtaData>;
+  Newsletter?: Variants<NewsletterData>;
+  LegalContent?: Variants<LegalContentData>;
+  Sitemap?: Variants<SitemapData>;
+  NotFound?: Variants<NotFoundData>;
+}
+
+export interface TemplateComponent {
+  key: string;
+  component: string;
+}
+
+export interface NestpawTemplateData {
   common: CommonData;
   categories: {
     PetAnimalSanctuary: {
-      sections: LindenSections;
+      templateComponents: {
+        [template: string]: {
+          shared: Record<string, string>;
+          pages: Record<string, { components: TemplateComponent[] }>;
+        };
+      };
+      sections: PetSections;
     };
   };
 }
+
+export type SectionTone = "main" | "tint";

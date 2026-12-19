@@ -1,42 +1,43 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Breadcrumb } from "@/components/common/Breadcrumb";
-import { ServiceDetail } from "@/components/sections/ServiceDetail";
-import { ServiceIncludes } from "@/components/sections/ServiceIncludes";
-import { Cta } from "@/components/sections/Cta";
+import rawData from "@/data/templates.json";
+import type { NestpawTemplateData } from "@/types/templates.types";
 import { slugsOf } from "@/components/ui/links";
-import { getCommon, getSections, seoFromBreadcrumb } from "@/lib/data";
+import { Breadcrumb } from "@/components/common/Breadcrumb";
+import { ServiceOverview } from "@/components/sections/ServiceOverview";
+import { ServiceSteps } from "@/components/sections/ServiceSteps";
+import { ServiceIncludes } from "@/components/sections/ServiceIncludes";
+import { RelatedServices } from "@/components/sections/RelatedServices";
+import { Cta } from "@/components/sections/Cta";
 
 // One common detail page for every service: every card links to /services/service-details, the only slug.
-const bc = getCommon().breadcrumbs.serviceDetail;
-export const metadata = seoFromBreadcrumb(bc);
+export const metadata: Metadata = { ...(rawData as NestpawTemplateData).common.serviceDetailBreadcrumb?.seo };
 
 /** The slugs of the cards' links in templates.json; any other slug is a 404 */
-const slugs = slugsOf(getSections().Services.items);
+const slugs = slugsOf((rawData as NestpawTemplateData).categories.PetAnimalSanctuary.sections.Services?.variants?.PetServices2?.items);
 
 export function generateStaticParams() {
   return slugs.map((slug) => ({ slug }));
 }
 
-export default async function ServiceDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function ServiceDetailsPage({ params }: PageProps<"/services/[slug]">) {
   const { slug } = await params;
   if (!slugs.includes(slug)) notFound();
 
-  const common = getCommon();
-  const s = getSections();
-  const [service, ...others] = s.Services.items;
-  if (!service) notFound();
+  const templateData: NestpawTemplateData = rawData;
+  const sectionData = templateData?.categories?.PetAnimalSanctuary?.sections;
+  const commonData = templateData?.common;
+  if (!sectionData || !commonData) return null;
+  const servicesData = sectionData.Services?.variants?.PetServices2;
 
   return (
     <main className="flex-1">
-      <Breadcrumb data={bc} globalUI={common.globalUI} />
-      <ServiceDetail
-        service={service}
-        related={others.slice(0, 3)}
-        afterProtocol={
-          service.includes && <ServiceIncludes data={service.includes} duration={service.duration} price={service.priceRange} />
-        }
-      />
-      <Cta data={s.Cta} tone="main" />
+      <Breadcrumb data={commonData.serviceDetailBreadcrumb} globalUI={commonData.globalUI} />
+      <ServiceOverview data={sectionData.ServiceOverview?.variants?.PetServiceOverview1} />
+      <ServiceSteps data={sectionData.ServiceSteps?.variants?.PetServiceSteps1} />
+      <ServiceIncludes data={sectionData.ServiceIncludes?.variants?.PetServiceIncludes1} />
+      <RelatedServices data={sectionData.RelatedServices?.variants?.PetRelatedServices1} services={servicesData?.items} detailsText={servicesData?.detailsText ?? ""} />
+      <Cta data={sectionData.Cta?.variants?.PetCta1} tone="main" />
     </main>
   );
 }

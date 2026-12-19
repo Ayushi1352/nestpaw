@@ -1,33 +1,24 @@
 import Image from "next/image";
-import type { TeamData } from "@/types/templates.types";
+import type { SectionTone, TeamData } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { container, sectionSpace } from "@/components/ui/classes";
+import { container, sectionSpace, toneClass } from "@/components/ui/classes";
 
 type Props = {
-  data: TeamData;
-  tone?: "main" | "tint";
-  limit?: number;
+  data?: TeamData;
+  tone?: SectionTone;
 };
 
-const initials = (name: string) =>
-  name
-    .replace(/^Dr\.\s+/, "")
-    .split(/\s+/)
-    .slice(0, 2)
-    .map((part) => part[0])
-    .join("");
-
-export const Team = ({ data, tone = "main", limit }: Props) => {
-  const visible = limit ? data.items.slice(0, limit) : data.items;
+export const Team = ({ data, tone = "main" }: Props) => {
+  if (!data) return null;
 
   return (
-    <section className={`${sectionSpace} ${tone === "tint" ? "bg-[var(--color-bg-tint)]" : "bg-[var(--color-bg-main)]"}`}>
+    <section className={`${sectionSpace} ${toneClass(tone)}`}>
       <div className={container}>
         <SectionHeading align="center" label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} />
 
         <div className="mt-10 grid gap-5 lg:mt-[3rem] lg:grid-cols-2 lg:gap-[1.6rem]">
-          {visible.map((member, idx) => (
+          {data.items.map((member, idx) => (
             <article
               key={member.id}
               data-reveal
@@ -36,21 +27,15 @@ export const Team = ({ data, tone = "main", limit }: Props) => {
                 tone === "tint" ? "bg-[var(--color-bg-card)]" : "bg-[var(--color-bg-tint)]"
               }`}
             >
-              <div className={`relative aspect-[4/3.6] overflow-hidden sm:aspect-auto sm:min-h-[19rem] ${member.image ? "bg-[var(--color-border)]" : "bg-[var(--color-brand)]"}`}>
-                {member.image ? (
-                  <Image
-                    src={member.image}
-                    alt={member.imageAlt}
-                    fill
-                    sizes="(max-width: 639px) 100vw, (max-width: 1023px) 45vw, 22vw"
-                    style={{ objectPosition: member.imagePosition ?? "50% 0%" }}
-                    className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
-                  />
-                ) : (
-                  <span aria-hidden="true" className="absolute inset-0 grid place-items-center font-display text-[5rem] text-[var(--color-white)] lg:text-[6.5rem]">
-                    {initials(member.name)}
-                  </span>
-                )}
+              <div className="relative aspect-[4/3.6] overflow-hidden bg-[var(--color-border)] sm:aspect-auto sm:min-h-[19rem]">
+                <Image
+                  src={member.image}
+                  alt={member.imageAlt}
+                  fill
+                  sizes="(max-width: 639px) 100vw, (max-width: 1023px) 45vw, 22vw"
+                  style={{ objectPosition: member.imagePosition ?? "50% 0%" }}
+                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                />
               </div>
 
               <div className="flex min-w-0 flex-col p-6 lg:p-[2.2rem]">

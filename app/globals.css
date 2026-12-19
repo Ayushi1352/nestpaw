@@ -26,7 +26,6 @@
   /* Status accents */
   --color-ok: #1f8a5b;
   --color-ok-soft: #e3f4ec;
-  --color-alert: #c24b3e;
 
   /* Text */
   --color-text: #1b2823;
@@ -46,7 +45,6 @@
   --color-bg-main: #ffffff;
   --color-bg-tint: #f2f5f2;
   --color-bg-card: #ffffff;
-  --color-bg-backdrop: #e4eae4;
   --color-border: #dce3de;
   --color-border-strong: #bfcbc3;
 
@@ -58,6 +56,14 @@
   --color-glass: rgba(255, 255, 255, 0.94);
   --color-ink-92: rgba(24, 41, 36, 0.92);
   --color-ink-deep-95: rgba(16, 28, 24, 0.95);
+  --color-ink-deep-70: rgba(16, 28, 24, 0.7);
+  --color-ink-deep-60: rgba(16, 28, 24, 0.6);
+  --color-ink-deep-55: rgba(16, 28, 24, 0.55);
+  --color-ink-deep-30: rgba(16, 28, 24, 0.3);
+  --color-ink-deep-25: rgba(16, 28, 24, 0.25);
+  --color-ink-deep-15: rgba(16, 28, 24, 0.15);
+  --color-black-60: rgba(0, 0, 0, 0.6);
+  --color-black-35: rgba(0, 0, 0, 0.35);
 }
 
 html,
@@ -74,48 +80,6 @@ body {
 em.hl {
   font-style: italic;
   color: var(--color-accent) !important;
-}
-
-.blob {
-  border-radius: 58% 42% 52% 48% / 46% 54% 46% 54%;
-}
-
-.blob-2 {
-  border-radius: 42% 58% 46% 54% / 55% 44% 56% 45%;
-}
-
-@keyframes marquee {
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-.marquee {
-  animation: marquee 40s linear infinite;
-}
-
-.marquee:hover {
-  animation-play-state: paused;
-}
-
-@keyframes float-soft {
-  50% {
-    transform: translateY(-8px) rotate(var(--r, -4deg));
-  }
-}
-
-.float-soft {
-  transform: rotate(var(--r, -4deg));
-  animation: float-soft 5s ease-in-out infinite;
-}
-
-@keyframes wiggle {
-  25% { transform: rotate(-8deg); }
-  75% { transform: rotate(8deg); }
-}
-
-.group:hover .wiggle {
-  animation: wiggle 0.5s ease-in-out;
 }
 
 @keyframes fade-up {

@@ -9,15 +9,12 @@ type Props = {
   data: FooterData;
   company: CompanyData;
   links: LinkItem[];
-  navLinks: LinkItem[];
 };
 
 const heading = "font-sans text-[0.76rem] font-semibold uppercase tracking-[0.18em] text-[var(--color-accent)] lg:text-[0.9rem]";
 
-export const Footer = ({ data, company, links, navLinks }: Props) => {
+export const Footer = ({ data, company, links }: Props) => {
   const linkMap = new Map(links.map((item) => [item.id, item]));
-  const groupUrls = new Set(data.linkGroups.flatMap((g) => g.linkIds.map((id) => linkMap.get(id)?.url)));
-  const quickLinks = navLinks.filter((link) => !groupUrls.has(link.url)).slice(0, 6);
   const contacts = company.contactItems.filter((item) => data.contactIds.includes(item.id));
 
   return (
@@ -43,21 +40,7 @@ export const Footer = ({ data, company, links, navLinks }: Props) => {
           </div>
         </div>
 
-        {/* Quick links from the navbar */}
-        <div className="min-w-0">
-          <p className={heading}>Quick Links</p>
-          <ul className="mt-4 space-y-2.5 lg:mt-[1.2rem] lg:space-y-[0.75rem]">
-            {quickLinks.map((link) => (
-              <li key={link.id}>
-                <Link href={link.url} className="font-sans text-[1rem] text-[var(--color-chalk-75)] transition-colors hover:text-[var(--color-white)] lg:text-[1.2rem]">
-                  {link.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        {/* Link columns */}
+        {/* Link columns, picked by id from the links the layout passes */}
         {data.linkGroups.map((group) => (
           <div key={group.id} className="min-w-0">
             <p className={heading}>{group.title}</p>
@@ -113,15 +96,11 @@ export const Footer = ({ data, company, links, navLinks }: Props) => {
         <div className={`${container} flex flex-col gap-2 py-5 font-sans text-[0.84rem] text-[var(--color-chalk-55)] sm:flex-row sm:items-center sm:justify-between lg:py-[1.4rem] lg:text-[0.98rem]`}>
           <p>
             {data.copyrightText}
-            {data.poweredBy && (
-              <>
-                {" "}
-                {data.poweredBy.label}{" "}
-                <a href={data.poweredBy.url} {...external(data.poweredBy.url)} className="font-semibold text-[var(--color-white)] transition-colors hover:text-[var(--color-accent)]">
-                  {data.poweredBy.text}
-                </a>
-              </>
-            )}
+            {" "}
+            {data.poweredBy.label}{" "}
+            <a href={data.poweredBy.url} {...external(data.poweredBy.url)} className="font-semibold text-[var(--color-white)] transition-colors hover:text-[var(--color-accent)]">
+              {data.poweredBy.text}
+            </a>
           </p>
           <ul className="flex flex-wrap gap-x-5 gap-y-2 lg:gap-x-[2rem]">
             {data.bottomLinks.map((link) => (

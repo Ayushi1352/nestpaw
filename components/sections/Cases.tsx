@@ -1,34 +1,34 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { CasesData } from "@/types/templates.types";
+import type { CasesData, SectionTone } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { buttonArrow, buttonSize, container, lightOutlineButtonClass, sectionSpace } from "@/components/ui/classes";
+import { buttonArrow, buttonSize, container, lightOutlineButtonClass, sectionSpace, toneClass } from "@/components/ui/classes";
 
 type Props = {
-  data: CasesData;
-  tone?: "main" | "tint";
-  limit?: number;
+  data?: CasesData;
+  tone?: SectionTone;
 };
 
-export const Cases = ({ data, tone = "tint", limit = 3 }: Props) => {
-  const items = data.items.slice(0, limit);
-  if (!items.length) return null;
+export const Cases = ({ data, tone = "tint" }: Props) => {
+  if (!data) return null;
 
   return (
-    <section className={`${sectionSpace} ${tone === "tint" ? "bg-[var(--color-bg-tint)]" : "bg-[var(--color-bg-main)]"}`}>
+    <section className={`${sectionSpace} ${toneClass(tone)}`}>
       <div className={container}>
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} />
-          <Link href={data.viewAllUrl} className={`${lightOutlineButtonClass} ${buttonSize} self-start lg:self-auto`}>
-            {data.viewAllText}
-            <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
-          </Link>
+          {data.buttonUrl && (
+            <Link href={data.buttonUrl} className={`${lightOutlineButtonClass} ${buttonSize} self-start lg:self-auto`}>
+              {data.buttonText}
+              <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
+            </Link>
+          )}
         </div>
 
         {/* Bento: one tall story, two stacked */}
         <div className="mt-10 grid gap-4 lg:mt-[2.6rem] lg:grid-cols-[1.6fr_1fr] lg:grid-rows-2 lg:gap-[1.4rem]">
-          {items.map((item, idx) => {
+          {data.items.map((item, idx) => {
             const lead = idx === 0;
             return (
               <Link
@@ -48,7 +48,6 @@ export const Cases = ({ data, tone = "tint", limit = 3 }: Props) => {
                   className="object-cover opacity-90 transition-transform duration-700 ease-out group-hover:scale-[1.05]"
                 />
                 <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(180deg,transparent_35%,var(--color-ink-deep-95)_100%)]" />
-
 
                 <div className="absolute inset-x-0 bottom-0 p-5 text-[var(--color-white)] lg:p-[2rem]">
                   <p className="font-sans text-[0.84rem] text-[var(--color-chalk-75)] lg:text-[1rem]">

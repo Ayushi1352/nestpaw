@@ -4,13 +4,15 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { container, sectionSpace } from "@/components/ui/classes";
 
 type Props = {
-  data: DosDontsData;
+  data?: DosDontsData;
 };
 
 export const DosDonts = ({ data }: Props) => {
+  if (!data) return null;
+
   const lists = [
-    { title: data.doTitle, items: data.dos, icon: "LuCheck", card: "bg-[var(--color-brand-soft)]", badge: "bg-[var(--color-brand)]" },
-    { title: data.dontTitle, items: data.donts, icon: "LuX", card: "bg-[var(--color-accent-soft)]", badge: "bg-[var(--color-accent-deep)]" },
+    { ...data.dos, icon: "LuCheck", card: "bg-[var(--color-brand-soft)]", badge: "bg-[var(--color-brand)]" },
+    { ...data.donts, icon: "LuX", card: "bg-[var(--color-accent-soft)]", badge: "bg-[var(--color-accent-deep)]" },
   ];
 
   return (

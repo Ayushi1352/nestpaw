@@ -1,19 +1,23 @@
+import type { Metadata } from "next";
+import rawData from "@/data/templates.json";
+import type { NestpawTemplateData } from "@/types/templates.types";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { BlogGrid } from "@/components/sections/BlogGrid";
 import { Newsletter } from "@/components/sections/Newsletter";
-import { getCommon, getSections, seoFromBreadcrumb } from "@/lib/data";
 
-const common = getCommon();
-const bc = common.breadcrumbs.journal;
-export const metadata = seoFromBreadcrumb(bc);
+export const metadata: Metadata = { ...(rawData as NestpawTemplateData).common.journalBreadcrumb?.seo };
 
 export default function JournalPage() {
-  const s = getSections();
+  const templateData: NestpawTemplateData = rawData;
+  const sectionData = templateData?.categories?.PetAnimalSanctuary?.sections;
+  const commonData = templateData?.common;
+  if (!sectionData || !commonData) return null;
+
   return (
     <main className="flex-1">
-      <Breadcrumb data={bc} globalUI={common.globalUI} />
-      <BlogGrid data={s.Blogs} tone="main" />
-      <Newsletter data={s.Newsletter} tone="tint" />
+      <Breadcrumb data={commonData.journalBreadcrumb} globalUI={commonData.globalUI} />
+      <BlogGrid data={sectionData.BlogGrid?.variants?.PetBlogGrid1} tone="main" />
+      <Newsletter data={sectionData.Newsletter?.variants?.PetNewsletter1} tone="tint" />
     </main>
   );
 }

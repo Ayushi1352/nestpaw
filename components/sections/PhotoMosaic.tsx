@@ -3,38 +3,36 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import type { GalleryData } from "@/types/templates.types";
+import type { GalleryData, SectionTone } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { Lightbox } from "@/components/ui/Lightbox";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { buttonArrow, buttonSize, container, lightOutlineButtonClass, sectionSpace } from "@/components/ui/classes";
+import { buttonArrow, buttonSize, container, lightOutlineButtonClass, sectionSpace, toneClass } from "@/components/ui/classes";
 
 type Props = {
-  data: GalleryData;
-  tone?: "main" | "tint";
+  data?: GalleryData;
+  tone?: SectionTone;
 };
 
-/* Bento placement for up to six photos on desktop */
-const TILES = ["col-span-2 row-span-2", "", "", "", "", ""];
-
 export const PhotoMosaic = ({ data, tone = "main" }: Props) => {
-  const items = data.items.slice(0, 6);
   const [openIdx, setOpenIdx] = useState<number | null>(null);
-  if (!items.length) return null;
+  if (!data) return null;
 
   return (
-    <section className={`${sectionSpace} ${tone === "tint" ? "bg-[var(--color-bg-tint)]" : "bg-[var(--color-bg-main)]"}`}>
+    <section className={`${sectionSpace} ${toneClass(tone)}`}>
       <div className={container}>
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} />
-          <Link href={data.viewAllUrl} className={`${lightOutlineButtonClass} ${buttonSize} self-start lg:self-auto`}>
-            {data.viewAllText}
-            <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
-          </Link>
+          {data.buttonUrl && (
+            <Link href={data.buttonUrl} className={`${lightOutlineButtonClass} ${buttonSize} self-start lg:self-auto`}>
+              {data.buttonText}
+              <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
+            </Link>
+          )}
         </div>
 
         <div className="mt-10 grid grid-cols-2 gap-3 lg:mt-[2.6rem] lg:grid-cols-3 lg:gap-[1.2rem]">
-          {items.map((item, idx) => (
+          {data.items.map((item, idx) => (
             <button
               key={item.id}
               type="button"
@@ -42,7 +40,7 @@ export const PhotoMosaic = ({ data, tone = "main" }: Props) => {
               aria-label={`${data.openLabel}: ${item.title}`}
               data-reveal
               data-reveal-delay={(idx % 3) * 70}
-              className={`group relative aspect-[4/3] overflow-hidden rounded-[1.25rem] bg-[var(--color-bg-tint)] lg:rounded-[1.8rem] ${TILES[idx]}`}
+              className={`group relative aspect-[4/3] overflow-hidden rounded-[1.25rem] bg-[var(--color-bg-tint)] lg:rounded-[1.8rem] ${idx === 0 ? "col-span-2 row-span-2" : ""}`}
             >
               <Image
                 src={item.image}
@@ -63,7 +61,7 @@ export const PhotoMosaic = ({ data, tone = "main" }: Props) => {
 
       {openIdx !== null && (
         <Lightbox
-          items={items}
+          items={data.items}
           index={openIdx}
           onChange={setOpenIdx}
           labels={{ close: data.closeLabel, previous: data.previousLabel, next: data.nextLabel }}

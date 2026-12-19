@@ -1,26 +1,22 @@
-"use client";
-
-import type { CompanyData, ContactData } from "@/types/templates.types";
-import { FormField } from "@/components/ui/FormField";
-import { FormSuccess } from "@/components/ui/FormSuccess";
+import type { CompanyData, ContactData, EnquiryFormData, SectionTone } from "@/types/templates.types";
+import { EnquiryForm } from "@/components/sections/EnquiryForm";
 import { Icon } from "@/components/ui/Icon";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { SubmitButton } from "@/components/ui/SubmitButton";
-import { cardClass, container, sectionSpace } from "@/components/ui/classes";
+import { cardClass, container, sectionSpace, toneClass } from "@/components/ui/classes";
 import { external } from "@/components/ui/links";
-import { useFormSubmit } from "@/components/ui/useFormSubmit";
 
 type Props = {
-  data: ContactData;
+  data?: ContactData;
+  form?: EnquiryFormData;
   company: CompanyData;
-  tone?: "main" | "tint";
+  tone?: SectionTone;
 };
 
-export const Contact = ({ data, company, tone = "main" }: Props) => {
-  const { submitting, submitted, onSubmit, reset } = useFormSubmit();
+export const Contact = ({ data, form, company, tone = "main" }: Props) => {
+  if (!data) return null;
 
   return (
-    <section className={`${sectionSpace} ${tone === "tint" ? "bg-[var(--color-bg-tint)]" : "bg-[var(--color-bg-main)]"}`}>
+    <section className={`${sectionSpace} ${toneClass(tone)}`}>
       <div className={`${container} grid items-start gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-[3.8rem]`}>
         <div className="space-y-5">
           <SectionHeading
@@ -56,11 +52,11 @@ export const Contact = ({ data, company, tone = "main" }: Props) => {
 
           <div className="rounded-[1.5rem] bg-[var(--color-ink)] p-6 text-[var(--color-chalk)] lg:rounded-[2rem] lg:p-[2rem]">
             <h3 className="font-display text-[1.4rem] text-[var(--color-white)] lg:text-[1.8rem]">
-              {data.hoursTitle}
+              {data.hours.title}
             </h3>
             <dl className="mt-4 space-y-2.5 border-t border-[var(--color-ink-line)] pt-4">
-              {data.hoursList.map((row) => (
-                <div key={row.day} className="flex items-center justify-between gap-3 font-sans text-[0.88rem] lg:text-[1.08rem]">
+              {data.hours.items.map((row) => (
+                <div key={row.id} className="flex items-center justify-between gap-3 font-sans text-[0.88rem] lg:text-[1.08rem]">
                   <dt className="font-semibold text-[var(--color-white)]">{row.day}</dt>
                   <dd className="text-[var(--color-chalk-75)]">{row.time}</dd>
                 </div>
@@ -70,27 +66,7 @@ export const Contact = ({ data, company, tone = "main" }: Props) => {
         </div>
 
         <div className={`${cardClass} p-6 sm:p-8 lg:sticky lg:top-[9rem] lg:p-[3.4rem]`}>
-          {submitted ? (
-            <FormSuccess
-              title={data.successTitle}
-              message={data.successMessage}
-              resetLabel={data.resetLabel}
-              onReset={reset}
-            />
-          ) : (
-            <form onSubmit={onSubmit} className="space-y-4 lg:space-y-[1.3rem]">
-              <div className="grid gap-4 sm:grid-cols-2 lg:gap-[1.3rem]">
-                <FormField id="name" field={data.fields.name} />
-                <FormField id="email" field={data.fields.email} type="email" />
-              </div>
-              <div className="grid gap-4 sm:grid-cols-2 lg:gap-[1.3rem]">
-                <FormField id="phone" field={data.fields.phone} type="tel" />
-                <FormField id="subject" field={data.fields.subject} />
-              </div>
-              <FormField id="message" field={data.fields.message} type="textarea" />
-              <SubmitButton submitting={submitting} label={data.submitLabel} sendingLabel={data.sendingLabel} />
-            </form>
-          )}
+          <EnquiryForm data={form} />
         </div>
       </div>
     </section>

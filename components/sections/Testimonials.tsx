@@ -1,14 +1,14 @@
 import Link from "next/link";
-import type { TestimonialsData } from "@/types/templates.types";
+import type { SectionTone, TestimonialsData } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Stars } from "@/components/ui/Stars";
-import { buttonArrow, buttonSize, container, lightOutlineButtonClass, sectionSpace } from "@/components/ui/classes";
+import { buttonArrow, buttonSize, container, lightOutlineButtonClass, sectionSpace, toneClass } from "@/components/ui/classes";
+import { fill } from "@/components/ui/text";
 
 type Props = {
-  data: TestimonialsData;
-  tone?: "main" | "tint";
-  limit?: number;
+  data?: TestimonialsData;
+  tone?: SectionTone;
 };
 
 const initials = (name: string) =>
@@ -19,19 +19,20 @@ const initials = (name: string) =>
     .map((part) => part[0])
     .join("");
 
-export const Testimonials = ({ data, tone = "main", limit }: Props) => {
-  const items = limit ? data.items.slice(0, limit) : data.items;
-  const [lead, ...rest] = items;
+export const Testimonials = ({ data, tone = "main" }: Props) => {
+  if (!data) return null;
+
+  const [lead, ...rest] = data.items;
   if (!lead) return null;
 
   return (
-    <section className={`${sectionSpace} ${tone === "tint" ? "bg-[var(--color-bg-tint)]" : "bg-[var(--color-bg-main)]"}`}>
+    <section className={`${sectionSpace} ${toneClass(tone)}`}>
       <div className={container}>
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} />
-          {limit && data.viewAllButton && (
-            <Link href={data.viewAllButton.url} className={`${lightOutlineButtonClass} ${buttonSize} self-start lg:self-auto`}>
-              {data.viewAllButton.text}
+          {data.buttonUrl && (
+            <Link href={data.buttonUrl} className={`${lightOutlineButtonClass} ${buttonSize} self-start lg:self-auto`}>
+              {data.buttonText}
               <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
             </Link>
           )}
@@ -43,17 +44,17 @@ export const Testimonials = ({ data, tone = "main", limit }: Props) => {
             <path d="M0 36V22C0 9.6 6.4 2.2 19.2 0l2 4.4C14 6.4 10.4 10.6 10.4 17H20v19H0Zm27 0V22C27 9.6 33.4 2.2 46.2 0l1.8 4.4C41 6.4 37.4 10.6 37.4 17H47v19H27Z" />
           </svg>
           <blockquote className="mt-5 max-w-[70rem] font-display text-[1.7rem] leading-[1.2] tracking-[-0.02em] text-[var(--color-white)] [text-wrap:pretty] lg:mt-[2rem] lg:text-[3rem]">
-            {lead.quote}
+            {lead.text}
           </blockquote>
           <figcaption className="mt-7 flex flex-wrap items-center gap-4 lg:mt-[2.6rem] lg:gap-[1.2rem]">
             <span className="grid size-12 place-items-center rounded-full bg-[var(--color-accent)] font-display text-[1.1rem] text-[var(--color-white)] lg:size-[4rem] lg:text-[1.4rem]">
-              {initials(lead.author)}
+              {initials(lead.name)}
             </span>
             <span>
-              <span className="block font-sans text-[1rem] font-semibold text-[var(--color-white)] lg:text-[1.2rem]">{lead.author}</span>
+              <span className="block font-sans text-[1rem] font-semibold text-[var(--color-white)] lg:text-[1.2rem]">{lead.name}</span>
             </span>
             <span className="ml-auto flex items-center gap-3">
-              <Stars rating={lead.rating} />
+              <Stars stars={lead.stars} label={fill(data.starsLabel, { stars: lead.stars })} />
               <span className="rounded-full bg-[var(--color-chalk-14)] px-3 py-1 font-sans text-[0.8rem] font-medium text-[var(--color-brand-light)] lg:px-[1rem] lg:text-[0.98rem]">
                 {lead.service}
               </span>
@@ -68,20 +69,18 @@ export const Testimonials = ({ data, tone = "main", limit }: Props) => {
                 key={item.id}
                 data-reveal
                 data-reveal-delay={(idx % 3) * 70}
-                className={`flex flex-col rounded-[1.75rem] p-6 lg:rounded-[2.2rem] lg:p-[2.4rem] ${
-                  "bg-[var(--color-bg-card)] ring-1 ring-[var(--color-border)]"
-                }`}
+                className="flex flex-col rounded-[1.75rem] p-6 lg:rounded-[2.2rem] lg:p-[2.4rem] bg-[var(--color-bg-card)] ring-1 ring-[var(--color-border)]"
               >
-                <Stars rating={item.rating} />
+                <Stars stars={item.stars} label={fill(data.starsLabel, { stars: item.stars })} />
                 <blockquote className="mt-4 flex-1 font-sans text-[1rem] leading-[1.65] text-[var(--color-text)] lg:mt-[1.2rem] lg:text-[1.2rem]">
-                  &ldquo;{item.quote}&rdquo;
+                  &ldquo;{item.text}&rdquo;
                 </blockquote>
                 <figcaption className="mt-5 flex items-center gap-3 border-t border-[var(--color-ink)]/10 pt-4 lg:mt-[1.6rem] lg:gap-[0.9rem] lg:pt-[1.2rem]">
                   <span className="grid size-10 shrink-0 place-items-center rounded-full bg-[var(--color-brand-soft)] font-display text-[0.95rem] text-[var(--color-brand-deep)] lg:size-[3.2rem] lg:text-[1.15rem]">
-                    {initials(item.author)}
+                    {initials(item.name)}
                   </span>
                   <span className="min-w-0">
-                    <span className="block truncate font-sans text-[0.94rem] font-semibold text-[var(--color-ink)] lg:text-[1.1rem]">{item.author}</span>
+                    <span className="block truncate font-sans text-[0.94rem] font-semibold text-[var(--color-ink)] lg:text-[1.1rem]">{item.name}</span>
                   </span>
                 </figcaption>
               </figure>

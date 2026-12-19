@@ -1,19 +1,23 @@
+import type { Metadata } from "next";
+import rawData from "@/data/templates.json";
+import type { NestpawTemplateData } from "@/types/templates.types";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { Facilities } from "@/components/sections/Facilities";
 import { Cta } from "@/components/sections/Cta";
-import { getCommon, getSections, seoFromBreadcrumb } from "@/lib/data";
 
-const common = getCommon();
-const bc = common.breadcrumbs.facilities;
-export const metadata = seoFromBreadcrumb(bc);
+export const metadata: Metadata = { ...(rawData as NestpawTemplateData).common.facilitiesBreadcrumb?.seo };
 
 export default function FacilitiesPage() {
-  const s = getSections();
+  const templateData: NestpawTemplateData = rawData;
+  const sectionData = templateData?.categories?.PetAnimalSanctuary?.sections;
+  const commonData = templateData?.common;
+  if (!sectionData || !commonData) return null;
+
   return (
     <main className="flex-1">
-      <Breadcrumb data={bc} globalUI={common.globalUI} />
-      <Facilities data={s.Facilities} tone="main" />
-      <Cta data={s.Cta} />
+      <Breadcrumb data={commonData.facilitiesBreadcrumb} globalUI={commonData.globalUI} />
+      <Facilities data={sectionData.Facilities?.variants?.PetFacilities1} tone="main" />
+      <Cta data={sectionData.Cta?.variants?.PetCta1} />
     </main>
   );
 }

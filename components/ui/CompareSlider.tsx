@@ -44,9 +44,7 @@ export const CompareSlider = ({
       onPointerMove={(e) => {
         if (e.buttons === 1 || e.pointerType === "touch") updateFromClientX(e.clientX);
       }}
-      className={`relative w-full select-none overflow-hidden bg-[var(--color-bg-tint)] touch-none ${
-        "aspect-[4/3]"
-      } ${radius}`}
+      className={`relative w-full select-none overflow-hidden bg-[var(--color-bg-tint)] touch-none aspect-[4/3] ${radius}`}
     >
       <Image
         src={afterImage}
@@ -79,7 +77,7 @@ export const CompareSlider = ({
 
       <div
         style={{ left: `${pos}%` }}
-        className="pointer-events-none absolute inset-y-0 w-0.5 -translate-x-1/2 bg-[var(--color-white)] shadow-[0_0_12px_rgba(0,0,0,0.35)]"
+        className="pointer-events-none absolute inset-y-0 w-0.5 -translate-x-1/2 bg-[var(--color-white)] shadow-[0_0_12px_var(--color-black-35)]"
       >
         <div className="absolute left-1/2 top-1/2 grid size-10 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-[var(--color-white)] text-[var(--color-ink)] shadow-lg lg:size-[3.2rem]">
           <Icon name="LuChevronLeft" className="size-3.5 -translate-x-1.5 lg:size-[1.1rem]" />

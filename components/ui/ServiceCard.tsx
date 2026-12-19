@@ -35,7 +35,7 @@ export const ServiceCard = ({ item, detailsText, index }: Props) => (
         </span>
       </div>
       <p className="mt-2 line-clamp-2 font-sans text-[0.95rem] leading-[1.6] text-[var(--color-text-soft)] lg:mt-[0.6rem] lg:text-[1.15rem]">
-        {item.summary}
+        {item.text}
       </p>
       <p className="mt-3 font-sans text-[0.86rem] font-medium text-[var(--color-text-muted)] lg:mt-[0.8rem] lg:text-[1.02rem]">
         {item.duration} <span className="mx-1.5 text-[var(--color-border-strong)]">/</span> {item.priceRange}

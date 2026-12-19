@@ -1,27 +1,27 @@
+import type { Metadata } from "next";
+import rawData from "@/data/templates.json";
+import type { NestpawTemplateData } from "@/types/templates.types";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { Adoption } from "@/components/sections/Adoption";
 import { Process } from "@/components/sections/Process";
 import { AdoptionIncludes } from "@/components/sections/AdoptionIncludes";
 import { Cta } from "@/components/sections/Cta";
-import { getCommon, getSections, seoFromBreadcrumb } from "@/lib/data";
 
-const common = getCommon();
-const bc = common.breadcrumbs.adoption;
-export const metadata = seoFromBreadcrumb(bc);
+export const metadata: Metadata = { ...(rawData as NestpawTemplateData).common.adoptionBreadcrumb?.seo };
 
 export default function AdoptionPage() {
-  const s = getSections();
+  const templateData: NestpawTemplateData = rawData;
+  const sectionData = templateData?.categories?.PetAnimalSanctuary?.sections;
+  const commonData = templateData?.common;
+  if (!sectionData || !commonData) return null;
+
   return (
     <main className="flex-1">
-      <Breadcrumb data={bc} globalUI={common.globalUI} />
-      <Adoption data={s.Adoption} tone="main" />
-      <Process data={s.Process} tone="tint" />
-      <AdoptionIncludes
-        data={s.AdoptionIncludes}
-        button={{ text: s.Adoption.adoptButtonText, url: s.Adoption.adoptButtonUrl }}
-        tone="main"
-      />
-      <Cta data={s.Cta} />
+      <Breadcrumb data={commonData.adoptionBreadcrumb} globalUI={commonData.globalUI} />
+      <Adoption data={sectionData.Adoption?.variants?.PetAdoption2} tone="main" />
+      <Process data={sectionData.Process?.variants?.PetProcess1} tone="tint" />
+      <AdoptionIncludes data={sectionData.AdoptionIncludes?.variants?.PetAdoptionIncludes1} tone="main" />
+      <Cta data={sectionData.Cta?.variants?.PetCta1} />
     </main>
   );
 }

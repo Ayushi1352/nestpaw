@@ -5,10 +5,10 @@ import { Icon } from "@/components/ui/Icon";
 
 type Props = {
   children: ReactNode;
-  label?: string;
+  label: string;
 };
 
-export const ScrollToTop = ({ children, label = "Back to top" }: Props) => {
+export const ScrollToTop = ({ children, label }: Props) => {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {

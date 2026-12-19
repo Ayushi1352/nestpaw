@@ -9,7 +9,7 @@ import { Logo } from "@/components/ui/Logo";
 import { buttonArrow, buttonClass, container } from "@/components/ui/classes";
 
 type Props = {
-  data: HeaderData;
+  data?: HeaderData;
   company: CompanyData;
 };
 
@@ -55,13 +55,15 @@ export const Header = ({ data, company }: Props) => {
     };
   }, [menuOpen]);
 
+  if (!data) return null;
+
   return (
     <header
       className={`sticky top-0 z-50 w-full transition-[background-color,box-shadow] duration-300 ${
         scrolled ? "bg-[var(--color-glass)] shadow-[0_1px_0_var(--color-border)] backdrop-blur-md" : "bg-[var(--color-bg-main)]"
       }`}
     >
-      <div className={`${container} flex h-[4.4rem] items-center justify-between gap-4 lg:h-[6rem] lg:gap-[2rem]`}>
+      <div className={`${container} flex h-16 items-center justify-between gap-3 sm:h-[4.4rem] sm:gap-4 lg:h-[6rem] lg:gap-[2rem]`}>
         <Link href={data.logoUrl} aria-label={data.homeLabel} className="shrink-0">
           <Logo company={company} />
         </Link>
@@ -127,7 +129,7 @@ export const Header = ({ data, company }: Props) => {
         <div className="flex items-center gap-2.5 lg:gap-[1rem]">
           <Link
             href={data.buttonUrl}
-            className={`${buttonClass} hidden h-11 gap-2 rounded-full pl-5 pr-1.5 text-[0.95rem] sm:inline-flex lg:h-[3.9rem] lg:gap-[0.9rem] lg:pl-[1.9rem] lg:pr-[0.45rem] lg:text-[1.2rem]`}
+            className={`${buttonClass} hidden h-11 gap-2 rounded-full pl-5 pr-1.5 text-[0.95rem] md:inline-flex lg:h-[3.9rem] lg:gap-[0.9rem] lg:pl-[1.9rem] lg:pr-[0.45rem] lg:text-[1.2rem]`}
           >
             {data.buttonText}
             <span className="grid size-8 place-items-center rounded-full bg-[var(--color-white)] text-[var(--color-ink)] lg:size-[2.8rem]">
@@ -140,7 +142,7 @@ export const Header = ({ data, company }: Props) => {
             onClick={() => setMenuOpen(true)}
             aria-label={data.openMenuLabel}
             aria-expanded={menuOpen}
-            className="grid size-11 place-items-center rounded-full bg-[var(--color-bg-tint)] text-[var(--color-ink)] transition-colors hover:bg-[var(--color-brand-soft)] lg:hidden"
+            className="grid size-10 place-items-center rounded-full bg-[var(--color-bg-tint)] sm:size-11 text-[var(--color-ink)] transition-colors hover:bg-[var(--color-brand-soft)] lg:hidden"
           >
             <Icon name="LuMenu" className="size-5" />
           </button>
@@ -157,23 +159,23 @@ export const Header = ({ data, company }: Props) => {
       />
       <nav
         aria-label={data.mobileNavLabel}
-        className={`fixed inset-y-0 right-0 z-50 flex w-full max-w-[24rem] flex-col bg-[var(--color-ink)] text-[var(--color-chalk)] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] lg:hidden ${
+        className={`fixed inset-y-0 right-0 z-50 flex w-full flex-col sm:max-w-[24rem] bg-[var(--color-ink)] text-[var(--color-chalk)] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] lg:hidden ${
           menuOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >
-        <div className="flex h-[4.4rem] shrink-0 items-center justify-between px-5">
+        <div className="flex h-16 shrink-0 items-center justify-between border-b border-[var(--color-ink-line)] px-4 sm:h-[4.4rem] sm:px-5">
           <Logo company={company} tone="light" />
           <button
             type="button"
             onClick={() => setMenuOpen(false)}
             aria-label={data.closeMenuLabel}
-            className="grid size-11 place-items-center rounded-full bg-[var(--color-chalk-6)] text-[var(--color-chalk)] hover:bg-[var(--color-chalk-14)]"
+            className="grid size-10 place-items-center rounded-full bg-[var(--color-chalk-6)] sm:size-11 text-[var(--color-chalk)] hover:bg-[var(--color-chalk-14)]"
           >
             <Icon name="LuX" className="size-5" />
           </button>
         </div>
 
-        <div className="flex-1 overflow-y-auto overscroll-contain px-5 pb-4 pt-2">
+        <div className="flex-1 overflow-y-auto overscroll-contain px-4 pb-4 pt-3 sm:px-5">
           <ul>
             {data.navLinks.map((link) => {
               const active = isCurrent(link.url, pathname);
@@ -183,7 +185,7 @@ export const Header = ({ data, company }: Props) => {
                     href={link.url}
                     onClick={() => setMenuOpen(false)}
                     aria-current={active ? "page" : undefined}
-                    className={`block py-2 font-display text-[2.2rem] leading-tight ${
+                    className={`block py-1.5 font-display text-[1.7rem] leading-tight sm:py-2 sm:text-[2rem] ${
                       active ? "italic text-[var(--color-brand-light)]" : "text-[var(--color-chalk)]"
                     }`}
                   >
@@ -194,13 +196,13 @@ export const Header = ({ data, company }: Props) => {
             })}
           </ul>
 
-          <ul className="mt-7 flex flex-wrap gap-2 border-t border-[var(--color-ink-line)] pt-6">
+          <ul className="mt-5 flex flex-wrap gap-2 border-t border-[var(--color-ink-line)] pt-5 sm:mt-7 sm:pt-6">
             {data.specialtyLinks.map((item) => (
               <li key={item.id}>
                 <Link
                   href={item.url}
                   onClick={() => setMenuOpen(false)}
-                  className="block rounded-full border border-[var(--color-ink-line)] px-3.5 py-1.5 font-sans text-[0.86rem] text-[var(--color-chalk-75)] hover:border-[var(--color-brand-light)] hover:text-[var(--color-white)]"
+                  className="block rounded-full border border-[var(--color-ink-line)] px-3 py-1.5 font-sans text-[0.8rem] sm:px-3.5 sm:text-[0.86rem] text-[var(--color-chalk-75)] hover:border-[var(--color-brand-light)] hover:text-[var(--color-white)]"
                 >
                   {item.label}
                 </Link>
@@ -209,18 +211,18 @@ export const Header = ({ data, company }: Props) => {
           </ul>
         </div>
 
-        <div className="shrink-0 space-y-3 p-5">
+        <div className="shrink-0 space-y-2 border-t border-[var(--color-ink-line)] p-4 sm:space-y-3 sm:p-5">
           <Link href={data.buttonUrl} onClick={() => setMenuOpen(false)} className={`${buttonClass} h-12 w-full gap-2 rounded-full text-[0.98rem]`}>
             {data.buttonText}
             <Icon name="LuArrowRight" className="size-4" />
           </Link>
           <Link
-            href={data.topBar.urgentUrl}
+            href={data.urgent.url}
             onClick={() => setMenuOpen(false)}
             className="flex items-center justify-center gap-2 py-1 font-sans text-[0.88rem] font-semibold text-[var(--color-brand-light)]"
           >
-            <Icon name={data.topBar.urgentIcon} className="size-4" />
-            <span>{data.topBar.urgentText}</span>
+            <Icon name={data.urgent.icon} className="size-4" />
+            <span>{data.urgent.text}</span>
           </Link>
         </div>
       </nav>

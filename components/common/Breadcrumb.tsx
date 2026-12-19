@@ -10,14 +10,13 @@ type Props = {
 };
 
 export const Breadcrumb = ({ data, globalUI }: Props) => {
-  const title = data.title;
-  const words = title.split(" ");
+  const words = data.title.split(" ");
   const lastWord = words.length > 1 ? words.pop() : undefined;
 
   return (
     <section className="relative isolate overflow-hidden bg-[var(--color-ink-deep)] text-[var(--color-white)]">
       <Image src={globalUI.breadcrumbImage} alt={globalUI.breadcrumbImageAlt} fill priority sizes="100vw" className="-z-10 object-cover" />
-      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,var(--color-ink-deep-95)_0%,rgba(16,28,24,0.6)_60%,rgba(16,28,24,0.3)_100%)]" />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,var(--color-ink-deep-95)_0%,var(--color-ink-deep-60)_60%,var(--color-ink-deep-30)_100%)]" />
 
       <div className={`${container} py-16 lg:py-[7rem]`}>
         <h1 className="max-w-[50rem] font-display text-[clamp(2.6rem,9vw,3.8rem)] leading-[1.04] [text-wrap:balance] lg:mt-[1.4rem] lg:text-[6rem]">

@@ -1,7 +1,7 @@
 /*
-  Sizes from 1024px up use rem scaled against the root font-size (min(16.5px, 100vw / 116)),
+  Sizes from 1024px up use rem scaled against the root font-size (min(17.5px, 100vw / 110)),
   so 1024px, 1440px, and 1920px viewports keep the same desktop layout, proportionally scaled.
-  Mobile and tablet (< 1024px) use a 16px root font with responsive stacking and zero horizontal overflow.
+  Mobile and tablet (< 1024px) use a 17px root font with responsive stacking and zero horizontal overflow.
 */
 
 /** Centered container matching header gutters across every breakpoint */
@@ -10,14 +10,11 @@ export const container = "mx-auto max-w-[124rem] px-4 sm:px-6 md:px-10 lg:px-[6r
 /** Uniform vertical spacing above and below every section */
 export const sectionSpace = "py-[var(--section-gap)]";
 
-/** Anchor offset below fixed header */
-export const scrollMargin = "scroll-mt-20 lg:scroll-mt-[8rem]";
+/** A section's background: white or the light tint */
+export const toneClass = (tone: "main" | "tint") => (tone === "tint" ? "bg-[var(--color-bg-tint)]" : "bg-[var(--color-bg-main)]");
 
 /** Soft, generous photo corner radius */
 export const radius = "rounded-[1.75rem] lg:rounded-[2.4rem]";
-
-/** Arch-topped frame, the signature image shape */
-export const arch = "rounded-t-[999px] rounded-b-[1.5rem] lg:rounded-b-[2rem]";
 
 /** Quiet surface card: no heavy borders, soft tint */
 export const cardClass = `bg-[var(--color-bg-card)] ring-1 ring-[var(--color-border)] ${radius}`;
@@ -86,5 +83,3 @@ export const pillClass = (selected: boolean) =>
       ? "bg-[var(--color-ink)] text-[var(--color-white)]"
       : "bg-[var(--color-bg-tint)] text-[var(--color-text-soft)] hover:bg-[var(--color-brand-soft)] hover:text-[var(--color-brand-deep)]"
   }`;
-
-export const isExternalUrl = (url: string) => url.startsWith("http://") || url.startsWith("https://");

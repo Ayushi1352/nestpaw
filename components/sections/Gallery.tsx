@@ -2,35 +2,34 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import type { GalleryData } from "@/types/templates.types";
+import type { GalleryData, SectionTone } from "@/types/templates.types";
 import { FilterPills } from "@/components/ui/FilterPills";
 import { Icon } from "@/components/ui/Icon";
 import { Lightbox } from "@/components/ui/Lightbox";
 import { Pagination } from "@/components/ui/Pagination";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { container, sectionSpace } from "@/components/ui/classes";
+import { container, sectionSpace, toneClass } from "@/components/ui/classes";
 import { usePagedFilter } from "@/components/ui/usePagedFilter";
 
-const SHAPES = ["aspect-[4/3]"];
-
 type Props = {
-  data: GalleryData;
-  tone?: "main" | "tint";
+  data?: GalleryData;
+  tone?: SectionTone;
 };
 
 export const Gallery = ({ data, tone = "main" }: Props) => {
   const { filter, selectFilter, page, setPage, totalPages, visible, filtered } = usePagedFilter(
-    data.items,
-    (item, active) => item.category === active,
+    data?.items ?? [],
     6,
+    (item, active) => item.category === active,
   );
-
   const [activeId, setActiveId] = useState<string | null>(null);
+  if (!data) return null;
+
   // The lightbox steps through the selected filter only, across all of its pages
   const activeIdx = filtered.findIndex((item) => item.id === activeId);
 
   return (
-    <section className={`${sectionSpace} ${tone === "tint" ? "bg-[var(--color-bg-tint)]" : "bg-[var(--color-bg-main)]"}`}>
+    <section className={`${sectionSpace} ${toneClass(tone)}`}>
       <div className={container}>
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
@@ -39,13 +38,9 @@ export const Gallery = ({ data, tone = "main" }: Props) => {
             titleHighlight={data.titleHighlight}
             text={data.text}
           />
-          <FilterPills
-            options={data.filters}
-            selected={filter}
-            onSelect={selectFilter}
-            label={data.filterLabel}
-            allLabel={data.allLabel}
-          />
+          {data.filters && data.filterLabel && (
+            <FilterPills options={data.filters} selected={filter} onSelect={selectFilter} label={data.filterLabel} />
+          )}
         </div>
 
         <div className="mt-10 columns-1 gap-4 sm:columns-2 lg:mt-[2.6rem] lg:columns-3 lg:gap-[1.4rem]">
@@ -59,7 +54,7 @@ export const Gallery = ({ data, tone = "main" }: Props) => {
               data-reveal-delay={(idx % 3) * 60}
               className="group relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-[1.5rem] bg-[var(--color-bg-tint)] text-left lg:mb-[1.4rem] lg:rounded-[2rem]"
             >
-              <div className={`relative w-full ${SHAPES[idx % SHAPES.length]}`}>
+              <div className="relative aspect-[4/3] w-full">
                 <Image
                   src={item.image}
                   alt={item.imageAlt}
@@ -79,7 +74,7 @@ export const Gallery = ({ data, tone = "main" }: Props) => {
           ))}
         </div>
 
-        <Pagination page={page} totalPages={totalPages} onChange={setPage} labels={data.pagination} />
+        {data.pagination && <Pagination page={page} totalPages={totalPages} onChange={setPage} labels={data.pagination} />}
       </div>
 
       {activeIdx >= 0 && (

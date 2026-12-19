@@ -1,20 +1,16 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 
 export const usePagedFilter = <T,>(
   items: T[],
-  matches: (item: T, filter: string) => boolean,
   pageSize: number,
-  initialFilter = "all",
+  matches: (item: T, filter: string) => boolean = () => true,
 ) => {
-  const [filter, setFilter] = useState(initialFilter);
+  const [filter, setFilter] = useState("all");
   const [page, setPage] = useState(1);
 
-  const filtered = useMemo(
-    () => (filter === "all" ? items : items.filter((item) => matches(item, filter))),
-    [items, filter, matches],
-  );
+  const filtered = filter === "all" ? items : items.filter((item) => matches(item, filter));
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
   const safePage = Math.min(page, totalPages);
@@ -33,6 +29,5 @@ export const usePagedFilter = <T,>(
     totalPages,
     visible,
     filtered,
-    totalCount: filtered.length,
   };
 };

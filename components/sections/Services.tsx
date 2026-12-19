@@ -9,15 +9,12 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { buttonArrow, buttonSize, container, outlineButtonClass, sectionSpace } from "@/components/ui/classes";
 
 type Props = {
-  data: ServicesData;
-  tone?: "main" | "tint";
-  limit?: number;
+  data?: ServicesData;
 };
 
-export const Services = ({ data, limit }: Props) => {
-  const items = (limit ? data.items.slice(0, Math.max(limit, 6)) : data.items).slice(0, 6);
+export const Services = ({ data }: Props) => {
   const [open, setOpen] = useState(0);
-  if (!items.length) return null;
+  if (!data) return null;
 
   return (
     <section className={`${sectionSpace} bg-[var(--color-ink)]`}>
@@ -26,7 +23,7 @@ export const Services = ({ data, limit }: Props) => {
 
         {/* Desktop: expanding panels */}
         <div className="mt-12 hidden h-[34rem] gap-[1rem] lg:mt-[2.8rem] lg:flex">
-          {items.map((item, idx) => {
+          {data.items.map((item, idx) => {
             const isOpen = idx === open;
             return (
               <div
@@ -36,7 +33,7 @@ export const Services = ({ data, limit }: Props) => {
                 style={{ flexBasis: 0 }}
               >
                 <Image src={item.image} alt={item.imageAlt} fill sizes="50vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
-                <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(0deg,var(--color-ink-deep-95)_0%,rgba(16,28,24,0.25)_55%,transparent_100%)]" />
+                <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(0deg,var(--color-ink-deep-95)_0%,var(--color-ink-deep-25)_55%,transparent_100%)]" />
 
                 {/* Collapsed label */}
                 <span
@@ -56,7 +53,7 @@ export const Services = ({ data, limit }: Props) => {
                     <Icon name={item.icon} className="size-[1.3rem]" />
                   </span>
                   <h3 className="mt-[1.2rem] font-display text-[2.6rem] leading-none text-[var(--color-white)]">{item.title}</h3>
-                  <p className="mt-[0.8rem] max-w-[26rem] font-sans text-[1.08rem] leading-[1.55] text-[var(--color-chalk-75)]">{item.summary}</p>
+                  <p className="mt-[0.8rem] max-w-[26rem] font-sans text-[1.08rem] leading-[1.55] text-[var(--color-chalk-75)]">{item.text}</p>
                   <Link href={item.url} className="mt-[1.2rem] inline-flex items-center gap-2 font-sans text-[1.05rem] font-semibold text-[var(--color-accent)] hover:text-[var(--color-white)]">
                     {data.detailsText}
                     <Icon name="LuArrowRight" className="size-[1.1rem]" />
@@ -69,7 +66,7 @@ export const Services = ({ data, limit }: Props) => {
 
         {/* Mobile: swipe cards */}
         <div className="-mx-4 mt-10 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:-mx-6 sm:px-6 md:-mx-10 md:px-10 lg:hidden">
-          {items.map((item) => (
+          {data.items.map((item) => (
             <Link key={item.id} href={item.url} className="relative block aspect-[4/3.6] w-[82%] shrink-0 snap-start overflow-hidden rounded-[1.5rem] sm:w-[44%]">
               <Image src={item.image} alt={item.imageAlt} fill sizes="76vw" className="object-cover" />
               <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(0deg,var(--color-ink-deep-95)_0%,transparent_60%)]" />
@@ -84,12 +81,14 @@ export const Services = ({ data, limit }: Props) => {
           ))}
         </div>
 
-        <div className="mt-10 flex justify-center lg:mt-[2.4rem]">
-          <Link href={data.viewAllUrl} className={`${outlineButtonClass} ${buttonSize}`}>
-            {data.viewAllText}
-            <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
-          </Link>
-        </div>
+        {data.buttonUrl && (
+          <div className="mt-10 flex justify-center lg:mt-[2.4rem]">
+            <Link href={data.buttonUrl} className={`${outlineButtonClass} ${buttonSize}`}>
+              {data.buttonText}
+              <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
+            </Link>
+          </div>
+        )}
       </div>
     </section>
   );

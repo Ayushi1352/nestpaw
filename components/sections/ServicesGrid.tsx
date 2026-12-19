@@ -1,26 +1,23 @@
 "use client";
 
-import type { ServicesData } from "@/types/templates.types";
+import type { SectionTone, ServicesData } from "@/types/templates.types";
 import { ServiceCard } from "@/components/ui/ServiceCard";
 import { Pagination } from "@/components/ui/Pagination";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { container, sectionSpace } from "@/components/ui/classes";
+import { container, sectionSpace, toneClass } from "@/components/ui/classes";
 import { usePagedFilter } from "@/components/ui/usePagedFilter";
 
 type Props = {
-  data: ServicesData;
-  tone?: "main" | "tint";
+  data?: ServicesData;
+  tone?: SectionTone;
 };
 
-export const ServicesFilter = ({ data, tone = "main" }: Props) => {
-  const { page, setPage, totalPages, visible } = usePagedFilter(
-    data.items,
-    (item, active) => item.category === active,
-    6,
-  );
+export const ServicesGrid = ({ data, tone = "main" }: Props) => {
+  const { page, setPage, totalPages, visible } = usePagedFilter(data?.items ?? [], 6);
+  if (!data) return null;
 
   return (
-    <section className={`${sectionSpace} ${tone === "tint" ? "bg-[var(--color-bg-tint)]" : "bg-[var(--color-bg-main)]"}`}>
+    <section className={`${sectionSpace} ${toneClass(tone)}`}>
       <div className={container}>
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
@@ -37,7 +34,7 @@ export const ServicesFilter = ({ data, tone = "main" }: Props) => {
           ))}
         </div>
 
-        <Pagination page={page} totalPages={totalPages} onChange={setPage} labels={data.pagination} />
+        {data.pagination && <Pagination page={page} totalPages={totalPages} onChange={setPage} labels={data.pagination} />}
       </div>
     </section>
   );

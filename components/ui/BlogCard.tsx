@@ -1,10 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { BlogArticle } from "@/types/templates.types";
+import type { BlogItem } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 
 type Props = {
-  item: BlogArticle;
+  item: BlogItem;
   readMoreText: string;
   index: number;
 };

@@ -2,23 +2,25 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import type { FaqData } from "@/types/templates.types";
+import type { FaqData, SectionTone } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { buttonArrow, buttonSize, container, darkButtonClass, sectionSpace } from "@/components/ui/classes";
+import { buttonArrow, buttonSize, container, darkButtonClass, sectionSpace, toneClass } from "@/components/ui/classes";
 
 type Props = {
-  data: FaqData;
-  tone?: "main" | "tint";
+  data?: FaqData;
+  tone?: SectionTone;
   limit?: number;
+  showButton?: boolean;
 };
 
-export const Faq = ({ data, tone = "main", limit }: Props) => {
-  const visible = limit ? data.items.slice(0, limit) : data.items;
+export const Faq = ({ data, tone = "main", limit, showButton = true }: Props) => {
+  const visible = data?.items.slice(0, limit) ?? [];
   const [openId, setOpenId] = useState<string>(visible[0]?.id ?? "");
+  if (!data) return null;
 
   return (
-    <section className={`${sectionSpace} ${tone === "tint" ? "bg-[var(--color-bg-tint)]" : "bg-[var(--color-bg-main)]"}`}>
+    <section className={`${sectionSpace} ${toneClass(tone)}`}>
       <div className={`${container} max-w-[66rem]`}>
         <div className="flex flex-col items-center text-center">
           <SectionHeading
@@ -34,10 +36,7 @@ export const Faq = ({ data, tone = "main", limit }: Props) => {
           {visible.map((item, idx) => {
             const open = openId === item.id;
             return (
-              <div
-                key={item.id}
-                className={"border-b border-[var(--color-border-strong)]"}
-              >
+              <div key={item.id} className="border-b border-[var(--color-border-strong)]">
                 <button
                   type="button"
                   aria-expanded={open}
@@ -74,10 +73,10 @@ export const Faq = ({ data, tone = "main", limit }: Props) => {
           })}
         </div>
 
-        {data.button && (
+        {showButton && (
           <div className="mt-10 flex justify-center lg:mt-[3rem]">
-            <Link href={data.button.url} className={`${darkButtonClass} ${buttonSize}`}>
-              {data.button.text}
+            <Link href={data.buttonUrl} className={`${darkButtonClass} ${buttonSize}`}>
+              {data.buttonText}
               <Icon name="LuArrowRight" className={`${buttonArrow} size-4 lg:size-[1.2rem]`} />
             </Link>
           </div>
